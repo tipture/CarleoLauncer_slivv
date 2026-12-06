@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 7
+    },
+    {
+      "item": {
+        "item": "survival_instinct:aluminium"
+      },
+      "count": 7
+    },
+    {
+      "item": {
+        "item": "zombiekit:rubber"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartsrifle"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:qr_24"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

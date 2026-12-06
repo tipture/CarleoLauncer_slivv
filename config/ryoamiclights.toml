@@ -1,0 +1,258 @@
+
+[light_sources]
+	entities = true
+	self = true
+	block_entities = true
+	water_sensitive_check = true
+
+	[light_sources.settings]
+
+		[light_sources.settings.entities]
+
+			[light_sources.settings.entities.minecraft]
+				player = true
+				bat = true
+				glow_squid = true
+				item = true
+				zombie = true
+				zombie_villager = true
+				pig = true
+				zombie_horse = true
+				sheep = true
+				donkey = true
+				chicken = true
+				cow = true
+				horse = true
+				rabbit = true
+				experience_orb = true
+				wolf = true
+				fox = true
+				armor_stand = true
+				item_frame = true
+				bee = true
+				squid = true
+				llama = true
+				boat = true
+				trader_llama = true
+				villager = true
+				husk = true
+				minecart = true
+				goat = true
+				hopper_minecart = true
+				chest_minecart = true
+				tnt_minecart = true
+				parrot = true
+				axolotl = true
+				cave_spider = true
+				polar_bear = true
+				tropical_fish = true
+				frog = true
+				salmon = true
+				cod = true
+				ocelot = true
+				pufferfish = true
+				glow_item_frame = true
+				dolphin = true
+				arrow = true
+				turtle = true
+				experience_bottle = true
+				lightning_bolt = true
+				potion = true
+				cat = true
+				leash_knot = true
+				panda = true
+				area_effect_cloud = true
+
+			[light_sources.settings.entities.alexsmobs]
+				cockroach = true
+				fly = true
+				hummingbird = true
+				crow = true
+				raccoon = true
+				grizzly_bear = true
+				bison = true
+				tusklin = true
+				snow_leopard = true
+				moose = true
+				blue_jay = true
+				terrapin = true
+				kangaroo = true
+				gazelle = true
+				emu = true
+				elephant = true
+				tasmanian_devil = true
+				skunk = true
+				gelada_monkey = true
+				rhinoceros = true
+				sugar_glider = true
+				capuchin_monkey = true
+				leafcutter_ant = true
+				shoebill = true
+				maned_wolf = true
+				flutter = true
+				seal = true
+				caiman = true
+				roadrunner = true
+				rattlesnake = true
+				triops = true
+				jerboa = true
+				lobster = true
+				cachalot_whale = true
+				orca = true
+				cachalot_echo = true
+				catfish = true
+				anaconda = true
+				anaconda_part = true
+				toucan = true
+				anteater = true
+				seagull = true
+				flying_fish = true
+				alligator_snapping_turtle = true
+				crocodile = true
+				gorilla = true
+				frilled_shark = true
+				blobfish = true
+				devils_hole_pupfish = true
+				platypus = true
+				mudskipper = true
+				mimic_octopus = true
+				hammerhead_shark = true
+				giant_squid = true
+				skelewag = true
+				tiger = true
+				rain_frog = true
+				bald_eagle = true
+				komodo_dragon = true
+
+			[light_sources.settings.entities.naturalist]
+				firefly = true
+				robin = true
+				snake = true
+				snail = true
+				sparrow = true
+				butterfly = true
+				boar = true
+				bluejay = true
+				bear = true
+				bass = true
+				finch = true
+				lion = true
+				lizard = true
+				cardinal = true
+				deer = true
+				canary = true
+				elephant = true
+				giraffe = true
+				rhino = true
+				dragonfly = true
+				alligator = true
+				vulture = true
+				tortoise = true
+				duck = true
+				coral_snake = true
+				catfish = true
+				zebra = true
+				lizard_tail = true
+				hippo = true
+
+			[light_sources.settings.entities.quark]
+				toretoise = true
+				glass_frame = true
+				crab = true
+				parrot_egg = true
+
+			[light_sources.settings.entities.mutantmonsters]
+				mutant_zombie = true
+
+			[light_sources.settings.entities.by_the_way_wanderingtrader]
+				wandering_trader = true
+				guard = true
+
+			[light_sources.settings.entities.by_the_way_bandits]
+				bandit = true
+				rocket = true
+
+			[light_sources.settings.entities.pillagers_gun]
+				shotgun_ammo = true
+				rocket = true
+				assault_rifle_ammo = true
+				snipers_rifle_ammo = true
+				pistol_ammo = true
+
+			[light_sources.settings.entities.tacz]
+				bullet = true
+
+			[light_sources.settings.entities.customnpcs]
+				customnpc = true
+				customnpcalex = true
+				customnpcclassic = true
+
+			[light_sources.settings.entities.zombiekit]
+				drone = true
+				heavy_machine_gun = true
+				heavy_machine_gun_ammo = true
+				firecracker = true
+
+			[light_sources.settings.entities.spelunkers_charm]
+				sound_entity = true
+				tremor_handler = true
+				projectile_rock_projectile = true
+				projectile_deepslate_rock_projectile = true
+
+			[light_sources.settings.entities.by_the_way_zombie_overhaul]
+				zombie_prisoner = true
+
+			[light_sources.settings.entities.corpse]
+				corpse = true
+
+			[light_sources.settings.entities.jeffs_cursed_walking_structures]
+				soldier_spawner_placer = true
+				nomorewaterlogging = true
+				bunker_spawner_placer = true
+				hazmat_spawner_placer = true
+				mutated_spawner_placer = true
+				warehouse_spawner_placer = true
+
+			[light_sources.settings.entities.yuushya]
+				ride_entity = true
+
+			[light_sources.settings.entities.refurbished_furniture]
+				seat = true
+
+			[light_sources.settings.entities.cold_sweat]
+				chameleon = true
+
+			[light_sources.settings.entities.lrtactical]
+				explode_grenade = true
+				smoke_grenade = true
+				stun_grenade = true
+				sticky_grenade_entity = true
+				effect_grenade = true
+				sp_effect_cloud = true
+
+			[light_sources.settings.entities.dummmmmmy]
+				target_dummy = true
+
+			[light_sources.settings.entities.redeco]
+				seat = true
+
+			[light_sources.settings.entities.hordes]
+				zombie_player = true
+
+			[light_sources.settings.entities.survival_instinct]
+				molotov = true
+
+			[light_sources.settings.entities.create]
+				stationary_contraption = true
+
+			[light_sources.settings.entities.astikorcarts]
+				animal_cart = true
+				postilion = true
+				supply_cart = true
+
+			[light_sources.settings.entities.supplementaries]
+				red_merchant = true
+
+			[light_sources.settings.entities.dixtas_armory]
+				thrown_weapon_projectile = true
+

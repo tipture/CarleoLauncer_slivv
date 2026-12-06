@@ -1,0 +1,48 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 20
+    },
+    {
+      "item": {
+        "item": "zombiekit:special_ceramics"
+      },
+      "count": 20
+    },
+    {
+      "item": {
+        "item": "zombiekit:rubber"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "survival_instinct:aluminium"
+      },
+      "count": 20
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartssniper"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:m700",
+    "attachments": {
+      "scope": "tacz:scope_contender"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

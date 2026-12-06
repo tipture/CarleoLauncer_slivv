@@ -1,0 +1,39 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 7
+    },
+    {
+      "item": {
+        "item": "survival_instinct:aluminium"
+      },
+      "count": 7
+    },
+    {
+      "item": {
+        "item": "zombiekit:rubber"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartsrifle"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:m1866"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

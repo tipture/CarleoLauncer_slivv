@@ -1,0 +1,78 @@
+[
+  {
+    "id": "all",
+    "icon": "minecraft:chest",
+    "order": 0
+  },
+  {
+    "id": "guns",
+    "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:ak47\"}",
+    "order": 10
+  },
+  {
+    "id": "ammo",
+    "icon": "tacz:ammo{AmmoId:\"tacz:357mag\"}",
+    "order": 20
+  },
+  {
+    "id": "melee",
+    "icon": "dixtas_armory:iron_katana",
+    "order": 30
+  },
+  {
+    "id": "gear",
+    "icon": "by_the_way_items:joel_backpack{BackpackModel:\"by_the_way_items:joel_backpack\",display:{Name:'{\"italic\":false,\"translate\":\"item.by_the_way_items.joel_backpack\"}'}}",
+    "order": 40
+  },
+  {
+    "id": "medicine",
+    "icon": "legendarysurvivaloverhaul:medkit",
+    "order": 50
+  },
+  {
+    "id": "food",
+    "icon": "minecraft:bread",
+    "order": 60
+  },
+  {
+    "id": "resources",
+    "icon": "minecraft:iron_ingot",
+    "order": 70
+  },
+  {
+    "id": "maps",
+    "icon": "minecraft:filled_map",
+    "order": 80
+  },
+  {
+    "id": "sell",
+    "icon": "createdeco:copper_coin",
+    "order": 90
+  },
+  {
+    "id": "misc",
+    "icon": "survival_instinct:batteries",
+    "order": 100
+  },
+  {
+    "id": "unusual",
+    "nameRu": "Необычное",
+    "nameEn": "Unusual",
+    "icon": "survival_instinct:polyethylene_sheet",
+    "order": 100
+  },
+  {
+    "id": "music",
+    "nameRu": "Музыка",
+    "nameEn": "Music",
+    "icon": "by_the_way_music:walkman",
+    "order": 85
+  },
+  {
+    "id": "currency",
+    "nameRu": "Обмен валюты",
+    "nameEn": "Currency exchange",
+    "icon": "createdeco:gold_coin",
+    "order": 100
+  }
+]

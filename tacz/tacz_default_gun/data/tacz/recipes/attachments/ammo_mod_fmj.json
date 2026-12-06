@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:attachmentparts"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 20
+    },
+    {
+      "item": {
+        "item": "mcore:titanium_sheet"
+      },
+      "count": 5
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacz:ammo_mod_fmj"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

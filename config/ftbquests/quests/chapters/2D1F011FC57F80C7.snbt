@@ -1,0 +1,1363 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2D1F011FC57F80C7"
+	group: "7D31D6365BCF2012"
+	icon: {
+		Count: 1
+		id: "farmersdelight:netherite_knife"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "2D1F011FC57F80C7"
+	images: [
+		{
+			height: 1.4d
+			image: "ftbquests:block/cooking"
+			rotation: 0.0d
+			width: 9.0d
+			x: 16.5d
+			y: -7.5d
+		}
+		{
+			height: 0.0d
+			image: "brewinandchewin:item/flaxen_cheese_wheel"
+			rotation: 0.0d
+			width: 0.0d
+			x: 21.5d
+			y: -8.0d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Данная ветка относится к &lкухонному хозяйству&r, &eвводя ряд продуманных функциональных блоков.&r &aС их помощью вы сможете не просто готовить пищу, а создавать настоящие кулинарные шедевры: сытные блюда, восстанавливающие больше голода, а также кушанья с разнообразными полезными эффектами.&r"
+				""
+				"&bКухонная плита&r &6обретает новую функцию:&r &aдостаточно щёлкнуть по ней правой кнопкой мыши&r с сырым продуктом, чтобы зажарить его до идеальной корочки."
+				""
+				"&bКотёл&r открывает возможности для сложных рецептов. &aВ нём можно варить питательные супы и рагу, комбинируя сразу несколько ингредиентов.&r"
+				""
+				"&bСковорода&r &aстанет вашим верным помощником у плиты.&r &6На её просторную поверхность можно поместить целую стопку продуктов, чтобы пожарить их все одновременно, экономя время и силы.&r"
+				""
+				"&lP.S.&r &bКстати монеты нужны для торговли <3&r"
+			]
+			id: "0B07C42DA243C3DE"
+			rewards: [
+				{
+					count: 2
+					id: "2FE5A2D36BD8869B"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "51002BA57F7CB71A"
+					item: "spelunkers_charm:old_miners_bundle"
+					type: "item"
+				}
+				{
+					id: "74FF88B30839FBBF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "woodtier"
+			size: 1.2d
+			subtitle: "База для приготовления еды"
+			tasks: [
+				{
+					id: "574363CF4CED6146"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+				{
+					id: "51F0F2A0B2FB9A17"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "11AD6E49AAAE9B98"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Кухонное хозяйство\", \"color\": \"#5ee6af\"}]}"
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0B07C42DA243C3DE"
+				"13464778D5994C04"
+				"20C005989C326034"
+				"3B469DCD7CADFFB5"
+				"4EFCAB89EE51CF49"
+				"131C2D7D00BC7915"
+				"5D2A4CCFB2A6C39D"
+				"08B80FEEF282C79A"
+				"74BAA284DE404CF4"
+				"08B9923E4AA197D0"
+				"545F30AB5041BDA8"
+				"5DEEDBF1515859D2"
+				"0F73EDC5EE42746E"
+				"5C6B3B417102D0C0"
+			]
+			description: [
+				"&lСтаньте мастером кулинарного искусства! &r"
+				""
+				"Вам предстоит &bраздобыть&r редкие ингредиенты, освоить кучу рецептов и удивить даже самых привередливых гурманов."
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "farmersdelight:netherite_knife"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "54AF15284D5DF0CA"
+			rewards: [
+				{
+					id: "6E8C3928FFA9D1BB"
+					item: {
+						Count: 1
+						id: "farmersdelight:netherite_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F7BE03F62487409"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 36
+					id: "457235EC60D35F15"
+					item: "createdeco:netherite_nugget"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0936F144D831F3A9"
+					item: "createdeco:netherite_coin"
+					type: "item"
+				}
+				{
+					id: "260DD4803707205E"
+					item: "by_the_way_items:antidote_syringe"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.4d
+			subtitle: "Докажи, что ты круче Виктора Петровича Баринова"
+			tasks: [
+				{
+					id: "4F48DF18A4B615F7"
+					item: "brewinandchewin:cheesy_pasta"
+					type: "item"
+				}
+				{
+					id: "6B3E3098A7E793A6"
+					item: "farmersdelight:squid_ink_pasta"
+					type: "item"
+				}
+				{
+					id: "6427E717556ADC56"
+					item: "brewinandchewin:horror_lasagna"
+					type: "item"
+				}
+				{
+					id: "37A06B21DB11AE5F"
+					item: "brewinandchewin:pizza"
+					type: "item"
+				}
+				{
+					id: "3C89D6F099803E9A"
+					item: "brewinandchewin:scarlet_pierogi"
+					type: "item"
+				}
+				{
+					id: "2513AD05FB8F760B"
+					item: "brewinandchewin:fiery_fondue"
+					type: "item"
+				}
+				{
+					id: "023A6ED9892459B2"
+					item: "farmersdelight:shepherds_pie"
+					type: "item"
+				}
+				{
+					id: "14D96B217A8F0EB0"
+					item: "farmersdelight:honey_glazed_ham"
+					type: "item"
+				}
+				{
+					id: "032B7D8AEDD38B9A"
+					item: "farmersdelight:stuffed_pumpkin"
+					type: "item"
+				}
+				{
+					id: "2FB8DFB4231AA5BB"
+					item: "farmersdelight:roast_chicken"
+					type: "item"
+				}
+			]
+			title: "Мастер-шеф"
+			x: 14.0d
+			y: -1.8d
+		}
+		{
+			id: "2A7C3192DB58147A"
+			rewards: [{
+				id: "46B357C2D063C806"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "irontier"
+			size: 1.2d
+			subtitle: "Нож в печень, никто не вечен"
+			tasks: [{
+				disable_toast: true
+				id: "63F6CAB5FE0844ED"
+				item: {
+					Count: 1
+					id: "farmersdelight:iron_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5A42492D884C49B8"]
+			description: ["Изначально он &6бесполезен&r, но стоит ему провести некоторое время под &aлучами солнца или вблизи воды&r, как завершится процесс созревания и вы &bполучите плодородную почву&r."]
+			id: "1A7634AAC4D3529A"
+			rewards: [
+				{
+					id: "226C4A6FF6F08A94"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 3
+					id: "6DF7688B24BF296D"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+			]
+			subtitle: "Смесь грязюки"
+			tasks: [{
+				id: "187354BDB2B73E30"
+				item: "farmersdelight:organic_compost"
+				type: "item"
+			}]
+			x: 19.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2A7C3192DB58147A"]
+			description: [" &lЗолотой нож нынче тоже нужен&r"]
+			id: "16F7A4E0C1E4F6EE"
+			invisible: true
+			rewards: [{
+				id: "39AD38E8F8E99B68"
+				item: "quark:golden_apple_crate"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "Про золото не забываем.."
+			tasks: [{
+				id: "13AD169E6719EE47"
+				item: {
+					Count: 1
+					id: "farmersdelight:golden_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Золотой нож"
+			x: 12.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2A7C3192DB58147A"]
+			description: [
+				"Используя &6различную еду&r, такую как хлеб, свёклу, сладкие ягоды, золотую морковь или арбуз, вы сможете &bпривлекать определённых рыб&r к вашей ловушке. "
+				"&bЛовушка&r будет работать &lтолько в воде&r, в основном в &6водных биомах таких как реки, океаны и т.д&r."
+			]
+			id: "67E9D7757F1420E1"
+			rewards: [
+				{
+					id: "1F66D7888A4DB3AB"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:luck_of_the_sea"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "218D0E733F47DB82"
+					item: "createdeco:copper_coin"
+					type: "item"
+				}
+			]
+			subtitle: "Удобная ловушка"
+			tasks: [{
+				id: "3927EACE57D91A6A"
+				item: "fishermens_trap:fishtrap"
+				type: "item"
+			}]
+			title: "Поймай меня"
+			x: 15.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1A7634AAC4D3529A"]
+			description: ["&6Обработанная&r &bмотыгой&r &6почва&r становится идеальным местом для &bпосадки&r. &6Любая культура&r, высаженная на ней, получает &lускоренный рост&r, даже &bбез доступа к водным источникам&r."]
+			id: "6040F9C9AD87C30B"
+			rewards: [
+				{
+					id: "6B5399001964D535"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 3
+					id: "75DCF618F4169136"
+					item: "farmersdelight:rice_panicle"
+					type: "item"
+				}
+			]
+			subtitle: "Идеальный земной участок"
+			tasks: [{
+				id: "73D9E860DC29D74E"
+				item: "farmersdelight:rich_soil"
+				type: "item"
+			}]
+			x: 20.5d
+			y: -5.5d
+		}
+		{
+			description: [
+				"&lХотел варить? Ферментировать различные напитки и продукты? &r"
+				""
+				"С помощью бочонка вы сможете создавать &6&lликеры&r&r, &6&lсыр&r&r и &6&lпомадку&r&r, а также множество других интересных вещей."
+			]
+			id: "31D97A0AE507A253"
+			rewards: [
+				{
+					count: 9
+					id: "5C06E68C0DEBDCC8"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4950A087E060C6DC"
+					item: "minecraft:sugar"
+					type: "item"
+				}
+			]
+			size: 1.15d
+			subtitle: "Пиво как искусство"
+			tasks: [{
+				id: "57E094086CB4ECB5"
+				item: "brewinandchewin:keg"
+				type: "item"
+			}]
+			title: "Делаем пиво?"
+			x: 20.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["31D97A0AE507A253"]
+			id: "75DE7F839C1E3AAA"
+			rewards: [{
+				count: 9
+				id: "4F31DDEC9C813E88"
+				item: "minecraft:netherrack"
+				type: "item"
+			}]
+			subtitle: "Надежный нагрев для вашего производства"
+			tasks: [{
+				id: "62414A840B51C0C4"
+				item: "brewinandchewin:heating_cask"
+				type: "item"
+			}]
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["75DE7F839C1E3AAA"]
+			id: "20822DCC8A2DCA22"
+			rewards: [{
+				count: 8
+				id: "515FF88A5A33504A"
+				item: "createdeco:netherite_coin"
+				type: "item"
+			}]
+			subtitle: "Надежно сохраняет лед часами"
+			tasks: [{
+				id: "75D0126C6C00601E"
+				item: "brewinandchewin:ice_crate"
+				type: "item"
+			}]
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["31D97A0AE507A253"]
+			id: "54CE832E4AF70646"
+			rewards: [{
+				id: "277900FBA470C445"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "Элегантность в простоте"
+			tasks: [
+				{
+					id: "17CC19D30B43271F"
+					item: "brewinandchewin:tankard"
+					type: "item"
+				}
+				{
+					id: "1B9F8A27C413841C"
+					item: "brewinandchewin:coaster"
+					type: "item"
+				}
+			]
+			title: "Наборчик"
+			x: 22.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2A7C3192DB58147A"]
+			description: [
+				"&6Механизм&r который позволяет автоматически нарезать продукты, механизм очень похож на &6миксер&r или &6механический пресс&r, для работы необходимо вставить в механизм правильный инструмент."
+				""
+				"&lP.S.&r &bБолее подробно в размышлениях Create&r"
+			]
+			id: "6CA3414ED085A18C"
+			rewards: [
+				{
+					count: 16
+					id: "1F9DDEDC5CF2620C"
+					item: "minecraft:andesite"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "2BCDC4185DEDB583"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.15d
+			subtitle: "Массовое производство"
+			tasks: [{
+				id: "71D5874E81BF171B"
+				item: "sliceanddice:slicer"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["545F30AB5041BDA8"]
+			icon: "farmersdelight:tomato"
+			id: "5DEEDBF1515859D2"
+			rewards: [{
+				count: 32
+				id: "3FBC520C07A5416E"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Кетч уп "
+			tasks: [
+				{
+					count: 8L
+					id: "74F3EAFF7E7A0902"
+					item: "farmersdelight:tomato"
+					type: "item"
+				}
+				{
+					id: "57037242A51A80C7"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+				}
+			]
+			title: "Помидорчик"
+			x: 17.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["08B9923E4AA197D0"]
+			id: "545F30AB5041BDA8"
+			rewards: [{
+				count: 16
+				id: "4147D5FDD0DCE2CF"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Квест до слёз!"
+			tasks: [{
+				count: 16L
+				id: "424E7779E1920C43"
+				item: "farmersdelight:onion"
+				type: "item"
+			}]
+			title: "Лучок"
+			x: 17.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1A3C066FA679229A"]
+			icon: "farmersdelight:cabbage"
+			id: "08B9923E4AA197D0"
+			rewards: [{
+				count: 32
+				id: "5D4E45721B1F86CF"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Время собирать кочаны!"
+			tasks: [
+				{
+					count: 8L
+					id: "44C872838474569A"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+				{
+					id: "6C8193C7ABF19D8B"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+			]
+			title: "Капуста"
+			x: 17.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5DEEDBF1515859D2"]
+			id: "0F73EDC5EE42746E"
+			rewards: [{
+				count: 16
+				id: "2757DA41AA046FAA"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Не трогай, это на новый год!"
+			tasks: [{
+				count: 16L
+				id: "304C86DF4EFCCE86"
+				item: "minecraft:carrot"
+				type: "item"
+			}]
+			title: "Морковь"
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0F73EDC5EE42746E"]
+			id: "5C6B3B417102D0C0"
+			rewards: [{
+				count: 16
+				id: "65607DAF4D865C9A"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Вырасти свой успех!"
+			tasks: [{
+				count: 16L
+				id: "0F20646DA022384A"
+				item: "minecraft:potato"
+				type: "item"
+			}]
+			title: "У понедельник"
+			x: 17.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"Начните с выращивания &6пшеницы&r — это самый &bпростой способ освоить земледелие&r. "
+				""
+				"Семена для посева легко добыть, &6просто сломав высокую траву&r. "
+				"&bА затем их можно вырастить&r &6на собственной грядке&r."
+			]
+			id: "1A3C066FA679229A"
+			rewards: [{
+				id: "41705FBC1D1CD6B6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "foodtier"
+			size: 1.2d
+			subtitle: "В погоне за урожаем!"
+			tasks: [{
+				id: "60748F6A45163A88"
+				item: "minecraft:hay_block"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2A7C3192DB58147A"]
+			id: "46C758B7F98EA300"
+			rewards: [{
+				count: 8
+				id: "6763F6412EA0EB92"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Не порежься!"
+			tasks: [{
+				id: "384CF09517C9F373"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			x: 14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6040F9C9AD87C30B"]
+			description: ["&bСадовый горшок&r сохраняет все свойства &o&7плодородной почвы&r&r, но при этом выглядит куда &6эстетичнее&r и отлично вписывается в интерьер дома."]
+			id: "71804088DEB2BB15"
+			rewards: [
+				{
+					count: 6
+					id: "4CE1C47BE790F6C7"
+					item: "minecraft:sand"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "11E1310602738238"
+					item: "createdeco:copper_coin"
+					type: "item"
+				}
+			]
+			subtitle: "Просто для красоты"
+			tasks: [{
+				id: "061F9B2753EA4651"
+				item: "supplementaries:planter"
+				type: "item"
+			}]
+			x: 20.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["08B9923E4AA197D0"]
+			id: "6962857CD1B204B2"
+			rewards: [{
+				count: 8
+				id: "1D3F7F435345C82C"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			size: 1.1d
+			subtitle: "Ферма в коробке"
+			tasks: [{
+				id: "07D242A641AAD063"
+				item: "farmersdelight:cabbage_crate"
+				type: "item"
+			}]
+			title: "Ящик капусты"
+			x: 19.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0F73EDC5EE42746E"]
+			id: "67F35F801A841093"
+			rewards: [{
+				count: 8
+				id: "4D7BD439E07DB07A"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			size: 1.1d
+			subtitle: "Морковный забег!"
+			tasks: [{
+				id: "180012D17CDB68AC"
+				item: "farmersdelight:carrot_crate"
+				type: "item"
+			}]
+			title: "Ящик морковки"
+			x: 19.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5DEEDBF1515859D2"]
+			id: "4F6979D6B6224B5F"
+			rewards: [{
+				count: 8
+				id: "767C57E048C6D785"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			size: 1.1d
+			subtitle: "Аккуратное изобилие"
+			tasks: [{
+				id: "28B87231D098F6E5"
+				item: "farmersdelight:tomato_crate"
+				type: "item"
+			}]
+			title: "Ящик томатов"
+			x: 19.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["545F30AB5041BDA8"]
+			id: "511AAB339A267A1D"
+			rewards: [{
+				count: 8
+				id: "4A3447FF0208DF22"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			size: 1.1d
+			subtitle: "Хранение слёз"
+			tasks: [{
+				id: "0937A2427008C451"
+				item: "farmersdelight:onion_crate"
+				type: "item"
+			}]
+			title: "Ящик лука"
+			x: 19.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5C6B3B417102D0C0"]
+			id: "796A65FED50F2510"
+			rewards: [{
+				count: 8
+				id: "4753AD2209EF18F8"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			size: 1.1d
+			subtitle: "Схрон для урожая"
+			tasks: [{
+				id: "36BDF7A0344ECD92"
+				item: "farmersdelight:potato_crate"
+				type: "item"
+			}]
+			title: "Ящик картошки"
+			x: 19.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B07C42DA243C3DE"]
+			id: "3B469DCD7CADFFB5"
+			rewards: [{
+				count: 8
+				id: "5599E2638F1B16C6"
+				item: "mcore:titanium_ingot"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Здесь много калорий?"
+			tasks: [
+				{
+					id: "2D13039EE6DBA2B6"
+					item: "farmersdelight:hamburger"
+					type: "item"
+				}
+				{
+					id: "5A40A581D588B187"
+					item: "farmersdelight:chicken_sandwich"
+					type: "item"
+				}
+				{
+					id: "375F67329A02A7B8"
+					item: "farmersdelight:egg_sandwich"
+					type: "item"
+				}
+				{
+					id: "3162A3B461DD1A97"
+					item: "farmersdelight:mutton_wrap"
+					type: "item"
+				}
+				{
+					id: "711B913D90E1C92B"
+					item: "farmersdelight:bacon_sandwich"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Так называемый Fast Food\", \"color\": \"#60e65e\"}]}"
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0B07C42DA243C3DE"]
+			id: "131C2D7D00BC7915"
+			rewards: [{
+				id: "31F43B6601616786"
+				item: "minecraft:music_disc_pigstep"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Соберите три кулинарные классики"
+			tasks: [
+				{
+					id: "6BC8F4546A2DBC90"
+					item: "farmersdelight:dumplings"
+					type: "item"
+				}
+				{
+					id: "0EE744A2DA6D1847"
+					item: "farmersdelight:stuffed_potato"
+					type: "item"
+				}
+				{
+					id: "514F2E6DBC31DC89"
+					item: "farmersdelight:cabbage_rolls"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Каждому своё\", \"color\": \"#60e65e\"}]}"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0B07C42DA243C3DE"]
+			id: "5D2A4CCFB2A6C39D"
+			rewards: [{
+				count: 18
+				id: "781A4C572D5F3CB6"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Может быть полезно, в некоторых случаях"
+			tasks: [
+				{
+					id: "1E426F6064CD9BEF"
+					item: "farmersdelight:apple_cider"
+					type: "item"
+				}
+				{
+					id: "0486129CF97E783D"
+					item: "farmersdelight:hot_cocoa"
+					type: "item"
+				}
+				{
+					id: "1585CDCD5EF37E62"
+					item: "farmersdelight:melon_juice"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Напитки\", \"color\": \"#60e65e\"}]}"
+			x: 12.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B07C42DA243C3DE"]
+			id: "13464778D5994C04"
+			rewards: [{
+				count: 16
+				id: "322AD4374611250B"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Веганам понравится"
+			tasks: [
+				{
+					id: "6438B18A828FCA66"
+					item: "farmersdelight:mixed_salad"
+					type: "item"
+				}
+				{
+					id: "4D37F850CC0855E0"
+					item: "farmersdelight:fruit_salad"
+					type: "item"
+				}
+				{
+					id: "670371649569DC31"
+					item: "farmersdelight:nether_salad"
+					type: "item"
+				}
+				{
+					id: "4AEDF7F6440AA4B0"
+					item: "farmersdelight:gleaming_salad"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Тут нет мяса\", \"color\": \"#60e65e\"}]}"
+			x: 14.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0B07C42DA243C3DE"]
+			id: "08B80FEEF282C79A"
+			rewards: [
+				{
+					id: "6B2E08277B3FF9EB"
+					item: "minecraft:rabbit_hide"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F46BDFBCDEA5537"
+					item: "createdeco:copper_coinstack"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Бабушкины блюда"
+			tasks: [
+				{
+					id: "18E1E3B6262BAD3D"
+					item: "farmersdelight:sweet_berry_cookie"
+					type: "item"
+				}
+				{
+					id: "033FA657435FCB13"
+					item: "farmersdelight:honey_cookie"
+					type: "item"
+				}
+				{
+					id: "3D059F15CF969DA1"
+					item: "farmersdelight:apple_pie"
+					type: "item"
+				}
+				{
+					id: "7DC8D01943EBA1FE"
+					item: "farmersdelight:chocolate_pie"
+					type: "item"
+				}
+				{
+					id: "28FD2A40573D5239"
+					item: "farmersdelight:sweet_berry_cheesecake"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Прямо из печки\", \"color\": \"#60e65e\"}]}"
+			x: 14.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B07C42DA243C3DE"]
+			id: "74BAA284DE404CF4"
+			rewards: [
+				{
+					count: 3
+					id: "312ED8DE4841D51D"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6B5FEA698559C340"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Освойте стиль кухни, где главный герой — рис."
+			tasks: [
+				{
+					id: "12F99F76271E6D46"
+					item: "farmersdelight:fried_rice"
+					type: "item"
+				}
+				{
+					id: "1E690560CDDBB5A4"
+					item: "farmersdelight:cooked_rice"
+					type: "item"
+				}
+				{
+					id: "0CADC82A90A11351"
+					item: "farmersdelight:mushroom_rice"
+					type: "item"
+				}
+				{
+					id: "16D15E2048200205"
+					item: "farmersdelight:roasted_mutton_chops"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Рисовое стадо\", \"color\": \"#60e65e\"}]}"
+			x: 15.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B07C42DA243C3DE"]
+			id: "4EFCAB89EE51CF49"
+			rewards: [
+				{
+					count: 2
+					id: "288AF5A24CD320F4"
+					item: "spelunkers_charm:old_miners_bundle"
+					type: "item"
+				}
+				{
+					id: "2A8A45878017FC49"
+					item: "createdeco:netherite_coinstack"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Сварите не просто суп, а порцию тепла и комфорта"
+			tasks: [
+				{
+					id: "093A457E657B27C7"
+					item: "farmersdelight:chicken_soup"
+					type: "item"
+				}
+				{
+					id: "29A3B359A0CAC12B"
+					item: "minecraft:beetroot_soup"
+					type: "item"
+				}
+				{
+					id: "6F220BBFF51B64A3"
+					item: "farmersdelight:vegetable_soup"
+					type: "item"
+				}
+				{
+					id: "0882A87101F8BD76"
+					item: "farmersdelight:pumpkin_soup"
+					type: "item"
+				}
+				{
+					id: "380634338C8DD9F6"
+					item: "farmersdelight:noodle_soup"
+					type: "item"
+				}
+				{
+					id: "6DCF33B4E54829FA"
+					item: "brewinandchewin:creamy_onion_soup"
+					type: "item"
+				}
+				{
+					id: "05BF43D174EDC349"
+					item: "farmersdelight:onion_soup"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Насыщенный комфорт\", \"color\": \"#60e65e\"}]}"
+			x: 15.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0B07C42DA243C3DE"]
+			id: "20C005989C326034"
+			rewards: [{
+				count: 2
+				id: "3F08AF1E7EEF0930"
+				item: "spelunkers_charm:old_miners_bundle"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Дорогая еда"
+			tasks: [
+				{
+					id: "54226FD90E62B236"
+					item: "farmersdelight:grilled_salmon"
+					type: "item"
+				}
+				{
+					id: "3AD4DDEAAA734074"
+					item: "farmersdelight:fish_stew"
+					type: "item"
+				}
+				{
+					id: "447F67F687E6AFA7"
+					item: "farmersdelight:rice_roll_medley_block"
+					type: "item"
+				}
+				{
+					id: "72C9EA62ECD19378"
+					item: "farmersdelight:squid_ink_pasta"
+					type: "item"
+				}
+				{
+					id: "6FB111F50BF6053A"
+					item: "farmersdelight:baked_cod_stew"
+					type: "item"
+				}
+				{
+					id: "3472A7A675C9FE00"
+					item: "farmersdelight:salmon_roll"
+					type: "item"
+				}
+				{
+					id: "3071573FB04B0A36"
+					item: "farmersdelight:cod_roll"
+					type: "item"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\": \"Рыбный рай\", \"color\": \"#60e65e\"}]}"
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1A3C066FA679229A"]
+			description: ["&6Кору&r можно получить, &bразрубив топором любое&r &6бревно&r &bна разделочной доске.&r"]
+			id: "5A42492D884C49B8"
+			rewards: [{
+				count: 9
+				id: "63BDF09A5EF17BD7"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			subtitle: "Я есть грут"
+			tasks: [{
+				id: "1CF057A42ADA0B5B"
+				item: "farmersdelight:tree_bark"
+				type: "item"
+			}]
+			x: 17.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1A3C066FA679229A"]
+			description: ["&6Помещайте&r различные растения в &bкомпостницу&r, &aчтобы на выходе получить&r &bкостную муку.&r"]
+			id: "4566417B96864485"
+			rewards: [{
+				id: "2CE0A9ECE791FDFF"
+				item: "spelunkers_charm:old_miners_bundle"
+				type: "item"
+			}]
+			subtitle: "Преобразователь"
+			tasks: [{
+				id: "76BDD23E96CF47F2"
+				item: "minecraft:composter"
+				type: "item"
+			}]
+			x: 19.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["54CE832E4AF70646"]
+			description: [
+				"&lПиво… мой единственный друг. &r"
+				"&b&lЕдинственный, кто меня не предавал.&r&r"
+			]
+			id: "4CF851238E47087B"
+			rewards: [
+				{
+					count: 2
+					id: "21BC865EBDD281A2"
+					item: "minecraft:brown_mushroom"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4A62075C74737AFF"
+					item: "minecraft:red_mushroom"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "221232D0978DF34F"
+					item: "minecraft:crimson_fungus"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "536EA089CC113C69"
+					item: "minecraft:warped_fungus"
+					type: "item"
+				}
+			]
+			subtitle: "Пенный знак качества"
+			tasks: [{
+				id: "4B595BA6BB3D114F"
+				item: "brewinandchewin:beer"
+				type: "item"
+			}]
+			x: 22.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2A7C3192DB58147A"]
+			description: [
+				"&lПлуг&r — это инструмент для &6масштабной вспашки&r земли. "
+				""
+				"&bЧтобы использовать его&r, прицепите к лошади, предварительно установив на него несколько мотыг. "
+				"&lПросто прокатитесь по полю&r — и плуг сделает за вас всю &6тяжёлую работу&r, превращая землю в готовые грядки."
+			]
+			id: "63527CD98DA648A5"
+			rewards: [
+				{
+					id: "6C6CCB1ABCFC8196"
+					item: {
+						Count: 1
+						id: "mcore:titanium_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B57F93E6D3F4D9F"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					count: 24
+					id: "264277F2344A36C0"
+					item: "createdeco:iron_coin"
+					type: "item"
+				}
+			]
+			subtitle: "Эффективная мотыга"
+			tasks: [{
+				id: "62BB20D410283850"
+				item: "astikorcarts:plow"
+				type: "item"
+			}]
+			title: "Кладовые"
+			x: 15.5d
+			y: -4.0d
+		}
+		{
+			description: [
+				"&eШаурма&r, начиненная &cжареной плотью&r неясного происхождения. "
+				"Возможно, это &lвесьма &nсомнительное&r&r сочетание, но что в наши дни &bне является странностью&r?"
+			]
+			id: "7A7184AA339B7F24"
+			invisible: true
+			rewards: [
+				{
+					id: "4D5C046A01626212"
+					item: "camping:grill"
+					type: "item"
+				}
+				{
+					id: "7D1CCB078A553E9A"
+					item: "minecraft:bundle"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "Новая кухня"
+			tasks: [{
+				id: "1CB5B888C01F4015"
+				item: "by_the_way_apocalypse_food:shawarma"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 20.5d
+			y: -1.8d
+		}
+		{
+			description: ["При&a приготовлении&r мяса, его свойства заражения &2падают&r. "]
+			id: "1A85A4B79B6CF9AC"
+			rewards: [
+				{
+					count: 2
+					id: "0B327C2568923C92"
+					item: "brewinandchewin:sweet_berry_jam"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BF356F1545732BF"
+					item: "brewinandchewin:glow_berry_marmalade"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "78E9193B341681CF"
+					item: "brewinandchewin:apple_jelly"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3D8D9C4951FB74EC"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			size: 1.2d
+			subtitle: "Мясник"
+			tasks: [
+				{
+					id: "73724160A8659B14"
+					item: "by_the_way_apocalypse_food:cookedelephant"
+					type: "item"
+				}
+				{
+					id: "032691239D8723E4"
+					item: "by_the_way_apocalypse_food:cookedbear"
+					type: "item"
+				}
+				{
+					id: "633BBB8F680AB14E"
+					item: "by_the_way_apocalypse_food:cookedgorilla"
+					type: "item"
+				}
+				{
+					id: "5D8658B08696CAC9"
+					item: "by_the_way_apocalypse_food:cookedemu"
+					type: "item"
+				}
+				{
+					id: "766C044E5D84E0FE"
+					item: "by_the_way_apocalypse_food:cookedrhino"
+					type: "item"
+				}
+				{
+					id: "741F8287225EBD00"
+					item: "by_the_way_apocalypse_food:cookedtiger"
+					type: "item"
+				}
+				{
+					id: "502D52D6C845479B"
+					item: "naturalist:cooked_bushmeat"
+					type: "item"
+				}
+			]
+			title: "Приготовленное мясо"
+			x: 22.0d
+			y: -3.0d
+		}
+	]
+	title: "Кулинария"
+}

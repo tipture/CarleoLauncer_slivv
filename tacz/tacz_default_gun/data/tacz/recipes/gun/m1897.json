@@ -1,0 +1,27 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "survival_instinct:aluminium"
+      },
+      "count": 7
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartsshotgun"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:m1897"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

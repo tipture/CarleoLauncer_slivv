@@ -1,0 +1,54 @@
+[
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "phase": "until_day10",
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "dimension": "minecraft:overworld",
+    "phase": "after_day50",
+    "mincount": 30,
+    "result": "deny"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "dimension": "minecraft:overworld",
+    "phase": "after_day50",
+    "mincount": 15,
+    "result": "default"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "dimension": "minecraft:overworld",
+    "mincount": 15,
+    "result": "deny"
+  },
+  {
+    "mob": "minecraft:husk",
+    "mincount": 6,
+    "result": "deny"
+  },
+  {
+    "mob": "minecraft:zombie_villager",
+    "mincount": 2,
+    "result": "deny"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "mincount": 50,
+    "incity": true,
+    "result": "deny"
+  },
+  {
+    "mob": "alexsmobs:cockroach",
+    "mincount": 1,
+    "result": "deny"
+  },
+  {
+    "mob": "minecraft:cave_spider",
+    "mincount": 3,
+    "result": "deny"
+  }
+]

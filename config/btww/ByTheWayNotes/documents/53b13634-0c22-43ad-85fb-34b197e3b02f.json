@@ -1,0 +1,199 @@
+{
+  "id": "53b13634-0c22-43ad-85fb-34b197e3b02f",
+  "type": "VANILLA_BOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1790791851325,
+  "updatedAt": 1790794180028,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "14 Октября\nСтою у бронестекла и \nсмотрю вниз. В центре \nшахты каркас ракеты \nвыглядит монументально, \nно работы по маршевому \nдвигателю на нулевом \nуровне идут с колоссаль\nным скрипом.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Карл вложил в эту лунную программу десятки миллионов долларов. Его цель \nпредельно ясна - зало\nжить фундамент новой \nжизни.\nДля него это проект века, и терпение руководства \nна пределе. Он ясно дал \nпонять: если двигатель непокажет стабильную тягу до конца месяца, ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "финансирование перекроютсо всеми вытекающими.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "21 Октября\nПрофессор Легатов \nсовершенно не соответ\nствует своей должности. \nЕго халатность и само\nуверенность нас \nпохоронят. Сегодня он в \nприказном порядке сокра\nтил время охлаждения \nкриогенных магистралей и самовольно взвинтил \nдавление в топливном",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "контуре, пытаясь подо\nгнать отчетность под \nграфик Карла.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Когда запустили продувочные насосы, гул разнесся по всем ярусам шахты, а \nдатчики давления зашкаливали в красной зоне. Я \nпрямым текстом сказал \nЛегатову, что его расчеты ошибочны и форсунки \nразорвет при детонации.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Он только отмахнулся, \nназвал меня паникером и \nпригрозил немедленным \nувольнением. Его вопи-\nющая некомпетентность \nставит крест на всей \nпрограмме. Завтра \nгенеральный прожиг. Если мы угробим стенд, Карл \nнам этого не простит.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Ведущий инженер \nКравченко",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "October 14\nStanding by the reinforced glass, looking down. In the \ncenter of the shaft, the \nrocket's frame looks monu\nmental, but work on the mainengine down at level zero isgrinding along with massive friction.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Karl poured tens of millionsof dollars into this lunar \nprogram. His goal is crystalclear: to lay the foundation for a new life. For him, this \nis the project of the \ncentury, and the leader\nship's patience is wearing \nthin. He made it plain: if the engine doesn't show stable \nthrust by the end of the \nmonth,",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "the funding will be cut off, \nwith all that implies.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "October 21\nProfessor Legatov is \ncompletely unfit for his \nposition. His negligence and arrogance are going to \nbury us. Today, by direct \norder, he cut short the \ncooldown cycle for the \ncryogenic lines and \narbitrarily cranked up the pressure in the fuel loop, \ntrying to tailor",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "the reports to Karl’s \nschedule.\nWhen the purge pumps \nkicked in, the hum echoed \nacross every tier of the \nshaft, and the pressure \ngauges were pinned in the \nred. I told Legatov straight to his face that his math \nwas dead wrong and the \ninjectors would tear apart upon detonation.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "He just brushed me off, \ncalled me an alarmist, and \nthreatened immediate \ntermination. His blatant incompetence spells doom for theentire program. Tomorrow isthe main hot-fire test. If \nwe wreck the test stand, \nKarl won't forgive us.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Lead Engineer \nKravchenko",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

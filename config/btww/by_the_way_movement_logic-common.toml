@@ -1,0 +1,42 @@
+#Штраф к скорости передвижения в процентах за каждую единицу брони.
+#Пример: 0.8 означает 0.8% за единицу; 20 единиц брони дают суммарный вес 16%.
+#Range: 0.0 ~ 100.0
+weightPerArmor = 0.8
+#Максимальный суммарный вес брони в процентах, при котором разрешён перекат.
+#Если вес равен этому значению или превышает его, перекат блокируется.
+#Range: 0.0 ~ 100.0
+maxWeightForDodge = 16.8
+#Чувствительность дистанции переката в десятых долях.
+#Рабочее значение равно указанному числу / 10.
+#Чем больше значение, тем сильнее вес брони уменьшает импульс переката.
+#Range: 0.0 ~ 100.0
+dodgeDistanceSensitivity = 15.0
+#Множитель дополнительной стоимости переката за внутреннюю единицу веса брони.
+#Итоговая стоимость = 4 + округление(суммарный вес * это значение).
+#Range: 0.0 ~ 100.0
+featherCostPerWeight = 25.0
+#Множитель ускорения погружения в процентах за тик для веса выше порога переката.
+#Range: 0.0 ~ 100.0
+sinkMultiplier = 100.0
+#Максимальная скорость погружения в воде в процентах от одного блока за тик.
+#Range: 0.0 ~ 100.0
+maxSinkSpeed = 100.0
+#Постоянный штраф к скорости плавания от суммарного веса брони.
+#Влияет на горизонтальное движение и скорость всплытия.
+#Итоговая скорость = базовая скорость / (1 + суммарный вес * это значение).
+#0.0 отключает штраф. Значение 5.0 замедляет примерно в 1.84 раза у стандартного порога переката.
+#Range: 0.0 ~ 10.0
+swimWeightSensitivity = 5.0
+#Чёрный список предметов и оружия, с которыми перекат запрещён.
+#Поддерживаются два формата:
+#1) Обычный или модовый предмет — полный ID вида namespace:item.
+#   Примеры: minecraft:tnt, minecraft:diamond_sword, another_mod:some_item.
+#2) Вариант оружия TACZ — NBT-поле и его значение через знак '='.
+#   Пример: GunId=tacz:ak47.
+#Единственный флаг: |main_hand — только основная рука.
+#Примеры для обеих рук: minecraft:tnt, GunId=tacz:ak47.
+#Примеры только для основной руки: minecraft:tnt|main_hand, GunId=tacz:ak47|main_hand.
+#Без флага любая запись блокирует перекат в обеих руках.
+#Флаг |main_hand ограничивает проверку только основной рукой.
+weaponBlacklist = ["GunId=tacz:ak12", "GunId=tacz:ak74m", "GunId=tacz:hcar", "GunId=tacz:hm50b", "GunId=tacz:m1866", "GunId=tacz:m1897", "GunId=tacz:mcx_spear_lt", "GunId=tacz:mk18", "GunId=tacz:mrad", "GunId=tacz:pkm", "GunId=tacz:qr_24", "GunId=tacz:scar_mk20", "GunId=tacz:svd", "GunId=tacz:urgi", "GunId=tacz:aa12", "GunId=tacz:ai_awp", "GunId=tacz:ak47", "GunId=tacz:aug", "GunId=tacz:db_long", "GunId=tacz:fn_evolys", "GunId=tacz:fn_fal", "GunId=tacz:g36k", "GunId=tacz:hk416d", "GunId=tacz:hk_g3", "GunId=tacz:kar98", "GunId=tacz:m1014", "GunId=tacz:m107", "GunId=tacz:m16a1", "GunId=tacz:m16a4", "GunId=tacz:m249", "GunId=tacz:m4a1", "GunId=tacz:m700", "GunId=tacz:m870", "GunId=tacz:m95", "GunId=tacz:minigun", "GunId=tacz:mk14", "GunId=tacz:qbz_191", "GunId=tacz:qbz_95", "GunId=tacz:rpg7", "GunId=tacz:rpk", "GunId=tacz:scar_h", "GunId=tacz:scar_l", "GunId=tacz:sks_tactical", "GunId=tacz:spas_12", "GunId=tacz:spr15hb", "GunId=tacz:springfield1873", "GunId=tacz:type_81"]
+

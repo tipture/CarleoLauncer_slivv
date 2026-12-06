@@ -1,0 +1,299 @@
+{
+  "id": "70889ee3-ef9a-4619-8a28-8c2295c5da53",
+  "type": "NOTEBOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1787963425096,
+  "updatedAt": 1787963931579,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Завтра ухожу. Назад, в \nхалупу. Она лучше. \nВсё лучше, чем эта \nмногоэтажка. \nДумал, окраина тишина. \nОказалось нет. Миф. \nДурацкий миф. \nНе живите в городе. \nТут стены дышат.\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Наконец-то вернулся. \nСколько меня не было? \nЯ сбился. Сбился со \nсчёта. Или сбился с ума.Какая разница.\n\nЧёрт. Код. Код от \nвитрины. Сукааа! \nНенавижу себя. Лапух. \nСтарый лапух.\n\nСоберись, Генри.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Код ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "886539",
+              "color": 7420571,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": ". НЕТ. Блять. Не он.\n676539? Тоже нет.\n675639 - ДА... Откроется думаю.. Боже, я чуть не сдох. \n\nНадо отлить чтоли..\n\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Возвращаюсь. Сижу. \nСмотрю на сейф. \nВдруг забуду? Нет. \nЯ запомнил. Я всё \nзаписываю.\nКод ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "785639",
+              "color": 2652725,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": ".\nИли нет? Подожди.\n\nПервые четыре цифры это год? 78? Нет, не можетбыть.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Чёрт, я перепутал. В \nпрошлый раз было \n785639, но я же его поменял? Или нет? Или да?\nЯ менял код? Да, нет. \nЯ менял код после того раза. Когда забыл. Сука!\n\nСтарый был 785639. \nНовый… Новый я не \nзаписал. Сука. Или что? Или это он?",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Я помню только, что \nпоследние три это 639. \nЭто точно А начало 67? Или 78? Нет, 67 это \nбыло неправильно. \nЯ пробовал 67, не \nподошло.\n\nЗначит, новый \nначинается с 78, но не \n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "786593",
+              "color": 2652725,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": ", потому что это старый.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "786539 я пробовал? Да, пробовал. Не подошло.\n\nОстаётся ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "789639",
+              "color": 1523493,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "? Или \n783639?\nЗначит точно \nначинается с 78?\nБлять. \nПора засыпать. \nЯ запутался.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Tomorrow I’m leaving. \nBack to the hut. It’s \nbetter. Everything’s \nbetter than this high‑rise.I thought the outskirts \nwere quiet. But it turns \nout they’re not. \nIt’s a myth. A stupid myth.Don’t live in the city. \nThe walls here are alive.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Finally back. \nHow long was I gone? \nI lost track. Lost count. \nOr lost my mind. What's \nthe difference.\n\nDamn. Code. Code for the display case. Fuck! \nI hate myself. Lapukh.\nOld Lapukh.\n\nPull yourself together, Henry.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Code ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "886539",
+              "color": 7420571,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": ". NO. Fuck.\nNot him.\n676539? No, either.\n675639 - YES... I think it’llopen... God, I almost died. \n\nI need to take a leak or something...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I’m coming back. I'm sitting. \nI’m looking at the safe.\nWhat if I forget? No. \nI remember. I’m writing \neverything down.\nCode ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "785639",
+              "color": 2652725,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": ".\nOr not? Wait.\n\nAre the first four digits \nthe year? 78? No, that can’t be.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Damn, I got it mixed up. \nLast time it was 785639, \nbut I changed it, right? \nOr not? Or yes?\nDid I change the code? \nYes, no.\nI changed the code afterthat time. When I forgot. \nBitch!\nThe old one was 785639. \nThe new one… I didn’t write down the new one BitchOr what? Or is it him?",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I only remember that the last three are 639. \nIs that right? And is the beginning 67? Or 78? \nNo, 67 was wrong. I tried 67, it didn’t work.\n\nSo the new one starts \nwith 78, but not ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "786593",
+              "color": 2652725,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": ", \nbecause that’s the old \none.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Did I try 786539? Yes, I \ntried it. It didn’t work.\n\nIs it still 789639? \nOr 783639?\nSo it definitely starts \nwith 78?\nFuck. \nIt’s time to go to sleep.\nI’m confused.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

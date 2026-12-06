@@ -1,0 +1,29 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:casing_762x25"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "minecraft:gunpowder"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "create:copper_nugget"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "ammo",
+    "group": "pd_cartridges",
+    "id": "tacz:762x25",
+    "count": 1
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

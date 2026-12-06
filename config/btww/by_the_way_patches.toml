@@ -1,0 +1,29 @@
+
+#Клиентские настройки отображения. Применяются локально и не используются сервером.
+[client]
+	#Множитель громкости выстрелов Gunfire Overhaul. 0 — выключить, 1 — исходная громкость.
+	#Range: 0.0 ~ 1.0
+	gunfire_volume = 0.35
+	#ID предметов, скрываемых в руках трупа (основная и вторая рука).
+	hidden_items = ["tacz:modern_kinetic_gun"]
+
+#Общие игровые настройки, используемые клиентом и сервером.
+[common]
+
+	[common.bullet_passable]
+		#ID блоков, через которые снаряды (пули и стрелы) проходят как сквозь воздух.
+		#Не более 4096 записей, не более 256 символов в ID. Некорректный список заменяется значением по умолчанию.
+		bullet_passable_blocks = ["doomsday_decoration:ironnetting", "doomsday_decoration:wiremesh_2", "doomsday_decoration:ironplate_1", "doomsday_decoration:ironplate_3", "doomsday_decoration:wiremesh_3", "doomsday_decoration:cornerironmesh", "doomsday_decoration:cornerwiremesh", "doomsday_decoration:ironstaircase"]
+
+	[common.starter_kit]
+		#Выдавать стартовый предмет новым игрокам.
+		enabled = true
+		#ID предмета, выдаваемого игроку при первом входе.
+		item_id = "ftbquests:book"
+
+	[common.curioscompat]
+		#ID предметов, которые не экипируются автоматически в слоты Curios при получении всех вещей из трупа.
+		blacklisted_items = []
+		#Автоматически экипировать из трупа предметы с проклятием несъёмности.
+		transfer_cursed_items = false
+

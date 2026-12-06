@@ -1,0 +1,35 @@
+
+["Lock System"]
+	#Whitelist of containers that can be locked, with individual chances.
+	#Format: "modid:block_id,chance" or "#modid:tag_id,chance".
+	#Chance is from 0 to 100.
+	#Example: "minecraft:chest,50".
+	#If empty, no containers will be locked.
+	LockContainers = ["minecraft:chest, 6", "minecraft:barrel, 8", "#by_the_way_lock_system:trunk, 10"]
+	#Items that can break locks.
+	#Format: "modid:item,chance".
+	#Chance is from 0 to 100.
+	LockBreakerItems = ["survival_instinct:wrench_mace, 30", "survival_instinct:hand_axe, 45", "survival_instinct:pipe_wrench_mace, 70", "minecraft:diamond_axe, 65", "minecraft:netherite_axe, 100", "survival_instinct:lever_mace, 100", "zombiekit:crowbar, 60", "zombiekit:netherite_crowbar, 80", "minecraft:wooden_axe, 15", "minecraft:stone_axe, 30", "minecraft:iron_axe, 50", "minecraft:golden_axe, 45", "dixtas_armory:wooden_battle_axe_two_handed, 35", "dixtas_armory:stone_battle_axe_two_handed, 50", "dixtas_armory:iron_battle_axe_two_handed, 65", "dixtas_armory:golden_battle_axe_two_handed, 60", "dixtas_armory:diamond_battle_axe_two_handed, 80", "dixtas_armory:netherite_battle_axe_two_handed, 100", "survival_instinct:greataxe_stop_sing_broken, 35", "mcore:steel_axe, 65", "mcore:titanium_axe, 75", "survival_instinct:fire_axe, 50"]
+	#Cooldown in ticks after a lock break attempt (20 ticks = 1 second).
+	#Range: 0 ~ 1000
+	LockBreakerCooldown = 160
+	#BlockEntity types that will NEVER be locked.
+	#Format: "modid:block_id".
+	BlockLockBlacklist = ["dyairdrop:airdroplarge"]
+	#Multiplier for the time it takes to break a locked container.
+	#1.0 = normal speed, 7.0 = 7x longer.
+	#Range: 1.0 ~ 100.0
+	LockedBreakTimeMultiplier = 7.0
+	#Chance (0-100) to get bonus loot when successfully picking a lock.
+	#Range: 0.0 ~ 100.0
+	LockpickBonusChance = 50.0
+	#Loot table used for bonus loot when pick is successful.
+	#Format: "modid:path".
+	LockpickBonusLootTable = "by_the_way_lock_system:chests/lockpick_bonus"
+
+["Lost Cities Integration"]
+	#List of Lost Cities building IDs where locks are FORCED ON.
+	LostCitiesStructureOverride = []
+	#List of Lost Cities building IDs where locks are FORCED OFF.
+	LostCitiesStructureBlacklist = []
+

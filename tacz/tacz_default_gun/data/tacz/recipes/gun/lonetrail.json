@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "item": "zombiekit:rubber"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartspistol"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:lonetrail",
+    "attachments": {
+      "scope": "tacz:scope_contender"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

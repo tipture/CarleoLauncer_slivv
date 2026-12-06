@@ -1,0 +1,39 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 12
+    },
+    {
+      "item": {
+        "item": "survival_instinct:aluminium"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "item": "zombiekit:rubber"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartssmg"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:hk_mp7a1"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,39 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "item": "survival_instinct:aluminium"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "item": "zombiekit:rubber"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartsrifle"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartspistol"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:spr15hb"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "339bdc32-00f2-4043-a1d5-7e82f1b26cc3",
+  "type": "NOTEBOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1786755167180,
+  "updatedAt": 1786755224967,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "День 1\nЭти суки нашли нас...\nЯ же знал, что не стоилобрать тот сраный байк!\nДжош идиот, теперь      валяется 1 мёртвым. \nПытался сбежать но онинас окружили. Он вроде убил парочку мразей, ноумер. \nДжош....   Я спрятался на крыше, вроде меня не    видели, но тут нет еды",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "и воды мало. Не знаю    сколько протяну.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "День 2\nОказывается Джош        спрятал на крыше ром. А я думал почему он так  часто здесь ошивался.\nЕбучий Джек Воробей....",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "День 3\nДжош ебучий ты ублюдокзря я за тобой пошёл....\nМама, папа, Кристина,    сынок. Простите меня,   я иду к вам...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Day 1\nThese bastards found us\nI knew I shouldn’t have   taken that damn bike!\nJosh is an idiot, now he’s lying there dead.\nI tried to escape, but     they surrounded us. \nHe seemed to have killed a  couple of scum, but    he’s dead.\nJosh.... I hid on the roof; \nI don’t think they saw me, ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "but there’s no food here.\nAnd there’s not much \nwater. I don’t know how   long I’ll last.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Day 2\nIt turns out Josh hid rumon the roof. And I was   wondering why he was    hanging around here so often.\nFucking Jack Sparrow....",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Day 3\nJosh you fucking bastardI shouldn’t have followedyou....\nMom, Dad, Christina, son. \nForgive me, I’m coming to you...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

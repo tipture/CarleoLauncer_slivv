@@ -1,0 +1,669 @@
+{
+  "config_version": "2.0.35",
+  "config_datetime": "2026-09-15_17-54-37",
+  "general": {
+    "disable_all_structures": false,
+    "prevent_structure_overlap": false,
+    "enable_global_spacing_and_separation_modifier": true,
+    "global_spacing_and_separation_modifier": 1.1
+  },
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "minecraft:ancient_city",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:desert_pyramid",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:mansion",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:monument",
+      "is_disabled": true,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ocean_ruin_cold",
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ocean_ruin_warm",
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:pillager_outpost",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ruined_portal",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ruined_portal_desert",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ruined_portal_jungle",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ruined_portal_mountain",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ruined_portal_nether",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ruined_portal_ocean",
+      "is_disabled": true,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:ruined_portal_swamp",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:stronghold",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:village_desert",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:village_plains",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:village_savanna",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:village_snowy",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "minecraft:village_taiga",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:ancient_dungeon",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:desert_structures",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:level_three_ruins",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:level_two_ruins",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:level_two_ruins_pool",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:lost_soul_city",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:lost_soul_dungeon",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:ocean_fortress",
+      "is_disabled": true,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:ocean_ruins",
+      "is_disabled": true,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:pumpkin_ruins",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:sculk_dungeon",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "philipsruins:start_nether_ruin",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "survival_instinct:gas_station",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "survival_instinct:military_camp",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "survival_instinct:mini_market",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "survival_instinct:old_road",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "survival_instinct:pharmacy",
+      "is_disabled": true
+    },
+    {
+      "name": "survival_instinct:suburban_house",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "survival_instinct:survivor_house",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "survival_instinct:the_farm",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "tlou:domknig",
+      "is_disabled": true
+    },
+    {
+      "name": "tlou:domnadereve",
+      "is_disabled": true
+    },
+    {
+      "name": "zombiekit:gas_station",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "zombiekit:gathering_camps",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "zombiekit:jungle_shelter",
+      "is_disabled": true
+    },
+    {
+      "name": "zombiekit:pond",
+      "is_disabled": true
+    },
+    {
+      "name": "zombiekit:prison",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    },
+    {
+      "name": "zombiekit:shelter",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river"
+      ]
+    },
+    {
+      "name": "zombiekit:touring_car",
+      "is_disabled": true,
+      "override_global_biome_check": false,
+      "enable_biome_check": false,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#is_river",
+        "#is_ocean",
+        "#is_beach"
+      ]
+    }
+  ],
+  "structure_sets": [
+    {
+      "spacing": 228,
+      "separation": 92,
+      "name": "dungeoncrawl:dungeons",
+      "is_disabled": false,
+      "salt": 15387393,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": true,
+      "structure_weights": {
+        "dungeoncrawl:dungeon": 1
+      }
+    },
+    {
+      "name": "minecraft:buried_treasures",
+      "is_disabled": false,
+      "salt": 0,
+      "frequency": 0.19999999,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "minecraft:buried_treasure": 1
+      }
+    },
+    {
+      "name": "minecraft:mineshafts",
+      "is_disabled": false,
+      "salt": 1,
+      "frequency": 0.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "minecraft:mineshaft": 1,
+        "minecraft:mineshaft_mesa": 1
+      }
+    },
+    {
+      "spacing": 40,
+      "separation": 10,
+      "name": "minecraft:ruined_portals",
+      "is_disabled": false,
+      "salt": 1,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "minecraft:ruined_portal": 1,
+        "minecraft:ruined_portal_nether": 1,
+        "minecraft:ruined_portal_swamp": 1,
+        "minecraft:ruined_portal_mountain": 1,
+        "minecraft:ruined_portal_jungle": 1,
+        "minecraft:ruined_portal_ocean": 1,
+        "minecraft:ruined_portal_desert": 1
+      }
+    },
+    {
+      "name": "minecraft:strongholds",
+      "is_disabled": false,
+      "salt": 1,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "minecraft:stronghold": 1
+      }
+    },
+    {
+      "spacing": 50,
+      "separation": 49,
+      "name": "survival_instinct:gas_station",
+      "is_disabled": false,
+      "salt": 2147483647,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:gas_station": 1
+      }
+    },
+    {
+      "spacing": 54,
+      "separation": 35,
+      "name": "survival_instinct:hardware_store",
+      "is_disabled": false,
+      "salt": 2147483647,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:hardware_store": 1
+      }
+    },
+    {
+      "spacing": 38,
+      "separation": 37,
+      "name": "survival_instinct:military_camp",
+      "is_disabled": false,
+      "salt": 1423588136,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:military_camp": 1
+      }
+    },
+    {
+      "spacing": 62,
+      "separation": 45,
+      "name": "survival_instinct:mini_market",
+      "is_disabled": false,
+      "salt": 2147483647,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:mini_market": 1
+      }
+    },
+    {
+      "spacing": 44,
+      "separation": 35,
+      "name": "survival_instinct:pharmacy",
+      "is_disabled": false,
+      "salt": 2147483647,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:pharmacy": 1
+      }
+    },
+    {
+      "spacing": 36,
+      "separation": 20,
+      "name": "survival_instinct:suburban_house",
+      "is_disabled": false,
+      "salt": 975575377,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:suburban_house": 1
+      }
+    },
+    {
+      "spacing": 50,
+      "separation": 35,
+      "name": "survival_instinct:survivor_camp",
+      "is_disabled": false,
+      "salt": 772956818,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:survivor_camp": 1
+      }
+    },
+    {
+      "spacing": 58,
+      "separation": 37,
+      "name": "survival_instinct:survivor_house",
+      "is_disabled": false,
+      "salt": 657921260,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:survivor_house": 1
+      }
+    },
+    {
+      "spacing": 68,
+      "separation": 32,
+      "name": "survival_instinct:the_farm",
+      "is_disabled": false,
+      "salt": 876957759,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "structure_weights": {
+        "survival_instinct:the_farm": 1
+      }
+    },
+    {
+      "spacing": 484,
+      "separation": 60,
+      "name": "underground_bunkers:minor_structures",
+      "is_disabled": false,
+      "salt": 734441625,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": true,
+      "structure_weights": {
+        "underground_bunkers:underground_bunker": 1
+      }
+    }
+  ],
+  "structure_template_pools": []
+}

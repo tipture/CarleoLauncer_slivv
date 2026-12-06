@@ -1,0 +1,60 @@
+{
+	id: "0A3C2AD89D2CCB1B"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					Damage: 0
+					GunCurrentAmmoCount: 75
+					GunFireMode: "AUTO"
+					GunId: "tacz:fn_evolys"
+					HasBulletInBarrel: 1b
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					Damage: 0
+					GunCurrentAmmoCount: 40
+					GunFireMode: "AUTO"
+					GunId: "tacz:rpk"
+					HasBulletInBarrel: 1b
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					Damage: 0
+					GunCurrentAmmoCount: 75
+					GunFireMode: "AUTO"
+					GunId: "tacz:m249"
+					HasBulletInBarrel: 1b
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					Damage: 0
+					GunCurrentAmmoCount: 1
+					GunFireMode: "SEMI"
+					GunId: "tacz:rpg7"
+					HasBulletInBarrel: 1b
+				}
+			}
+		}
+	]
+	title: "Оружие_1"
+}

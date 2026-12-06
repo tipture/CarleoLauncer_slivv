@@ -1,0 +1,163 @@
+{
+  "id": "7f6c761d-a682-433c-83d8-4aa7d0b6b655",
+  "type": "VANILLA_BOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1787962732670,
+  "updatedAt": 1787963117700,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Мои записи. Для тех, кто \nпридёт после.\n\nЭти стены были моим \nспасением и моей тюрьмой.Когда начался Ужас, я \nзаперся здесь. Я был \nслепым пастырем, который бросил своё стадо на \nрастерзание волкам. Я \nслышал их крики за \nдверью…и не открыл.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Моя вера была не крепче \nстекла, она разбилась от \nпервого же удара.\nНо потом пришли они. Рик иего люди. Грешники, воины,потерянные души. Они далимне шанс искупить вину.\nЭта церковь снова стала \nДомом Божьим. ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Мы хоронили здесь друзей,крестили детей, молились о спасении. Я находил в \nмолитвах силы, которых \nво мне не было. Я снова научился верить, видеть егоплан в этом хаосе.\nНо слишком много крови \nпролилось на эту святую землю.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Слишком много теней \nпрошлого смотрит на меня с этих стен. Иногда, в \nтишине, мне кажется, что я слышу за дверью те самыеголоса, которым не открыл.Этот дом прощения стал \nнапоминанием о моём \nглавном грехе.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Я должен уйти. Не потому, что потерял веру, а чтобы найти её снова в новом \nместе. Чтобы моё прошлое не навлекло беду на тех, \nкого я теперь люблю. \nПрости меня, Господи, и \nнаправь мой путь. Я иду в темноту, чтобы нести в \nнеё свет. Или чтобы в нём сгореть.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "     \n\n\n\n\n\n        Отец Гэбриэль.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "My notes. For those who willcome after.\n\nThese walls were my salvation and my prison. When the Horror began, I locked \nmyself in here. I was a blindshepherd who abandoned \nhis flock to be torn apart \nby wolves. I heard their \ncries behind the door… \nand I didn’t open it.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "My faith was no stronger \nthan glass; it shattered at \nthe very first blow.\nBut then they came. Rick andhis people. Sinners, \nwarriors, lost souls. \nThey gave me a chance to atone for my guilt.\nThis church once again\n became the House of God.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "We buried our friends here,baptized children, and prayed for salvation. I found in prayers the strength that Ididn’t have within me. I learned to believe again, to see \nHis plan in this chaos. But \ntoo much blood has been \nshed on this holy land.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Too many shadows of the \npast are looking at me from these walls. Sometimes, in \nthe silence, it seems to me \nthat I hear those same \nvoices behind the door, the ones I didn’t open. \nThis house of forgiveness has become a reminder of \nmy main sin.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I have to leave. Not \nbecause I lost my faith, but to find it again in a new\nplace. So that my past \ndoesn't bring trouble to \nthose, who I love now. \nForgive me, Lord, and\nguide my path. I go into the darkness to bring light into it. Or to burn in it.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "\n\n\n\n\n\n        Gabriel's father.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

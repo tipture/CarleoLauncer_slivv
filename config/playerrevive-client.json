@@ -1,0 +1,8 @@
+{
+  "disableMusic": true,
+  "bleedingMusicVolume": 0.75373137,
+  "countdownMusicVolume": 0.74626863,
+  "bleeding": {
+    "giveUpSeconds": 5
+  }
+}

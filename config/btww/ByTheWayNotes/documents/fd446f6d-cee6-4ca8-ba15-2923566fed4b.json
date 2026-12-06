@@ -1,0 +1,195 @@
+{
+  "id": "fd446f6d-cee6-4ca8-ba15-2923566fed4b",
+  "type": "NOTEBOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1787959511263,
+  "updatedAt": 1787959866838,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Алёна, если ты найдёшь эту записку я жив. Но \nвсё идёт к чёрту.\n\nМы с ребятами бежали \nпо трассе, пытались \nуйти от стаи, как вдруг перед нами встал этот...огромный зомби... ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Он схватил Артура и \nпросто швырнул его в \nсторону. Я даже не \nуспел понять, жив ли он..\nМы с тобой рванули \nпрочь, но вокруг уже \nбыла куча этих тварей. В этой давке мы потеряли друг друга. \nЯ пытался тебя найти, \nкричал, но зомби были \nвезде. \n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Пришлось бежать одному\n\nВыбрался к какой-то \nбашне, заперся внутри. \nОни ломились в дверь,\nно потом ушли. Осмотрелся оказалось, я ранен. \nРука будто горит, \nболь адская. Уснул \nтолько потому, что \nмешок был с собой.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Утром чувствовал себя отвратительно, но всё \nравно пошёл искать \nтебя. Вернулся на то \nместо... Тебя там не \nбыло. Силы на нуле, \nпришлось возвращаться.Еды почти нет есть \nтолько твои любимые \nчипсы : ) ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Нашёл наверху рацию, \nпытался связаться с \nкем-нибудь... даже с \nтобой. \n\nБезответно.\n\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Алёна, я не брошу тебя. Если ты увидишь эту ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "\n",
+              "color": 2826520,
+              "bold": true,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "записку жди меня здесь. \nЯ вернусь. Обязательно.\n\n\n\n\n\n\n               ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "\n             ",
+              "color": 10296348,
+              "bold": true,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            },
+            {
+              "text": "   Твой Рома",
+              "color": 2169364,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Alena, if you find this \nnote, I’m alive. But everything is going to hell.\n\nThe guys and I were \nrunning along the \nhighway, trying to get \naway from the pack, \nwhen suddenly this...\nhuge zombie stood in \nfront of us...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "He grabbed Arthur and \nsimply threw him aside. \nI didn’t even have time tofigure out if he was alive.\nYou and I ran away, but \nthere were already a \nbunch of those \ncreatures all around. \nIn that stampede, we lost each other. I tried to \nfind you, I shouted, but \nthe zombies were \neverywhere.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I had to run alone.\n\nI made it to some tower \nand locked myself inside.\nThey were banging on thedoor, but then they left. \nI looked around and \nrealized I was wounded.\nMy arm feels like it’s on \nfire, the pain is unbea\nrable. I only managed to fall asleep because I hadthe bag with me.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "This morning I felt awful, but I still went to look \nfor you. I went back to \nthat place... You weren’t \nthere. I’m out of energy, so I had to go back. \nThere’s almost no food \nleft—only your favorite chips : )",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I found a radio upstairs, tried to contact someone..even you. \n\nNo response.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Alena, I won’t leave you. If you see this note, wait for me here. \nI'll be back. Necessarily.\n\n\n\n\n\n\n               \n               \n                   Your Roma",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

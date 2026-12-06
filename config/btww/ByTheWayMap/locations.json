@@ -1,0 +1,1641 @@
+[
+  {
+    "id": "tlou_abandoned_militarybase",
+    "title": {
+      "en_us": "ABANDONED MILITARY BASE",
+      "ru_ru": "ЗАБРОШЕННАЯ ВОЕННАЯ БАЗА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:abandoned_militarybase",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_abandonedcar",
+    "title": {
+      "en_us": "ABANDONED CAR",
+      "ru_ru": "БРОШЕННАЯ МАШИНА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:abandonedcar",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_abandonedtower",
+    "title": {
+      "en_us": "ABANDONED TOWER",
+      "ru_ru": "ЗАБРОШЕННАЯ БАШНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:abandonedtower",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_ambar",
+    "title": {
+      "en_us": "BARN",
+      "ru_ru": "АМБАР"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:ambar",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_apartments",
+    "title": {
+      "en_us": "APARTMENTS",
+      "ru_ru": "КВАРТИРЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:apartments",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_banditcamp",
+    "title": {
+      "en_us": "BANDIT CAMP",
+      "ru_ru": "ЛАГЕРЬ БАНДИТОВ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:banditcamp",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_banditcamp2",
+    "title": {
+      "en_us": "BANDIT CAMP",
+      "ru_ru": "ЛАГЕРЬ БАНДИТОВ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:banditcamp2",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_banditcamp3",
+    "title": {
+      "en_us": "BANDIT CAMP",
+      "ru_ru": "ЛАГЕРЬ БАНДИТОВ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:banditcamp3",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_banditcamp4",
+    "title": {
+      "en_us": "BANDIT CAMP",
+      "ru_ru": "ЛАГЕРЬ БАНДИТОВ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:banditcamp4",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_bandithouse",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:bandithouse",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_bighouse1",
+    "title": {
+      "en_us": "LARGE HOUSE",
+      "ru_ru": "БОЛЬШОЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:bighouse1",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_church",
+    "title": {
+      "en_us": "CHURCH",
+      "ru_ru": "ЦЕРКОВЬ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:church",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_crashedairplane",
+    "title": {
+      "en_us": "CRASHED AIRPLANE",
+      "ru_ru": "РАЗБИВШИЙСЯ САМОЛЕТ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:crashedairplane",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_crashedairplane2",
+    "title": {
+      "en_us": "CRASHED AIRPLANE",
+      "ru_ru": "РАЗБИВШИЙСЯ САМОЛЕТ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:crashedairplane2",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_domknig",
+    "title": {
+      "en_us": "BOOK HOUSE",
+      "ru_ru": "ДОМ С КНИГАМИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:domknig",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_domlesnika",
+    "title": {
+      "en_us": "FORESTER'S HOUSE",
+      "ru_ru": "ДОМ ЛЕСНИКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:domlesnika",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_domnadereve",
+    "title": {
+      "en_us": "TREE HOUSE",
+      "ru_ru": "ДОМ НА ДЕРЕВЕ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:domnadereve",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_domsteplicei",
+    "title": {
+      "en_us": "GREENHOUSE HOUSE",
+      "ru_ru": "ДОМ С ТЕПЛИЦЕЙ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:domsteplicei",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_gas_station",
+    "title": {
+      "en_us": "GAS STATION",
+      "ru_ru": "ЗАПРАВКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:gas_station",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_gas_station2",
+    "title": {
+      "en_us": "GAS STATION",
+      "ru_ru": "ЗАПРАВКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:gas_station2",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house1",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house1",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house2",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house2",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house3",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house3",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house4",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house4",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house5",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house5",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house6",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house6",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house7",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house7",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house8",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house8",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_house9",
+    "title": {
+      "en_us": "ABANDONED HOUSE",
+      "ru_ru": "ЗАБРОШЕННЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:house9",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_hunterhouse",
+    "title": {
+      "en_us": "HUNTER'S HOUSE",
+      "ru_ru": "ДОМ ОХОТНИКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:hunterhouse",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_mini_bunker",
+    "title": {
+      "en_us": "SMALL BUNKER",
+      "ru_ru": "МАЛЫЙ БУНКЕР"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:mini_bunker",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_prison",
+    "title": {
+      "en_us": "PRISON",
+      "ru_ru": "ТЮРЬМА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:prison",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_radiobase",
+    "title": {
+      "en_us": "RADIO BASE",
+      "ru_ru": "РАДИОБАЗА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:radiobase",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "by_the_way_radiotowers_radiotower",
+    "title": {
+      "en_us": "RADIO TOWER",
+      "ru_ru": "РАДИОВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "by_the_way_radiotowers:radiotower",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_ruin1",
+    "title": {
+      "en_us": "RUINS",
+      "ru_ru": "РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:ruin1",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_ruin2",
+    "title": {
+      "en_us": "RUINS",
+      "ru_ru": "РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:ruin2",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_ruin3",
+    "title": {
+      "en_us": "RUINS",
+      "ru_ru": "РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:ruin3",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_ruin4",
+    "title": {
+      "en_us": "RUINS",
+      "ru_ru": "РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:ruin4",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_satellite_dish",
+    "title": {
+      "en_us": "SATELLITE DISH",
+      "ru_ru": "СПУТНИКОВАЯ ТАРЕЛКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:satellite_dish",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_store1",
+    "title": {
+      "en_us": "STORE",
+      "ru_ru": "МАГАЗИН"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:store1",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_store2",
+    "title": {
+      "en_us": "STORE",
+      "ru_ru": "МАГАЗИН"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:store2",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_store3",
+    "title": {
+      "en_us": "STORE",
+      "ru_ru": "МАГАЗИН"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:store3",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_survivorcamp",
+    "title": {
+      "en_us": "SURVIVOR CAMP",
+      "ru_ru": "ЛАГЕРЬ ВЫЖИВШИХ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:survivorcamp",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_survivorcamp2",
+    "title": {
+      "en_us": "SURVIVOR CAMP",
+      "ru_ru": "ЛАГЕРЬ ВЫЖИВШИХ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:survivorcamp2",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_survivorcamp3",
+    "title": {
+      "en_us": "SURVIVOR CAMP",
+      "ru_ru": "ЛАГЕРЬ ВЫЖИВШИХ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:survivorcamp3",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_svalka",
+    "title": {
+      "en_us": "JUNKYARD",
+      "ru_ru": "СВАЛКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:svalka",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_taigaderevo",
+    "title": {
+      "en_us": "TREE",
+      "ru_ru": "ДЕРЕВО"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:taigaderevo",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_taigadomik",
+    "title": {
+      "en_us": "CABIN",
+      "ru_ru": "ДОМИК"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:taigadomik",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_warehouse",
+    "title": {
+      "en_us": "WAREHOUSE",
+      "ru_ru": "СКЛАД"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:warehouse",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_watertower",
+    "title": {
+      "en_us": "WATER TOWER",
+      "ru_ru": "ВОДОНАПОРНАЯ БАШНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:watertower",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "tlou_mayak",
+    "title": {
+      "en_us": "LIGHTHOUSE",
+      "ru_ru": "МАЯК"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "tlou:mayak",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_gas_station",
+    "title": {
+      "en_us": "FUEL STATION",
+      "ru_ru": "АВТОЗАПРАВКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:gas_station",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_hardware_store",
+    "title": {
+      "en_us": "HARDWARE STORE",
+      "ru_ru": "ХОЗЯЙСТВЕННЫЙ МАГАЗИН"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:hardware_store",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_military_camp",
+    "title": {
+      "en_us": "MILITARY CAMP",
+      "ru_ru": "ВОЕННЫЙ ЛАГЕРЬ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:military_camp",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_mini_market",
+    "title": {
+      "en_us": "MINI MARKET",
+      "ru_ru": "МИНИ-МАРКЕТ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:mini_market",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_old_road",
+    "title": {
+      "en_us": "OLD ROAD",
+      "ru_ru": "СТАРАЯ ДОРОГА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:old_road",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_pharmacy",
+    "title": {
+      "en_us": "PHARMACY",
+      "ru_ru": "АПТЕКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:pharmacy",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_suburban_house",
+    "title": {
+      "en_us": "SUBURBAN HOUSE",
+      "ru_ru": "ЗАГОРОДНЫЙ ДОМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:suburban_house",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_survivor_camp",
+    "title": {
+      "en_us": "SURVIVOR CAMPSITE",
+      "ru_ru": "КЕМП ВЫЖИВШИХ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:survivor_camp",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_survivor_house",
+    "title": {
+      "en_us": "SURVIVOR HOUSE",
+      "ru_ru": "ДОМ ВЫЖИВШИХ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:survivor_house",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "survival_instinct_the_farm",
+    "title": {
+      "en_us": "THE FARM",
+      "ru_ru": "ФЕРМА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "survival_instinct:the_farm",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_collapsed_comunication_tower_desert",
+    "title": {
+      "en_us": "COLLAPSED COMUNICATION TOWER",
+      "ru_ru": "ЗАБРОШЕННАЯ БАШНЯ СВЯЗИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:collapsed_comunication_tower_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_collapsed_comunication_tower_forest",
+    "title": {
+      "en_us": "COLLAPSED COMUNICATION TOWER",
+      "ru_ru": "ЗАБРОШЕННАЯ БАШНЯ СВЯЗИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:collapsed_comunication_tower_forest",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_collapsed_comunication_tower_tundra",
+    "title": {
+      "en_us": "COLLAPSED COMUNICATION TOWER",
+      "ru_ru": "ЗАБРОШЕННАЯ БАШНЯ СВЯЗИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:collapsed_comunication_tower_tundra",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_collapsed_radio_tower_desert",
+    "title": {
+      "en_us": "COLLAPSED RADIO TOWER",
+      "ru_ru": "ЗАБРОШЕННАЯ РАДИОВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:collapsed_radio_tower_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_collapsed_radio_tower_plains",
+    "title": {
+      "en_us": "COLLAPSED RADIO TOWER",
+      "ru_ru": "ЗАБРОШЕННАЯ РАДИОВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:collapsed_radio_tower_plains",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_collapsed_radio_tower_tundra",
+    "title": {
+      "en_us": "COLLAPSED RADIO TOWER",
+      "ru_ru": "ЗАБРОШЕННАЯ РАДИОВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:collapsed_radio_tower_tundra",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_desert_ruins_big",
+    "title": {
+      "en_us": "LARGE DESERT RUINS",
+      "ru_ru": "БОЛЬШИЕ ПУСТЫННЫЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:desert_ruins_big",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_desert_ruins_medium",
+    "title": {
+      "en_us": "MEDIUM DESERT RUINS",
+      "ru_ru": "СРЕДНИЕ ПУСТЫННЫЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:desert_ruins_medium",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_desert_ruins_small",
+    "title": {
+      "en_us": "SMALL DESERT RUINS",
+      "ru_ru": "МАЛЫЕ ПУСТЫННЫЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:desert_ruins_small",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_destroyed_radio_tower_desert",
+    "title": {
+      "en_us": "DESTROYED RADIO TOWER",
+      "ru_ru": "РАЗРУШЕННАЯ РАДИОВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:destroyed_radio_tower_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_destroyed_radio_tower_plains",
+    "title": {
+      "en_us": "DESTROYED RADIO TOWER",
+      "ru_ru": "РАЗРУШЕННАЯ РАДИОВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:destroyed_radio_tower_plains",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_destroyed_radio_tower_tundra",
+    "title": {
+      "en_us": "DESTROYED RADIO TOWER",
+      "ru_ru": "РАЗРУШЕННАЯ РАДИОВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:destroyed_radio_tower_tundra",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_missile_silo",
+    "title": {
+      "en_us": "MISSILE SILO",
+      "ru_ru": "РАКЕТНАЯ ШАХТА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:missile_silo",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_radio_tower_desert",
+    "title": {
+      "en_us": "COMMS TOWER",
+      "ru_ru": "ВЫШКА СВЯЗИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:radio_tower_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_radio_tower_plains",
+    "title": {
+      "en_us": "COMMS TOWER",
+      "ru_ru": "ВЫШКА СВЯЗИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:radio_tower_plains",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_radio_tower_tundra",
+    "title": {
+      "en_us": "COMMS TOWER",
+      "ru_ru": "ВЫШКА СВЯЗИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:radio_tower_tundra",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_supply_house_desert",
+    "title": {
+      "en_us": "SUPPLY HOUSE",
+      "ru_ru": "ДОМ С ПРИПАСАМИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:supply_house_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_supply_house_forest",
+    "title": {
+      "en_us": "SUPPLY HOUSE",
+      "ru_ru": "ДОМ С ПРИПАСАМИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:supply_house_forest",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_supply_house_snow",
+    "title": {
+      "en_us": "SUPPLY HOUSE",
+      "ru_ru": "ДОМ С ПРИПАСАМИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:supply_house_snow",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_telecomunication_tower_desert",
+    "title": {
+      "en_us": "TELECOMUNICATION TOWER",
+      "ru_ru": "ТЕЛЕКОММУНИКАЦИОННАЯ БАШНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:telecomunication_tower_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_telecomunication_tower_forest",
+    "title": {
+      "en_us": "TELECOMUNICATION TOWER",
+      "ru_ru": "ТЕЛЕКОММУНИКАЦИОННАЯ БАШНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:telecomunication_tower_forest",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_telecomunication_tower_tundra",
+    "title": {
+      "en_us": "TELECOMUNICATION TOWER",
+      "ru_ru": "ТЕЛЕКОММУНИКАЦИОННАЯ БАШНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:telecomunication_tower_tundra",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_wifi_tower_desert",
+    "title": {
+      "en_us": "TOWER",
+      "ru_ru": "ВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:wifi_tower_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_wifi_tower_forest",
+    "title": {
+      "en_us": "TOWER",
+      "ru_ru": "ВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:wifi_tower_forest",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "apocalypse_wifi_tower_snow",
+    "title": {
+      "en_us": "TOWER",
+      "ru_ru": "ВЫШКА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "apocalypse:wifi_tower_snow",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "underground_bunkers_underground_bunker",
+    "title": {
+      "en_us": "UNDERGROUND BUNKER",
+      "ru_ru": "ПОДЗЕМНЫЙ БУНКЕР"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "underground_bunkers:underground_bunker",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "dungeoncrawl_dungeon",
+    "title": {
+      "en_us": "DUNGEON",
+      "ru_ru": "ПОДЗЕМЕЛЬЕ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "dungeoncrawl:dungeon",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_ancient_crypt",
+    "title": {
+      "en_us": "ANCIENT CRYPT",
+      "ru_ru": "ДРЕВНИЙ СКЛЕП"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:ancient_crypt",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_ancient_dungeon",
+    "title": {
+      "en_us": "ANCIENT DUNGEON",
+      "ru_ru": "ДРЕВНЕЕ ПОДЗЕМЕЛЬЕ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:ancient_dungeon",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_ancient_ruins",
+    "title": {
+      "en_us": "ANCIENT RUINS",
+      "ru_ru": "ДРЕВНИЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:ancient_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_ancient_towers",
+    "title": {
+      "en_us": "ANCIENT TOWERS",
+      "ru_ru": "ДРЕВНИЕ БАШНИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:ancient_towers",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_antiquus_crypta",
+    "title": {
+      "en_us": "ANTIQUUS CRYPTA",
+      "ru_ru": "ДРЕВНЯЯ КРИПТА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:antiquus_crypta",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_badlands_start_dungeon",
+    "title": {
+      "en_us": "BADLANDS START DUNGEON",
+      "ru_ru": "НАЧАЛЬНОЕ ПОДЗЕМЕЛЬЕ БЕСПЛОДНЫХ ЗЕМЕЛЬ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:badlands_start_dungeon",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_badlands_structures",
+    "title": {
+      "en_us": "BADLANDS STRUCTURES",
+      "ru_ru": "ПОСТРОЙКИ БЕСПЛОДНЫХ ЗЕМЕЛЬ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:badlands_structures",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_bone_dungeon",
+    "title": {
+      "en_us": "BONE DUNGEON",
+      "ru_ru": "КОСТЯНОЕ ПОДЗЕМЕЛЬЕ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:bone_dungeon",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_desert_structures",
+    "title": {
+      "en_us": "STRUCTURES",
+      "ru_ru": "ПОСТРОЙКИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:desert_structures",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_end_gate_fortress",
+    "title": {
+      "en_us": "END GATE FORTRESS",
+      "ru_ru": "КРЕПОСТЬ ВРАТ ЭНДА"
+    },
+    "dimension": "minecraft:the_end",
+    "structure": "philipsruins:end_gate_fortress",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_end_ruins",
+    "title": {
+      "en_us": "END RUINS",
+      "ru_ru": "РУИНЫ ЭНДА"
+    },
+    "dimension": "minecraft:the_end",
+    "structure": "philipsruins:end_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_field_stone_ruins",
+    "title": {
+      "en_us": "FIELD STONE RUINS",
+      "ru_ru": "ПОЛЕВЫЕ КАМЕННЫЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:field_stone_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_field_stone_ruins_rocks",
+    "title": {
+      "en_us": "FIELD STONE RUINS ROCKS",
+      "ru_ru": "КАМНИ ПОЛЕВЫХ РУИН"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:field_stone_ruins_rocks",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_level_one_ruins",
+    "title": {
+      "en_us": "LEVEL ONE RUINS",
+      "ru_ru": "РУИНЫ ПЕРВОГО УРОВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:level_one_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_level_three_ruins",
+    "title": {
+      "en_us": "LEVEL THREE RUINS",
+      "ru_ru": "РУИНЫ ТРЕТЬЕГО УРОВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:level_three_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_level_two_ruins",
+    "title": {
+      "en_us": "LEVEL TWO RUINS",
+      "ru_ru": "РУИНЫ ВТОРОГО УРОВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:level_two_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_level_two_ruins_pool",
+    "title": {
+      "en_us": "LEVEL TWO RUINS POOL",
+      "ru_ru": "БАССЕЙН РУИН ВТОРОГО УРОВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:level_two_ruins_pool",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_lost_soul_city",
+    "title": {
+      "en_us": "LOST SOUL CITY",
+      "ru_ru": "ГОРОД ПОТЕРЯННЫХ ДУШ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:lost_soul_city",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_lost_soul_dungeon",
+    "title": {
+      "en_us": "LOST SOUL DUNGEON",
+      "ru_ru": "ПОДЗЕМЕЛЬЕ ПОТЕРЯННЫХ ДУШ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:lost_soul_dungeon",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_nether_lava_ruins",
+    "title": {
+      "en_us": "NETHER LAVA RUINS",
+      "ru_ru": "ЛАВОВЫЕ РУИНЫ НЕЗЕРА"
+    },
+    "dimension": "minecraft:the_nether",
+    "structure": "philipsruins:nether_lava_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_ocean_fortress",
+    "title": {
+      "en_us": "OCEAN FORTRESS",
+      "ru_ru": "МОРСКАЯ КРЕПОСТЬ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:ocean_fortress",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_ocean_ruins",
+    "title": {
+      "en_us": "SUNKEN RUINS",
+      "ru_ru": "ЗАТОНУВШИЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:ocean_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_pumpkin_ruins",
+    "title": {
+      "en_us": "PUMPKIN RUINS",
+      "ru_ru": "ТЫКВЕННЫЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:pumpkin_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_rare_ruin",
+    "title": {
+      "en_us": "RARE RUIN",
+      "ru_ru": "РЕДКИЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:rare_ruin",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_sculk_dungeon",
+    "title": {
+      "en_us": "SCULK DUNGEON",
+      "ru_ru": "СКАЛКОВОЕ ПОДЗЕМЕЛЬЕ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:sculk_dungeon",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_sealedruinedghaststatue1",
+    "title": {
+      "en_us": "SEALEDRUINEDGHASTSTATUE 1",
+      "ru_ru": "ЗАПЕЧАТАННАЯ РАЗРУШЕННАЯ СТАТУЯ ГАСТА"
+    },
+    "dimension": "minecraft:the_nether",
+    "structure": "philipsruins:sealedruinedghaststatue1",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_start_nether_dungeon",
+    "title": {
+      "en_us": "START NETHER DUNGEON",
+      "ru_ru": "НАЧАЛЬНОЕ ПОДЗЕМЕЛЬЕ НЕЗЕРА"
+    },
+    "dimension": "minecraft:the_nether",
+    "structure": "philipsruins:start_nether_dungeon",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_start_nether_ruin",
+    "title": {
+      "en_us": "START NETHER RUIN",
+      "ru_ru": "НАЧАЛЬНАЯ РУИНА НЕЗЕРА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:start_nether_ruin",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "philipsruins_underground_structures",
+    "title": {
+      "en_us": "UNDERGROUND STRUCTURES",
+      "ru_ru": "ПОДЗЕМНЫЕ ПОСТРОЙКИ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "philipsruins:underground_structures",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_bastion_remnant",
+    "title": {
+      "en_us": "BASTION REMNANT",
+      "ru_ru": "РАЗВАЛИНЫ БАСТИОНА"
+    },
+    "dimension": "minecraft:the_nether",
+    "structure": "minecraft:bastion_remnant",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_desert_pyramid",
+    "title": {
+      "en_us": "PYRAMID",
+      "ru_ru": "ПИРАМИДА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:desert_pyramid",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_end_city",
+    "title": {
+      "en_us": "END CITY",
+      "ru_ru": "ГОРОД ЭНДА"
+    },
+    "dimension": "minecraft:the_end",
+    "structure": "minecraft:end_city",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_fortress",
+    "title": {
+      "en_us": "NETHER FORTRESS",
+      "ru_ru": "КРЕПОСТЬ НЕЗЕРА"
+    },
+    "dimension": "minecraft:the_nether",
+    "structure": "minecraft:fortress",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_igloo",
+    "title": {
+      "en_us": "IGLOO",
+      "ru_ru": "ИГЛА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:igloo",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_jungle_pyramid",
+    "title": {
+      "en_us": "TEMPLE",
+      "ru_ru": "ХРАМ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:jungle_pyramid",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_nether_fossil",
+    "title": {
+      "en_us": "NETHER FOSSIL",
+      "ru_ru": "ИСКОПАЕМОЕ НЕЗЕРА"
+    },
+    "dimension": "minecraft:the_nether",
+    "structure": "minecraft:nether_fossil",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_shipwreck",
+    "title": {
+      "en_us": "SHIPWRECK",
+      "ru_ru": "ЗАТОНУВШИЙ КОРАБЛЬ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:shipwreck",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_shipwreck_beached",
+    "title": {
+      "en_us": "BEACHED SHIPWRECK",
+      "ru_ru": "КОРАБЛЬ НА БЕРЕГУ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:shipwreck_beached",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_swamp_hut",
+    "title": {
+      "en_us": "HUT",
+      "ru_ru": "ХИЖИНА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:swamp_hut",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_trail_ruins",
+    "title": {
+      "en_us": "TRAIL RUINS",
+      "ru_ru": "РУИНЫ ТРОПЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:trail_ruins",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ancient_city",
+    "title": {
+      "en_us": "ANCIENT CITY",
+      "ru_ru": "ДРЕВНИЙ ГОРОД"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ancient_city",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_mansion",
+    "title": {
+      "en_us": "WOODLAND MANSION",
+      "ru_ru": "ЛЕСНОЙ ОСОБНЯК"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:mansion",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_mineshaft",
+    "title": {
+      "en_us": "MINESHAFT",
+      "ru_ru": "ШАХТА"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:mineshaft",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_mineshaft_mesa",
+    "title": {
+      "en_us": "BADLANDS MINESHAFT",
+      "ru_ru": "ШАХТА БЕСПЛОДНЫХ ЗЕМЕЛЬ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:mineshaft_mesa",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_monument",
+    "title": {
+      "en_us": "MONUMENT",
+      "ru_ru": "МОНУМЕНТ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:monument",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ocean_ruin_cold",
+    "title": {
+      "en_us": "OCEAN RUINS",
+      "ru_ru": "ПОДВОДНЫЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ocean_ruin_cold",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ocean_ruin_warm",
+    "title": {
+      "en_us": "OCEAN RUINS",
+      "ru_ru": "ПОДВОДНЫЕ РУИНЫ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ocean_ruin_warm",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_pillager_outpost",
+    "title": {
+      "en_us": "PILLAGER OUTPOST",
+      "ru_ru": "АВАНПОСТ РАЗБОЙНИКОВ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:pillager_outpost",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ruined_portal",
+    "title": {
+      "en_us": "RUINED PORTAL",
+      "ru_ru": "РАЗРУШЕННЫЙ ПОРТАЛ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ruined_portal",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ruined_portal_desert",
+    "title": {
+      "en_us": "RUINED PORTAL",
+      "ru_ru": "РАЗРУШЕННЫЙ ПОРТАЛ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ruined_portal_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ruined_portal_jungle",
+    "title": {
+      "en_us": "RUINED PORTAL",
+      "ru_ru": "РАЗРУШЕННЫЙ ПОРТАЛ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ruined_portal_jungle",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ruined_portal_mountain",
+    "title": {
+      "en_us": "RUINED PORTAL",
+      "ru_ru": "РАЗРУШЕННЫЙ ПОРТАЛ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ruined_portal_mountain",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ruined_portal_nether",
+    "title": {
+      "en_us": "NETHER RUINED PORTAL",
+      "ru_ru": "РАЗРУШЕННЫЙ ПОРТАЛ НЕЗЕРА"
+    },
+    "dimension": "minecraft:the_nether",
+    "structure": "minecraft:ruined_portal_nether",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ruined_portal_ocean",
+    "title": {
+      "en_us": "RUINED PORTAL",
+      "ru_ru": "РАЗРУШЕННЫЙ ПОРТАЛ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ruined_portal_ocean",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_ruined_portal_swamp",
+    "title": {
+      "en_us": "RUINED PORTAL",
+      "ru_ru": "РАЗРУШЕННЫЙ ПОРТАЛ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:ruined_portal_swamp",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_stronghold",
+    "title": {
+      "en_us": "STRONGHOLD",
+      "ru_ru": "КРЕПОСТЬ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:stronghold",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_village_desert",
+    "title": {
+      "en_us": "VILLAGE",
+      "ru_ru": "ДЕРЕВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:village_desert",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_village_plains",
+    "title": {
+      "en_us": "VILLAGE",
+      "ru_ru": "ДЕРЕВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:village_plains",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_village_savanna",
+    "title": {
+      "en_us": "VILLAGE",
+      "ru_ru": "ДЕРЕВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:village_savanna",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_village_snowy",
+    "title": {
+      "en_us": "VILLAGE",
+      "ru_ru": "ДЕРЕВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:village_snowy",
+    "lookDistance": 10,
+    "activationDistance": 20
+  },
+  {
+    "id": "minecraft_village_taiga",
+    "title": {
+      "en_us": "VILLAGE",
+      "ru_ru": "ДЕРЕВНЯ"
+    },
+    "dimension": "minecraft:overworld",
+    "structure": "minecraft:village_taiga",
+    "lookDistance": 10,
+    "activationDistance": 20
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "id": "98981780-424b-4b36-87b5-6384367d21f1",
+  "type": "NOTEBOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1787953828552,
+  "updatedAt": 1787954206426,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Мои любимые,\n\nЕсли вы читаете это \nзначит, я не вернулся. \nПростите меня. Проститеза всё. Я нашел убежищев старом амбаре, думая, что смогу переждать \nздесь ночь. Но там был...чужой. ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Не заражённый. Хуже. Он разговаривал с \nмёртвыми животными.\nОн напал на меня, Я убилего. Но он успел меня \nранить. Лезвие было \nржавым. Значит, конец \nблизок.\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Катя, родная,\nТы была самым светлым, что было в моей жизни. Помнишь, как мы с тобой прятались в подвале в первые дни, и ты \nплакала, а я \nрассказывал глупые \nистории про армию, \nчтобы ты засмеялась? \nЯ бы отдал всё, чтобы \nвернуть это время...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Марк,\nСынок, ты теперь \nглавный мужчина в \nсемье. Береги маму. \nУчись стрелять но \nпусть это тебе никогда не пригодится.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Мама,\nЯ так и не смог дойти \nдо тебя. Если ты жива \nдержись.\n\nМир стал жестоким, но \nвы моя последняя \nправда.\nЯ люблю вас.\nПрощайте.\n\n\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "— Ваш муж, отец и сын.\n      Капитан Дмитрий                    Егоров.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "My favourite,\n\nIf you’re reading this, it means I haven’t come \nback. \nForgive me. I’m sorry foreverything. I found \nrefuge in an old barn, \nthinking I could wait out \nthe night here. But there was…alien.\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Not infected. Worse. He \nwas talking to dead \nanimals.\nHe attacked me, and I \nkilled him. But he managedto wound me. The blade \nwas rusty. That means \nthe end is near.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Katya, my dear,\nYou were the brightest \nthing in my life. Do you \nremember how we hid in \nthe basement in the first days, and you were \ncrying, and I was telling \nsilly stories about the \narmy to make you laugh? I would give anything to \nhave that time back...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Mark,\nSon, you are now the mainman in the family. \nTake care of your \nmother. Learn to shoot, but don't let it ever come \nin handy.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Mom,\nI never managed to \nreach you. If you’re \nalive, hold on.\n\nThe world has become \ncruel, but you are my \nlast truth.\nI love you.\nGoodbye.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "— Your husband, father, and son.\n      Captain Dmitry                    Egorov.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_su": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

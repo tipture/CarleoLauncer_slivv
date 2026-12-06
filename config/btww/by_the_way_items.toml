@@ -1,0 +1,86 @@
+
+#Общие настройки игрового процесса. Используются на клиенте и сервере.
+[common]
+
+	[common.weak_flashlight]
+		#Range: 1 ~ 100000
+		battery_capacity = 7200
+		#Количество тиков между расходованием одной единицы заряда батареи.
+		#Range: 1 ~ 1200
+		drain_interval = 10
+		#Range: 1 ~ 15
+		light_level = 11
+		#Базовая дальность; профиль отражателя слабого фонарика умножает её на 1,55.
+		#Range: 1 ~ 32
+		range = 9
+
+	[common.medium_flashlight]
+		#Range: 1 ~ 100000
+		battery_capacity = 5400
+		#Range: 1 ~ 1200
+		drain_interval = 20
+		#Range: 1 ~ 15
+		light_level = 15
+		#Базовая дальность; профиль отражателя среднего фонарика умножает её на 1,17.
+		#Range: 1 ~ 32
+		range = 18
+
+	[common.chest_flashlight]
+		#Range: 1 ~ 100000
+		battery_capacity = 5400
+		#Range: 1 ~ 1200
+		drain_interval = 20
+		#Range: 1 ~ 15
+		light_level = 12
+		#Range: 1 ~ 32
+		range = 12
+
+	[common.lighter]
+		#Уровень света вокруг открытой зажигалки в руке; с RyoamicLights свет движется как у факела.
+		#По умолчанию 7 — половина уровня света факела (14). Flashier Flashlights не используется.
+		#Range: 1 ~ 13
+		light_level = 7
+
+	[common.gameplay]
+		#Вероятность сбоя за каждую секунду работы включённого фонарика.
+		#Range: 0.0 ~ 1.0
+		glitch_chance = 6.0E-4
+		#Range: 0.0 ~ 1.0
+		low_charge_glitch_chance = 0.01
+		#Range: 0.01 ~ 1.0
+		low_charge_threshold = 0.2
+		#Новая батарея получает случайную прибавку ко времени работы от одной секунды
+		#до указанного количества секунд. Прибавка сохраняется. Ноль отключает её; 600 секунд — десять минут.
+		#Range: 0 ~ 3600
+		battery_random_bonus_max_seconds = 600
+		#Включает резервный свет зажигалки через невидимые временные блоки Minecraft.
+		#Блоки используются, если на клиенте отсутствует или отключён динамический свет RyoamicLights.
+		vanilla_light_markers = true
+		#Сохраняет надетый рюкзак в слоте Curios после смерти игрока.
+		backpack_keep_on_death = false
+		#Идентификаторы предметов, используемых как батареи. По умолчанию первыми указаны батареи Survival Instinct.
+		battery_item_ids = ["survival_instinct:batteries"]
+
+#Клиентские настройки интерфейса и отрисовки. На сервере не используются.
+[client]
+
+	[client.hud]
+		show_battery_hud = true
+		#Отступ в пикселях от левого края экрана; отрицательные значения задают отступ от правого края.
+		#Range: -10000 ~ 10000
+		x = -72
+		#Отступ в пикселях от нижнего края экрана.
+		#Range: 0 ~ 10000
+		y_from_bottom = 64
+
+	[client.renderer]
+		#Отдельный множитель яркости малого фонарика.
+		#Range: 0.1 ~ 3.0
+		weak_brightness = 1.32
+		#Отдельный множитель яркости среднего фонарика.
+		#Range: 0.1 ~ 3.0
+		medium_brightness = 1.43
+		#Отдельный множитель яркости нагрудного фонарика.
+		#Range: 0.1 ~ 3.0
+		chest_brightness = 1.87
+

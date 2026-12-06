@@ -1,0 +1,39 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 60
+    },
+    {
+      "item": {
+        "item": "survival_instinct:aluminium"
+      },
+      "count": 54
+    },
+    {
+      "item": {
+        "item": "minecraft:netherite_ingot"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "item": "zombiekit:rubber"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartsheavy"
+      },
+      "count": 10
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:minigun"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

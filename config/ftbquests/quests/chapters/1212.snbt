@@ -1,0 +1,1711 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1212"
+	group: "7D31D6365BCF2012"
+	icon: {
+		Count: 1
+		id: "survival_instinct:fire_axe"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "705CAF9487BE3F6F"
+	images: [
+		{
+			height: 1.0E-4d
+			image: "doomsday_decoration:block/ape_cube"
+			rotation: 0.0d
+			width: 1.0E-4d
+			x: 28.5d
+			y: -1.5d
+		}
+		{
+			alpha: 202
+			height: 2.0d
+			image: "minecraft:textures/mob_effect/hunger.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 25.5d
+			y: -2.5d
+		}
+		{
+			alpha: 202
+			height: 2.6d
+			image: "minecraft:item/compass_12"
+			rotation: 0.0d
+			width: 2.6d
+			x: 31.5d
+			y: 7.0d
+		}
+		{
+			height: 1.0d
+			image: "yuushya:0extra_building_material/glowworm_high/glowworm52_3_hilight"
+			rotation: 0.0d
+			width: 1.0d
+			x: 29.5d
+			y: -1.1d
+		}
+		{
+			alpha: 202
+			height: 0.6d
+			image: "customicons:icons/exit"
+			rotation: 0.0d
+			width: 0.6d
+			x: 24.25d
+			y: 1.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["763943A43ACF1877"]
+			description: [""]
+			icon: "minecraft:zombie_head"
+			id: "44705B71685A9157"
+			rewards: [
+				{
+					id: "73F669366CB0FC0F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 10
+					id: "0A0D0A10236957C7"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Угроза жизни"
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "5D49893476F9320C"
+					type: "kill"
+					value: 50L
+				}
+				{
+					entity: "minecraft:zombie_villager"
+					id: "413840C9FF298EF1"
+					type: "kill"
+					value: 5L
+				}
+				{
+					entity: "minecraft:husk"
+					id: "70FEC3BF31682DED"
+					type: "kill"
+					value: 25L
+				}
+			]
+			title: "Убить: 80 Заражённых"
+			x: 28.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["44705B71685A9157"]
+			icon: "minecraft:zombie_head"
+			id: "109FDD37FAC95EF8"
+			rewards: [
+				{
+					id: "228C0A1453787669"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 10
+					id: "10BEDDB7B170DE7E"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "2110C69CDF9F4F8A"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.05d
+			subtitle: "Стань грозой всех зомби"
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "154F776915C4C49C"
+					type: "kill"
+					value: 325L
+				}
+				{
+					entity: "minecraft:zombie_villager"
+					id: "45525739C7F41576"
+					type: "kill"
+					value: 25L
+				}
+				{
+					entity: "minecraft:husk"
+					id: "180CED0B288E1507"
+					type: "kill"
+					value: 125L
+				}
+				{
+					entity: "minecraft:zombie_horse"
+					id: "749B2B4313530979"
+					type: "kill"
+					value: 25L
+				}
+			]
+			title: "Убить: 500 Заражённых"
+			x: 27.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["109FDD37FAC95EF8"]
+			description: [""]
+			icon: "minecraft:zombie_head"
+			id: "3F88989B5FB3401D"
+			rewards: [
+				{
+					id: "076499272263C618"
+					item: {
+						Count: 1
+						id: "survival_instinct:glaive_chainsaw"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6BAEA2079DC5EAA7"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					count: 5
+					id: "29595423D640899E"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5DF546D7B847FB26"
+					table_id: 737511548820179739L
+					type: "random"
+				}
+			]
+			shape: "diamondtier"
+			size: 1.1d
+			subtitle: "Как в \"Left 4 Dead\""
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "49956B5452351CC0"
+					type: "kill"
+					value: 1800L
+				}
+				{
+					entity: "minecraft:zombie_villager"
+					id: "0ABB6EC175715FA8"
+					type: "kill"
+					value: 150L
+				}
+				{
+					entity: "minecraft:husk"
+					id: "04F2347EE15BDBF7"
+					type: "kill"
+					value: 800L
+				}
+				{
+					entity: "minecraft:zombie_horse"
+					id: "011FA0B881491B94"
+					type: "kill"
+					value: 250L
+				}
+			]
+			title: "Убить: 3.000 Заражённых"
+			x: 27.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["765CA237E3D51411"]
+			description: [
+				"Теперь незерит доступен не только в &6пещерах&r, но и через &bмеханическое смешивание&r. "
+				"Чтобы его создать, поместите в &b&lмеханический смешиватель&r&r &oсталь, золото, титан и чугун&r."
+			]
+			id: "5F5F2AC672FFB52C"
+			rewards: [
+				{
+					count: 4
+					id: "67DA4F5F46562C68"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5D89327001CCE879"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			subtitle: "Новый способ получения незерита"
+			tasks: [{
+				id: "6C0E865A17F102E5"
+				item: "createdeco:netherite_nugget"
+				type: "item"
+			}]
+			x: 23.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1E8453E939F36897"]
+			description: [
+				"Чтобы создать &7&oнезерак&r&r, поместите диорит и редстоун в &b&lмеханический смешиватель&r&r. "
+				""
+				"    Принцип работы устройства откроется вам через &bразмышления&r "
+				""
+				"                    &lCreate&r"
+			]
+			hide_dependency_lines: true
+			id: "350E838F3A1DB04C"
+			rewards: [
+				{
+					count: 2
+					id: "2CEB1AF16E36A7DB"
+					item: "create:cinder_flour"
+					type: "item"
+				}
+				{
+					id: "2454E98B67F6924E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "goldtier"
+			size: 0.9d
+			subtitle: "Новый способ получения незерака"
+			tasks: [{
+				id: "43A9F6A65A7B16B6"
+				item: "minecraft:netherrack"
+				type: "item"
+			}]
+			x: 32.85d
+			y: 0.0d
+		}
+		{
+			dependencies: ["129DDDBB89E6AFE1"]
+			description: ["Из этого &lгрубого чугуна&r рождаются вещи, созданные &6служить долго&r."]
+			id: "765CA237E3D51411"
+			rewards: [
+				{
+					id: "3072E6790692C67A"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 2
+					id: "7353AF4E07289548"
+					item: "createdeco:netherite_coin"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Тяжелая капля огня"
+			tasks: [{
+				id: "0AA087CBE51350F4"
+				item: "createbigcannons:cast_iron_ingot"
+				type: "item"
+			}]
+			x: 23.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A86834518B52444"]
+			description: [
+				"Слиток &6титанового сплава&r. "
+				"Идеальная &lоснова&r для &bпрочнейшей брони&r и &oнеубиваемых инструментов&r. "
+				"&o&lЛегкость и сила в одном слитке&r&r."
+			]
+			id: "129DDDBB89E6AFE1"
+			rewards: [{
+				count: 32
+				id: "07D89CD4CC37EF78"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Основа прочности"
+			tasks: [{
+				id: "2E3A5BA7ED2BA5D2"
+				item: "mcore:titanium_ingot"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["56A68EFE119749B3"]
+			description: [""]
+			id: "2A86834518B52444"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "1D0395FBA192443B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 10
+					id: "27FEE83B6E240A50"
+					item: "createdeco:copper_coin"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Стальная система"
+			tasks: [{
+				id: "343DFE08A4C7C6BE"
+				item: "mcore:steel_ingot"
+				type: "item"
+			}]
+			x: 25.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F5F2AC672FFB52C"]
+			description: [""]
+			id: "3DD3390F486843D4"
+			rewards: [
+				{
+					count: 2
+					id: "7FEEEFB59FA0B854"
+					item: "createdeco:netherite_coinstack"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1BCA1DEF6D8F3884"
+					item: "createdeco:gold_coinstack"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.0d
+			subtitle: "Тому, кто не ищет лёгких путей"
+			tasks: [{
+				id: "27330CDD7BCAA218"
+				item: "minecraft:netherite_ingot"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 22.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["350E838F3A1DB04C"]
+			description: [
+				"Чтобы создать &6&lстержень&r&r, поместите золотые слитки, незеритовый лом и лаву или золотые стержни и огненый порошок в &b&lчашу&r&r и спрессуйте. "
+				""
+				"    Принцип работы устройства откроется вам через &bразмышления&r "
+				""
+				"                    &lCreate&r"
+			]
+			hide_until_deps_complete: true
+			id: "6E2B4B6D0DF2B274"
+			rewards: [{
+				count: 2
+				id: "14E88B1058A75E38"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 0.9d
+			subtitle: "Спрессованный стержень "
+			tasks: [{
+				id: "0BC1A41EA4A0B4B0"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			x: 33.3d
+			y: -1.3499999999999999d
+		}
+		{
+			dependencies: ["1E8453E939F36897"]
+			description: ["   &lПолучите оружие выжившего&r"]
+			hide_dependency_lines: true
+			id: "69C933B912882385"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "0BE9B008D133D7D3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 48
+					id: "0683D07B55CD57E6"
+					item: "mcore:steel_nugget"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "7F743A005D466558"
+					item: "createdeco:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			size: 0.9d
+			subtitle: "Дальний прицел — ближний клинок"
+			tasks: [
+				{
+					disable_toast: true
+					id: "39510F8759544414"
+					item: {
+						Count: 1
+						id: "minecraft:bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1446BD7F93A4C0E9"
+					item: {
+						Count: 1
+						id: "dixtas_armory:iron_katana"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Оружие выжившего"
+			x: 36.449999999999996d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4ED4BA7F0DA32F30"]
+			description: [
+				"&lАтлас&r необходим для &aориентирования на местности&r. "
+				"На нём можно отмечать &bточки вашей базы&r, маршруты и другие ключевые объекты. "
+				""
+				"&oЭто крайне полезный инструмент в путешествии.&r"
+			]
+			id: "56172A45124DB298"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "7150982A54648B69"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "36E411850C67BD70"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			size: 1.15d
+			subtitle: "Преврати неизвестность в свой маршрут"
+			tasks: [{
+				id: "48FC6F4293FCEAA6"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							maps: [I; ]
+						}
+					}
+					id: "map_atlases:atlas"
+				}
+				type: "item"
+			}]
+			x: 29.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["56172A45124DB298"]
+			description: ["&lПрогуляйся по миру, вдруг найдёшь что нибудь&r"]
+			id: "7473AE2CA1AE5697"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "3F0A9EDD0B6F3BB9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "78C7B597A5E7D542"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "spelunkers_charm:haste"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "68FBDE48A049D217"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.1d
+			subtitle: "Человек мира"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "create:netherite_diving_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "1BC949F079148293"
+				stat: "minecraft:walk_one_cm"
+				type: "stat"
+				value: 999999
+			}]
+			x: 29.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["763943A43ACF1877"]
+			icon: "horror_element_mod:villager_head"
+			id: "66DA14C966C2A0A9"
+			rewards: [
+				{
+					id: "0D2756650E6A9B66"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 3
+					id: "3FE764663AD57EA3"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Громила"
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				icon: "mutantmonsters:mutant_zombie_spawn_egg"
+				id: "3CC18695ABD2CF98"
+				type: "kill"
+				value: 25L
+			}]
+			x: 30.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["66DA14C966C2A0A9"]
+			icon: "horror_element_mod:steve_head"
+			id: "4AA3C31C3FD5F72E"
+			rewards: [
+				{
+					id: "55A5F24789A2D2B9"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 2
+					id: "1C6F9681EA140102"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.05d
+			subtitle: "Приспособленный"
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				icon: "mutantmonsters:mutant_zombie_spawn_egg"
+				id: "16F4E021F2EAE335"
+				type: "kill"
+				value: 50L
+			}]
+			x: 31.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4AA3C31C3FD5F72E"]
+			icon: "horror_element_mod:primitive_head"
+			id: "7F344C337A25663C"
+			rewards: [
+				{
+					id: "281B7EF7AB7C8AC6"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "16BBD33CC7858B04"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							Damage: 0
+							Durability: 3000
+							GunCurrentAmmoCount: 40
+							GunFireMode: "AUTO"
+							GunId: "tacz:rpk"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.1d
+			subtitle: "Опытный"
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				icon: "mutantmonsters:mutant_zombie_spawn_egg"
+				id: "25FD3B9B5881099F"
+				type: "kill"
+				value: 100L
+			}]
+			x: 31.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7F344C337A25663C"]
+			icon: "horror_element_mod:herobrine_head"
+			id: "7F05DF5865A4C996"
+			rewards: [
+				{
+					id: "646870C53AA88550"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+				{
+					id: "0A6E269D04406B29"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							Damage: 0
+							Durability: 3000
+							GunCurrentAmmoCount: 30
+							GunFireMode: "AUTO"
+							GunId: "tacz:minigun"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "0F12FF228664C5F3"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "7F2F5FA181606D33"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.25d
+			subtitle: "..."
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				icon: "mutantmonsters:mutant_zombie_spawn_egg"
+				id: "47A0DEC1F0EB60F7"
+				type: "kill"
+				value: 350L
+			}]
+			x: 30.5d
+			y: -6.0d
+		}
+		{
+			description: [
+				"&oБез этого простого блока не создать &r"
+				""
+				"            &lНичего стоящего&r"
+				""
+				"Собери &6четыре доски&r любого типа — "
+				"и твоё путешествие в этот мир &lначнётся здесь&r."
+			]
+			id: "4ED4BA7F0DA32F30"
+			rewards: [{
+				id: "316CC45835322155"
+				type: "xp"
+				xp: 1
+			}]
+			size: 1.4d
+			subtitle: "Начало положено"
+			tasks: [{
+				id: "5F866B1A9AC37114"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			x: 29.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"Даже из этого &6неприятного мяса&r можно извлечь выгоду."
+				""
+				"          &oРешишься это съесть?&r"
+			]
+			id: "763943A43ACF1877"
+			rewards: [{
+				count: 2
+				id: "5883FD304F8DEC71"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			size: 1.15d
+			subtitle: "Зомбятинка"
+			tasks: [{
+				id: "187F02726E03D200"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			x: 29.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["763943A43ACF1877"]
+			description: [
+				"Огонь &4убивает&r не только запах, но и &6все сомнения&r. &lТеперь это можно есть &nбез риска&r&r. "
+				""
+				"         Преврати отходы в паёк"
+			]
+			id: "23145A696F0D8F89"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 4
+				id: "165973A8019685D1"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.1d
+			subtitle: "Безопасный перекус"
+			tasks: [{
+				id: "26BE237BDEE5F009"
+				item: "by_the_way_apocalypse_food:cookedflesh"
+				type: "item"
+			}]
+			x: 29.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["23145A696F0D8F89"]
+			description: [
+				"Мелко порежь &6жареную плоть&r, смешай в котле с &bдругими ингредиентами&r. "
+				"&o  Из сомнительного ингредиента получается почти нормальная еда&r."
+			]
+			id: "6574362FE2A2C03B"
+			rewards: [
+				{
+					count: 3
+					id: "45DDD1711B7CAD80"
+					item: "spelunkers_charm:old_miners_bundle"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7B3CFF1EE29CCE2B"
+					item: "createdeco:netherite_coin"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.25d
+			subtitle: "Финальный штрих в переработке отходов"
+			tasks: [{
+				id: "0F2F728625A99532"
+				item: "by_the_way_apocalypse_food:cookedfleshsoup"
+				type: "item"
+			}]
+			x: 28.125d
+			y: -5.875d
+		}
+		{
+			dependencies: ["1E8453E939F36897"]
+			description: [
+				"&bЛом&r полезен не только в &4бою&r — им также можно вскрывать &6запертые сундуки&r. "
+				"Это &lлучший инструмент&r для &2взлома&r. Впрочем, &6прочный топор&r показывает себя в этом деле тоже неплохо."
+			]
+			hide_dependency_lines: true
+			id: "6BB108D65D76DFC8"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 3
+					id: "3F6A76DB5E0A365D"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					id: "552101A768EA425B"
+					item: "createdeco:netherite_nugget"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 0.9d
+			subtitle: "Так называемая - открывашка"
+			tasks: [{
+				id: "296710FFB208D707"
+				item: {
+					Count: 1
+					id: "survival_instinct:lever_mace"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 34.65d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4ED4BA7F0DA32F30"]
+			description: [
+				"Для получения &6медвежьего меха&r необходимо &4убить&r медведя. "
+				"Также в инвентаре &7&nиз собранных шкур&r&r можно скрафтить &lскрученный мех&r."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "naturalist:item/teddy_bear"
+				}
+			}
+			id: "4817838252D8DE28"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 2
+				id: "046B7F69A99CE456"
+				item: "minecraft:rabbit_hide"
+				type: "item"
+			}]
+			size: 1.0d
+			subtitle: "Два медведя в инвентаре"
+			tasks: [
+				{
+					entity: "naturalist:bear"
+					icon: "naturalist:bear_spawn_egg"
+					id: "642766C81C8E0939"
+					title: "Медведь гризли"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "alexsmobs:grizzly_bear"
+					icon: "alexsmobs:spawn_egg_grizzly_bear"
+					id: "176315CF88DAC3A6"
+					title: "Бурый медведь"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Медведь"
+			x: 31.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["52A5D472CFD2DC08"]
+			description: [
+				"Чтобы прицепить &lтелегу&r, подойдите к ней верхом на &bприрученной лошади&r и нажмите &a[R]&r"
+				"{@pagebreak}"
+				"&oЛибо посмотреть в настройках клавиш, какая у вас клавиша стоит.&r"
+			]
+			id: "26108BBC393647B4"
+			rewards: [
+				{
+					count: 3
+					id: "27FA24CA8AB588D2"
+					item: "brewinandchewin:unripe_flaxen_cheese_wheel"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "75BDF6FA4E4BB94E"
+					item: "brewinandchewin:scarlet_cheese_wheel"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7D65844DEC7520C2"
+					item: "createdeco:netherite_coin"
+					type: "item"
+				}
+			]
+			subtitle: "Основа крестьянского быта"
+			tasks: [{
+				id: "2D8D3134013C190D"
+				item: "astikorcarts:supply_cart"
+				type: "item"
+			}]
+			x: 34.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4ED4BA7F0DA32F30"]
+			description: ["             &lБаза майнеров&r"]
+			id: "1E8453E939F36897"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "681B55C6A8D6E7FF"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "woodtier"
+			size: 1.0d
+			subtitle: "А когда не делали?"
+			tasks: [{
+				id: "1BF841DD82A208FB"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(wau:pickaxes)"
+					}
+				}
+				title: "Кирка"
+				type: "item"
+			}]
+			x: 32.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["56172A45124DB298"]
+			description: [
+				"&lПланер&r — это средство для &bкомфортного передвижения&r по миру, позволяющее парить над &n&7препятствиями&r&r. В городских условиях с его помощью можно &b&lбыстро перелетать&r&r с крыши одного здания на крышу другого."
+				""
+				"Для создания &lбазового планера&r требуется &a&lармированная бумага&r&r. Предмет обладает системой улучшений, высшая ступень которой &6незеритовый планер&r. "
+				"Для починки планера необходима &a&lармированная бумага&r&r, соответствующая &eредкости&r вашего текущего экземпляра."
+			]
+			id: "1AAF635A08A028A8"
+			rewards: [
+				{
+					count: 2
+					id: "4627A4F1506A5F37"
+					item: "createdeco:gold_coinstack"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4BF12CC556DA9944"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			subtitle: "Искусство парения"
+			tasks: [{
+				id: "6C92A1F0484BEC71"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:glider)"
+					}
+				}
+				title: "Планер"
+				type: "item"
+			}]
+			x: 31.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["65DC4BB0903FB377"]
+			description: [
+				"&lКомпактный и легкий&r &b&lспальник&r&r, который не утяжелит ваш рюкзак.    "
+				"      &o&l&aНе ставит точку спавна&r&r&r"
+			]
+			id: "1FF83AF229DA3C78"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 2
+					id: "22F157FAFB9E760F"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "57C8D2FC2D62FFAC"
+					item: "minecraft:stripped_oak_wood"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "Компактный сон для активных дней"
+			tasks: [{
+				id: "46CAEE327A9D56E8"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(camping:sleeping_bags)"
+					}
+				}
+				title: "Спальный мешок"
+				type: "item"
+			}]
+			title: "Спальный мешок"
+			x: 26.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4ED4BA7F0DA32F30"]
+			description: ["Стальной лом &6служит основой&r для создания стального слитка, а одна из важнейших его задач — &lполучение незерита и починка оружия&r."]
+			id: "56A68EFE119749B3"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 16
+					id: "37FD4AA88658E8BE"
+					item: "createdeco:copper_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "47B478C5D96A8215"
+					item: "createdeco:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.0d
+			subtitle: "Немаловажный ресурс"
+			tasks: [{
+				id: "04161C076B204637"
+				item: "mcore:steel_scrap"
+				type: "item"
+			}]
+			x: 27.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["69C933B912882385"]
+			hide_until_deps_complete: true
+			id: "6F4FF700B0EE6B97"
+			rewards: [
+				{
+					count: 32
+					id: "0100EAD3380EC6F0"
+					item: "createdeco:copper_coin"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3510E4602689E2ED"
+					item: "createdeco:iron_coin"
+					type: "item"
+				}
+			]
+			size: 0.9d
+			subtitle: "Вторая кожа - гибкая сталь"
+			tasks: [
+				{
+					id: "20B5332CA6A61A60"
+					item: {
+						Count: 1
+						id: "minecraft:leather_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D209105CFA17E82"
+					item: {
+						Count: 1
+						id: "minecraft:leather_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0D7C7C18EE0EF0FE"
+					item: {
+						Count: 1
+						id: "minecraft:leather_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7AA2C4E60D2731D1"
+					item: {
+						Count: 1
+						id: "minecraft:leather_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 36.9d
+			y: -1.3499999999999999d
+		}
+		{
+			dependencies: ["5D01364E6573392E"]
+			description: ["&lКонсервы&r — это &6продукты питания&r, обработанные и герметично упакованные в &bжестяные или стеклянные банки&r для длительного хранения."]
+			id: "578743C41DDD72B6"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "677927AB10D377B3"
+					item: "minecraft:smoker"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "00722DDB7BDCF181"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+			]
+			subtitle: "Дожившие остатки былого мира"
+			tasks: [
+				{
+					disable_toast: true
+					id: "3B6304875029D7E2"
+					item: "zombiekit:canned_yellow_peach"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4FDD3AC2890287E2"
+					item: "zombiekit:canned_beef_hotpot"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1C4B6E571D241E95"
+					item: "zombiekit:canned_luncheon_meat"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "501B6122587200D5"
+					item: "zombiekit:canned_fish_in_black_bean_sauce"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "06E185FDA572E10D"
+					item: "zombiekit:canned_bread"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2D199F7E99F7DBD5"
+					item: "zombiekit:canned_beans"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2EFB6F34C343D640"
+					item: "zombiekit:canned_tomatoes"
+					type: "item"
+				}
+			]
+			title: "Консервы"
+			x: 36.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4817838252D8DE28"]
+			description: [
+				"&lДруг не приручается насильно&r. "
+				"Друг приходит сам через &aтерпение и заботу&r."
+			]
+			id: "1716378B471978B1"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "59F19D8F04889053"
+				item: "spelunkers_charm:old_miners_bundle"
+				type: "item"
+			}]
+			size: 1.0d
+			subtitle: "Настойчивость, а не насилие"
+			tasks: [{
+				advancement: "minecraft:husbandry/tame_an_animal"
+				criterion: ""
+				id: "68648BEA210F381D"
+				title: "Найти пушистого друга?"
+				type: "advancement"
+			}]
+			title: "Друг человека"
+			x: 32.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7B634B06B81AA533"]
+			description: [
+				"Основное удобство &6фонаря&r заключается в возможности &bкрепления на пояс&r, что &6освобождает руки и делает его идеальным&r &lдля передвижения в темноте&r."
+				""
+				"&bВозможность закрепить фонарь&r на поясе делает его &aкрайне удобным&r для &lиспользования&r в &6темное время&r суток, так как он не занимает руки."
+			]
+			id: "47A510876660A1F2"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 8
+				id: "42B00759B1436069"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Полная свобода рук"
+			tasks: [{
+				id: "61BA60674C2FC35C"
+				item: "minecraft:lantern"
+				type: "item"
+			}]
+			x: 24.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["56172A45124DB298"]
+			description: ["Компас не только указывает на точку &aвашего появления&r, но и &3точно&r отображает &6ваши текущие координаты&r, чтобы вы &lникогда не заблудились&r."]
+			id: "2A160B2A356E2B53"
+			rewards: [
+				{
+					count: 8
+					id: "6E2CF3E97BD96B68"
+					item: "minecraft:paper"
+					type: "item"
+				}
+				{
+					id: "1CD1788DDF397E6B"
+					item: "supplementaries:slice_map"
+					type: "item"
+				}
+			]
+			subtitle: "Ваш верный проводник в этом мире"
+			tasks: [{
+				id: "6388840C90CE3A77"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			x: 28.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2A160B2A356E2B53"]
+			description: ["&6Высотометр&r - &oваш &lперсональный альтиметр&r&r. Он точно показывает высоту &n(координату Y)&r, на которой &aвы находитесь&r."]
+			id: "7B634B06B81AA533"
+			rewards: [
+				{
+					count: 4
+					id: "2B107176E5BDB700"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "59735F412F7C5C7D"
+					item: "createaddition:copper_wire"
+					type: "item"
+				}
+				{
+					id: "2BE2E1E26F210A70"
+					item: "createaddition:copper_rod"
+					type: "item"
+				}
+			]
+			subtitle: "Уровень под контролем"
+			tasks: [{
+				id: "47C98CA4A5277924"
+				item: "supplementaries:altimeter"
+				type: "item"
+			}]
+			x: 26.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1FF83AF229DA3C78"]
+			description: ["&nГораздо больше, чем просто карта&r. Это &l&eнаглядная энциклопедия&r&r, которая поможет понять масштабы и &bвзаимное расположение континентов&r."]
+			id: "58E7EC6ED9E25A33"
+			rewards: [
+				{
+					id: "145BD7ED97857BC5"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					count: 32
+					id: "16E8A895FD94D73B"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			subtitle: "Планета в миниатюре"
+			tasks: [{
+				id: "39D670FA9C340B7F"
+				item: "supplementaries:globe"
+				type: "item"
+			}]
+			x: 24.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1AAF635A08A028A8"]
+			description: ["Мешочек вмещает до 9 предметов — &3удобно для дороги&r, но в больших количествах &lнепрактичен&r"]
+			id: "52A5D472CFD2DC08"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "03B78321ADE115DD"
+					item: {
+						Count: 1
+						id: "minecraft:stone_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "374B77937D89046F"
+					item: "farmersdelight:rice_panicle"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "Лучше для сортировки, чем для переноски"
+			tasks: [{
+				id: "45F7B4B071E48C4B"
+				item: "supplementaries:sack"
+				type: "item"
+			}]
+			x: 32.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["578743C41DDD72B6"]
+			description: [
+				"Крайне странный способ &6восстановления картофеля&r. "
+				"Для этого потребуется &o&bжир, ядовитый картофель и нагретая чаша&r&r, в которой будет происходить &lсмешивание&r."
+			]
+			id: "65A03AE5AFE8A85A"
+			rewards: [{
+				id: "65A5F3879495227D"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			subtitle: "Восстановление картошки"
+			tasks: [{
+				id: "5D8BAEDD157D69EB"
+				item: "minecraft:baked_potato"
+				type: "item"
+			}]
+			title: "Картошка"
+			x: 38.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1716378B471978B1"]
+			description: [
+				"Чтобы прицепить &lтелегу&r, подойдите к ней верхом на &bприрученной лошади&r и нажмите &a[R]&r. &oВ этой телеге можно перевозить животных.&r"
+				"{@pagebreak}"
+				"&oЕсли настройки сбились то посмотреть в настройках клавиш, какая у вас клавиша стоит.&r"
+			]
+			id: "3C7F51FEDB3E6962"
+			rewards: [
+				{
+					id: "26B43F47F005343C"
+					item: "minecraft:diamond_horse_armor"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "02EEF7C420EE5A32"
+					item: "createdeco:netherite_coin"
+					type: "item"
+				}
+			]
+			subtitle: "Перевозчик скота"
+			tasks: [{
+				id: "2C18D1289C0448F2"
+				item: "astikorcarts:animal_cart"
+				type: "item"
+			}]
+			x: 34.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4ED4BA7F0DA32F30"]
+			id: "65DC4BB0903FB377"
+			rewards: [
+				{
+					count: 20
+					id: "01BBC965901FC4A0"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6CB35E785AFF8450"
+					item: "createdeco:netherite_nugget"
+					type: "item"
+				}
+			]
+			subtitle: "Дальше видишь — дольше живешь"
+			tasks: [{
+				id: "018701B8AD8FC70C"
+				item: "binocularsmod:binoculars"
+				type: "item"
+			}]
+			x: 28.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1E8453E939F36897"]
+			description: ["&6Ценнейший ресурс&r. &lОснова для патронов&r и не только. Трать с умом."]
+			id: "5D01364E6573392E"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 8
+					id: "6643B1B925C751CB"
+					item: "createdeco:copper_coin"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5C295E38EA96D267"
+					item: "createdeco:iron_coin"
+					type: "item"
+				}
+			]
+			subtitle: "Чёрное золото"
+			tasks: [{
+				id: "433448980EA79534"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			x: 34.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6BB108D65D76DFC8"]
+			description: ["Два &lпрочных топора&r, чтобы &6&nвзламывать&r&r запертые сундуки."]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3A4C9E9F2101D1D2"
+			rewards: [
+				{
+					count: 32
+					id: "2004F583F4050451"
+					item: "mcore:steel_ingot"
+					type: "item"
+				}
+				{
+					id: "457F08D31BCD66AE"
+					item: "survival_instinct:survival_medkit"
+					type: "item"
+				}
+			]
+			size: 0.9d
+			subtitle: "Там, где замок бессилен, говорит прочный материал"
+			tasks: [
+				{
+					id: "1F3E29D510544B1D"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "50E8EFB895352BE0"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Топоры открывашки"
+			x: 35.1d
+			y: -1.3499999999999999d
+		}
+		{
+			dependencies: ["23145A696F0D8F89"]
+			description: [
+				"В мире где животные &cвынуждены&r питаться &4заражённой падалью&r, мясо их тоже стало &4заражённым&r. При &6поедании сырого куска мяса&r, шанс заразиться &4очень&r высок, лучше его &aприготовить&r."
+				""
+				"&l&o\"Дикое мясо падает с не ванильных животных, не представленных в данном списке задания\"&r&r"
+			]
+			id: "3D80390F4E14F4D0"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 30
+					id: "5F10D225AD13B483"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6EB67CF99BEE9B11"
+					item: "createdeco:netherite_coinstack"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.25d
+			subtitle: "Дикие животные"
+			tasks: [
+				{
+					id: "334603FB335B75CE"
+					item: "by_the_way_apocalypse_food:rawelephant"
+					type: "item"
+				}
+				{
+					id: "1E2E519CCFC82261"
+					item: "by_the_way_apocalypse_food:rawbear"
+					type: "item"
+				}
+				{
+					id: "7B1BD3A5C7939D5C"
+					item: "by_the_way_apocalypse_food:rawgorilla"
+					type: "item"
+				}
+				{
+					id: "4D19431724EEC661"
+					item: "by_the_way_apocalypse_food:rawemu"
+					type: "item"
+				}
+				{
+					id: "76DBCE248828088D"
+					item: "by_the_way_apocalypse_food:rawrhino"
+					type: "item"
+				}
+				{
+					id: "450F48706A72FD0F"
+					item: "by_the_way_apocalypse_food:rawtiger"
+					type: "item"
+				}
+				{
+					id: "7FC7EE7132475C77"
+					item: "naturalist:bushmeat"
+					type: "item"
+				}
+			]
+			title: "Сырое мясо"
+			x: 29.375d
+			y: -6.5d
+		}
+		{
+			description: [
+				"В инвентаре есть кнопка с&a \"Иконкой сытости\"&r."
+				""
+				"При достижении &aлюбого&r уровня диеты на &a80%&r будут накладываться соответствующие эффекты."
+				""
+				"&oБолее подробно можно узнать в описании каждой группы диеты.&r"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "diet:textures/gui/diet.png"
+				}
+			}
+			id: "66B800DC525F6FB9"
+			shape: "foodtier"
+			size: 1.1d
+			subtitle: "Вкусно и точка"
+			tasks: [{
+				id: "64813E876F973E24"
+				title: "Перекаты"
+				type: "checkmark"
+			}]
+			title: "Система диеты"
+			x: 28.05d
+			y: 0.0d
+		}
+		{
+			description: [
+				"При нажатии на &a[Л]&r откроется сетка навыков. В ней две вкладки: &eCombat (бой)&r и &eMining (добыча)&r. Сверху у каждой вкладки есть &2полоса прогресса&r; при наведении на неё появится информация о прогрессе."
+				""
+				"В Combat каждое убийство даёт &a1 очко&r к прогрессу."
+				"В Mining камни дают по &a1 очку&r, а ванильные руды — по &22 очка&r."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:textures/mob_effect/haste.png"
+				}
+			}
+			id: "5D936B91604AF943"
+			shape: "foodtier"
+			size: 1.1d
+			subtitle: "Прокачка"
+			tasks: [{
+				id: "76E363A7C46B8F96"
+				title: "Перекаты"
+				type: "checkmark"
+			}]
+			title: "Навыки"
+			x: 30.95d
+			y: 0.0d
+		}
+		{
+			description: [
+				"При нажатии &a[L ALT]&r персонаж выполняет перекат: на месте - назад, во время движения - в сторону перемещения."
+				""
+				"&o*P.S. Если нажать перекат одновременно с прыжком, персонаж сделает Bunny Hop&r"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "feathers:textures/gui/feather.png"
+				}
+			}
+			id: "0C31EA47F02FE22F"
+			shape: "foodtier"
+			size: 1.1d
+			subtitle: "Порой просто необходимы"
+			tasks: [{
+				id: "34EB19929D38D2CE"
+				title: "Перекаты"
+				type: "checkmark"
+			}]
+			x: 29.5d
+			y: 0.0d
+		}
+	]
+	title: "Основы"
+}

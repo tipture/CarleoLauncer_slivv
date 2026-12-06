@@ -1,0 +1,189 @@
+[
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "2-4",
+    "maxUses": "8-16",
+    "chance": 0.4,
+    "price": {
+      "item": "survival_instinct:cloth",
+      "count": "6-16"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "4-6",
+    "maxUses": "8-16",
+    "chance": 0.45,
+    "price": {
+      "item": "survival_instinct:nails_box",
+      "count": "1-3"
+    }
+  },
+  {
+    "result": "createdeco:iron_coin",
+    "category": "currency",
+    "resultCount": "1-3",
+    "maxUses": "8-16",
+    "chance": 1,
+    "price": {
+      "item": "survival_instinct:coins",
+      "count": "8-18"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "1-3",
+    "maxUses": "8-16",
+    "chance": 0.45,
+    "price": {
+      "item": "minecraft:bone",
+      "count": "12-18"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "2-4",
+    "maxUses": "8-16",
+    "chance": 0.5,
+    "price": {
+      "item": "minecraft:slime_ball",
+      "count": "10-18"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "12-36",
+    "maxUses": "1-2",
+    "chance": 0.5,
+    "price": {
+      "item": "map_atlases:atlas",
+      "count": "1-2"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "1-3",
+    "maxUses": "8-16",
+    "chance": 0.45,
+    "price": {
+      "item": "minecraft:paper",
+      "count": "12-24"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "currency",
+    "resultCount": "3-6",
+    "maxUses": "8-16",
+    "chance": 1,
+    "price": {
+      "item": "survival_instinct:coins",
+      "count": "8-16"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "4-16",
+    "maxUses": "4-9",
+    "chance": 0.5,
+    "price": {
+      "item": "minecraft:rotten_flesh",
+      "count": "12-50"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "7-12",
+    "maxUses": "8-16",
+    "chance": 0.5,
+    "price": {
+      "item": "minecraft:string",
+      "count": "3-5"
+    }
+  },
+  {
+    "result": "createdeco:iron_coin",
+    "category": "currency",
+    "resultCount": "2-4",
+    "maxUses": "8-16",
+    "chance": 1,
+    "price": {
+      "item": "createdeco:copper_coin",
+      "count": "10-18"
+    }
+  },
+  {
+    "result": "createdeco:gold_coin",
+    "category": "currency",
+    "resultCount": "3-5",
+    "maxUses": "8-16",
+    "chance": 1,
+    "price": {
+      "item": "createdeco:iron_coin",
+      "count": "10-18"
+    }
+  },
+  {
+    "result": "createdeco:netherite_coin",
+    "category": "currency",
+    "resultCount": "2-4",
+    "maxUses": "8-16",
+    "chance": 1,
+    "price": {
+      "item": "createdeco:gold_coin",
+      "count": "10-18"
+    }
+  },
+  {
+    "result": "createdeco:copper_coin",
+    "category": "sell",
+    "resultCount": "13-64",
+    "maxUses": "1-3",
+    "chance": 0.375,
+    "price": {
+      "item": "by_the_way_native_cities:city_map",
+      "count": 1
+    }
+  },
+  {
+    "result": "minecraft:gunpowder",
+    "category": "sell",
+    "resultCount": "8-32",
+    "maxUses": "2-8",
+    "chance": 0.75,
+    "price": {
+      "item": "minecraft:emerald",
+      "count": "4-24"
+    }
+  },
+  {
+    "result": "minecraft:sand",
+    "category": "sell",
+    "resultCount": "32-64",
+    "maxUses": "2-16",
+    "chance": 0.75,
+    "price": {
+      "item": "minecraft:emerald",
+      "count": "2-8"
+    }
+  },
+  {
+    "result": "minecraft:clay_ball",
+    "category": "sell",
+    "resultCount": "2-16",
+    "maxUses": "8-16",
+    "chance": 0.75,
+    "price": {
+      "item": "minecraft:emerald",
+      "count": "3-12"
+    }
+  }
+]

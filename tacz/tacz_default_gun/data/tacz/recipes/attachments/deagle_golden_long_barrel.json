@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:attachmentparts"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 6
+    },
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 6
+    },
+    {
+      "item": {
+        "item": "create:golden_sheet"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacz:deagle_golden_long_barrel"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

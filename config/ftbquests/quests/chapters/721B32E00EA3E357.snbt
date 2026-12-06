@@ -1,0 +1,439 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "721B32E00EA3E357"
+	group: "7D31D6365BCF2012"
+	icon: "camping:wanderer_backpack"
+	id: "721B32E00EA3E357"
+	images: [{
+		height: 1.8d
+		image: "ftbquests:block/adventurer_title"
+		rotation: 0.0d
+		width: 10.0d
+		x: 0.5d
+		y: -1.0d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Заброшенный дом с древом, &6проросшим на второй этаж&r. "
+				"Внутри - припасы для &bвыживания&r и знакомая &bгитарка&r, напоминающая о девочке с иммунитетом."
+			]
+			id: "3C3861180F407A03"
+			rewards: [{
+				id: "01B7C898F5A76C94"
+				item: {
+					Count: 1
+					id: "supplementaries:slingshot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.15d
+			subtitle: "Призрачное убежище"
+			tasks: [{
+				icon: "minecraft:map"
+				id: "34967637603579C0"
+				structure: "tlou:bighouse1"
+				title: "Найти необычный заброшенный дом"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Заброшенный дом\",\"color\":\"#bfd0ff\"}]}"
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&6Заброшенная база&r с арсеналом для &bвыживания&r. "
+				"&lПрорвись сквозь вооружённых зомби, чтобы найти оружие, броню и припасы.&r"
+			]
+			id: "726BA26562FA4C4B"
+			rewards: [
+				{
+					id: "16669A8E7C237FC9"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C7A6BD61525D331"
+					item: "survival_instinct:mre"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "Трофеи достойны риска"
+			tasks: [{
+				id: "4679164D4E18BFF7"
+				structure: "tlou:abandoned_militarybase"
+				title: "Найти заброшенную военную базу"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Заброшенная военная база\",\"color\":\"#bfd0ff\"}]}"
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&6Заброшенный правительственный объект&r, где вирус &bмутировал&r в &lзамкнутой среде&r. "
+				"Он превратил выживших — &bсолдат и учёных&r — в «закалённых»: зомби, сохранивших рефлексы и одетых в прочную броню. "
+				"Это логово &4смертельно опасно&r, но его арсеналы и склады — &lключ к победе в апокалипсисе&r."
+			]
+			id: "592DAABDEE81ED4D"
+			rewards: [
+				{
+					id: "7F5279E1A00C9486"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "7AAB5171BB6EAE67"
+					item: "by_the_way_apocalypse_stuff:gunpartspistol"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "272ED62C92D33043"
+					table_id: 2739526834327335328L
+					type: "choice"
+				}
+			]
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "Призраки в броне"
+			tasks: [{
+				id: "4F1722640C290963"
+				structure: "underground_bunkers:underground_bunker"
+				title: "Найти бункер"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Бункер\",\"color\":\"#bfd0ff\"}]}"
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&lПодземелье&r — &aэто опасная многоуровневая система туннелей&r, пережиток забытой эпохи. Здесь, в &6кромешной тьме&r, покоятся запасы, способные дать шанс на выживание: &bоружие&r, &bинструменты&r, &bмедикаменты&r и &bконсервы&r. "
+				"&lНо будь осторожен&r: &bчем глубже ты спустишься&r, &6тем ценнее становится&r лут и тем ужаснее твари, охраняющие его. &bЭто место&r, &bгде богатство соседствует со смертью&r."
+			]
+			id: "3F0435C59E151C51"
+			rewards: [
+				{
+					id: "30D68BFACF4EAA78"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5E67A1A49C240076"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.15d
+			subtitle: "Постарайся не стать добычей"
+			tasks: [{
+				id: "37D87F9E81D4F503"
+				structure: "dungeoncrawl:dungeon"
+				title: "Найти подземелье"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Подземелье\",\"color\":\"#bfd0ff\"}]}"
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&2Заброшенная радиовышка&r — один из самых &lценных объектов&r в &7опустевшем мире&r. "
+				"Этот &6ржавый столб&r, смотрящий в &lнебо&r, хранит на своей вершине &bданные&r, некогда &lжизненно важные&r: координаты для обнаружения &n&lавиагрузов&r&r. "
+				"&lПравда&r, это имело смысл лишь тогда, когда &6FEDRA&r ещё осуществляли такие &2поставки&r, но кто знает..."
+			]
+			id: "756D6B43F8D9D823"
+			rewards: [
+				{
+					id: "138B93AC2002046F"
+					item: "by_the_way_apocalypse_stuff:universalpartskit"
+					type: "item"
+				}
+				{
+					id: "5C083AE2F3BE0D6A"
+					item: "by_the_way_apocalypse_stuff:attachmentparts"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "Ржавые маяки надежды"
+			tasks: [{
+				disable_toast: true
+				id: "1B1494BA7192A686"
+				structure: "by_the_way_radiotowers:radiotower"
+				title: "{\"text\": \"\", \"extra\": [{\"text\":\"Найти радиовышку\",\"color\":\"#8cff00\"}]}"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Радиовышки\",\"color\":\"#eba000\"}]}"
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&aЛагеря выживших&r, или «&6безопасные зоны&r» — это &lопорные пункты&r в &4опасном мире&r. "
+				"&lЧаще всего&r здесь обосновались те, &l&bкто не ищет&r&r проблем и сохраняет нейтралитет. "
+				"Зачастую такие места становятся &aпристанищем для торговцев&r, предлагающих &oсвои товары&r, &lно так бывает не всегда&r."
+			]
+			id: "6464D65C3248DD9F"
+			rewards: [
+				{
+					count: 64
+					id: "3DF8741065217F69"
+					item: "createdeco:copper_coin"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "678A9B7F9BD46FBC"
+					item: "createdeco:iron_coin"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "34873FC9F08A24A0"
+					item: "createdeco:netherite_coin"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.15d
+			subtitle: "Островки посреди хаоса"
+			tasks: [
+				{
+					id: "34956A63C88C1D49"
+					structure: "tlou:survivorcamp"
+					title: "{\"text\": \"\", \"extra\": [{\"text\":\"Найти лагерь выживших\",\"color\":\"#36e30b\"}]}"
+					type: "structure"
+				}
+				{
+					id: "33CB71C0964107AB"
+					structure: "tlou:survivorcamp2"
+					title: "{\"text\": \"\", \"extra\": [{\"text\":\"Найти лагерь выживших\",\"color\":\"#02f246\"}]}"
+					type: "structure"
+				}
+				{
+					id: "638E2AC5130AA3E6"
+					structure: "tlou:survivorcamp3"
+					title: "{\"text\": \"\", \"extra\": [{\"text\":\"Найти лагерь выживших\",\"color\":\"#36e30b\"}]}"
+					type: "structure"
+				}
+			]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Лагеря выживших\",\"color\":\"#eba000\"}]}"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&6Убежище того&r, кому чужды проблемы внешнего мира. Он &3либо не знает&r о катастрофе, либо она его &lсовершенно не тревожит&r. "
+				"Живя в &eизоляции&r, он воспринимает обезумевших людей вокруг как &6враждебных и чуждых существ&r."
+			]
+			id: "4C224A0B7B86337C"
+			rewards: [
+				{
+					count: 2
+					id: "6789B413ED4F7BFF"
+					item: "by_the_way_apocalypse_food:cookedbear"
+					type: "item"
+				}
+				{
+					id: "469C3E3F3D260D72"
+					item: {
+						Count: 1
+						id: "survival_instinct:hand_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.15d
+			subtitle: "Обитатель глуши"
+			tasks: [{
+				id: "2873AD05B335A9C1"
+				structure: "tlou:domlesnika"
+				title: "Найти дом лесника"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Дом лесника\",\"color\":\"#eba000\"}]}"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			description: ["&lЕго точное назначение неизвестно&r: возможно, это просто &aвременное убежище&r, или &2скрытая база&r для чего-то более важного."]
+			id: "3B7B61276A49E4C0"
+			rewards: [
+				{
+					count: 3
+					id: "5603B19560B639D4"
+					item: "mcore:titanium_ingot"
+					type: "item"
+				}
+				{
+					id: "43F339784DC45644"
+					item: "minecraft:rabbit_hide"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "А как оно тут оказалось?"
+			tasks: [{
+				id: "12E095A6B1B0B7E5"
+				structure: "tlou:mini_bunker"
+				title: "Найти мини бункер"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Мини бункер\",\"color\":\"#eba000\"}]}"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			description: ["&lИстория&r гласит, что эти &lгромадины&r были нужны тогда, когда &6птицы&r ещё надёжно &bдержали в небе людей&r, но теперь они лишь напоминают о том, как однажды было &aобычным дело летать&r."]
+			id: "670264BA7E5B256E"
+			rewards: [
+				{
+					count: 2
+					id: "6F460005A7A40390"
+					item: "mcore:titanium_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "602B361398DF24DA"
+					item: "mcore:steel_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1B29AB7331B11249"
+					item: "survival_instinct:aluminium"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.15d
+			subtitle: "Алюминиевые крылья"
+			tasks: [{
+				id: "75C87F79A106802A"
+				structure: "tlou:crashedairplane"
+				title: "Найти разбитый самолёт"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Разбитый самолёт\",\"color\":\"#eba000\"}]}"
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&6Среди обрывков военных частот&r и полусгоревших докладов всплывают координаты объекта, куда в первые недели катастрофы эшелонами стягивали &3лучшие умы и передовую электронику&r."
+				""
+				"Выжившие шепчут об правительственном бункере, но истина куда безумнее: инженеры строили не укрытие. Они создавали &lединственный запасной выход&r из гибнущего мира."
+				""
+				"Связь оборвана, а те, кто знал правду, &eостались в бетонной шахте навсегда&r плечом к плечу со своими приборами. Пробейся внутрь и узнай, почему они сочли Землю &6безнадёжно потерянной&r."
+			]
+			id: "1F7A920AC38EE6E8"
+			rewards: [{
+				id: "4814AC0769AA07CE"
+				item: "supplementaries:globe_sepia"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			size: 1.4d
+			subtitle: "Они не собирались спасать этот мир"
+			tasks: [{
+				id: "32588701F4417901"
+				structure: "apocalypse:missile_silo"
+				title: "{\"text\": \"\", \"extra\": [{\"text\":\"Возможное будущее\",\"color\":\"#00a2ff\"}]}"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"НЕИЗВЕСТНО\",\"color\":\"#ff7b00\"}]}"
+			x: 0.5d
+			y: 3.1d
+		}
+		{
+			description: [
+				"&6Оплот безмолвия&r среди бушующего хаоса. Тот, кто укрылся на вершине маяка, &3разорвал все нити&r, связывавшие его с прежней жизнью."
+				"В окружении соленого ветра и бесконечной &eтишины&r он не искал спасения а просто наблюдал, как люди внизу &lмедленно теряли человеческий облик&r."
+			]
+			id: "0EBBEB1278B15A51"
+			rewards: [
+				{
+					count: 4
+					id: "0E08A28098004592"
+					item: "securitycraft:reinforced_glass"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "2605D7B5BF1591B6"
+					item: "createdeco:iron_coin"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.15d
+			subtitle: "Свет, который давно погас"
+			tasks: [{
+				id: "62BE82A5B080249F"
+				structure: "tlou:mayak"
+				title: "Найти маяк"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Маяк\",\"color\":\"#bfd0ff\"}]}"
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&6Неприступные стены&r с запасами для &bдолгой осады&r."
+				""
+				"&bТюремный комплекс&r мог стать идеальным убежищем от &4внешнего кошмара&r, но превратился в смертельную ловушку для всех, кто искал спасения за его решётками."
+				""
+				"&lПробейся через &4орды мертвецов&r во внутреннем дворе, зачисти тюремные блоки и доберись до &a&lоружейной&r&r, чтобы забрать &6ценный лут&r и припасы.&r"
+			]
+			id: "603187E19619D6E2"
+			rewards: [
+				{
+					count: 3
+					id: "061BC28D6E73FC68"
+					item: "createdeco:netherite_coinstack"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "6A3B1C01016B2A06"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "Это больше не демократия"
+			tasks: [{
+				id: "594BAE0B2D16F763"
+				structure: "tlou:prison"
+				title: "Найти тюрьму"
+				type: "structure"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Тюрьма\",\"color\":\"#eba000\"}]}"
+			x: 0.5d
+			y: 5.0d
+		}
+	]
+	title: "Искатель"
+}

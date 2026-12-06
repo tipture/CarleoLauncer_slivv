@@ -1,0 +1,1751 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "401E7CEA32BBC1D9"
+	group: "2E8F682EE1354B6E"
+	icon: "securitycraft:camera_monitor"
+	id: "401E7CEA32BBC1D9"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"🚀 &lЧто тебя ждёт&r: &6&nТехблоки&r&r, &2&lДекор&r&r, &b&nВзрывчатка&r&r, &e&lИнструменты&r&r &e&lмодули&r&r.  &6&n&bРуководство&r&r&r, &2правила Охраны&r, &bзащита от мобов&r."
+				""
+				"Экспериментируй&r → &6лучше&r поймёшь &l&2механику&r&r."
+				""
+				"&nP.S.&r &o&aГде будет написано \"Получить\" предмет, там нужно будет именно получить предмет (то есть если у вас предмет окажется в инвентаре, не при создании предмета, то квест у вас выполнется).&r"
+				"&o&eА где будет написано \"Создайте\" предмет, там уже нужно будет создать предмет (то есть квест у вас выполнется только при создании предмета)&r&r&r"
+			]
+			hide_until_deps_complete: true
+			id: "24E027163F72E19C"
+			rewards: [{
+				id: "168E88C72F3BDF7F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "irontier"
+			size: 1.5d
+			subtitle: "Привет! Если ты решил узнать, что такое \"Охрана и защита\", значит, ты попал в правильное место!"
+			tasks: [{
+				id: "5F9251A9FF7682E3"
+				item: "securitycraft:sc_manual"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "Неопытный-страж"
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["24E027163F72E19C"]
+			description: [
+				"Мина &4&l&nвзорвется&r&r&r, при &6наступлении&r на нее &bигроком&r или &2вражеским мобом&r."
+				""
+			]
+			hide_until_deps_complete: true
+			id: "0642B654131BAEEE"
+			rewards: [
+				{
+					id: "039A17609D151A7E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "7B4F1058C130E030"
+					item: "minecraft:tnt"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			size: 1.2d
+			subtitle: "Получите мину"
+			tasks: [{
+				id: "2B813E47C6B5E2AF"
+				item: "securitycraft:mine"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0642B654131BAEEE"]
+			description: [
+				"Мина &n&l&bподпрыгнет&r&r&r и &n&l&4взорвется&r&r&r "
+				"&2в воздухе&r, при &6наступлении&r"
+				"на нее &bигроком&r или &2вражеским мобом&r."
+			]
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "750CF3078E9C169B"
+			rewards: [{
+				id: "0C81C5DB9A34B792"
+				item: {
+					Count: 1
+					id: "lrtactical:throwable"
+					tag: {
+						ThrowableId: "lrtactical:m67"
+					}
+				}
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "Получите отскакивающую мину"
+			tasks: [{
+				id: "1C07261BDCAC80AB"
+				item: "securitycraft:bouncing_betty"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["750CF3078E9C169B"]
+			description: [
+				"&eИнтеллектуальная система мин&r содержит &9&lдо 4&r&r &n&6&2отскакивающих мин&r&r&r, которые будут выбрасываться "
+				"&bпо одной&r, если"
+				"&a&n&oв радиусе 15 блоков появится вражеский моб&r&r&r."
+			]
+			hide_until_deps_complete: true
+			id: "6D45845D54784061"
+			rewards: [{
+				id: "3742FF24C9608C91"
+				item: {
+					Count: 1
+					id: "lrtactical:throwable"
+					tag: {
+						ThrowableId: "lrtactical:rgn"
+					}
+				}
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "Создайте интеллектуальную систему мин"
+			tasks: [{
+				id: "684699F32D4F66A5"
+				item: "securitycraft:ims"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["43ACCAB649A3664E"]
+			description: ["Чтобы &n&2просматривать&r&r запись камеры наблюдения, вам нужно ее &bсвязать&r с монитором камеры &l&9нажав на ПКМ&r&r."]
+			hide_until_deps_complete: true
+			id: "57270FDB2F469223"
+			rewards: [{
+				id: "65645BAF708120CF"
+				item: "minecraft:spyglass"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Создайте камеру безопасности"
+			tasks: [{
+				id: "0E00602AC16019D3"
+				item: "securitycraft:security_camera"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["24E027163F72E19C"]
+			description: ["При помощи &9&nмонитора камеры&r&r вы можете просматривать &l&n&6до 30&r&r&r ваших &dсвязанных с монитором камер наблюдения&r."]
+			hide_until_deps_complete: true
+			id: "43ACCAB649A3664E"
+			rewards: [{
+				id: "1BC3AAC527AE3831"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "irontier"
+			size: 1.2d
+			subtitle: "Получите монитор камеры"
+			tasks: [{
+				id: "0256F065525F88D9"
+				item: "securitycraft:camera_monitor"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["24E027163F72E19C"]
+			description: [
+				"&o&l&n&9Портативный радар отправляет сообщение в чат владельцу&r&r&r&r, когда игрок находится "
+				"&n&aв радиусе 25 блоков от радара&r&r."
+			]
+			hide_until_deps_complete: true
+			id: "41F7A37CF98CFA29"
+			rewards: [{
+				id: "6147E42C5DE2B17E"
+				item: "createdeco:netherite_coin"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.2d
+			subtitle: "Получите портативный радар"
+			tasks: [{
+				id: "04FBBDB9946B19BF"
+				item: "securitycraft:portable_radar"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["41F7A37CF98CFA29"]
+			description: ["При помощи &lПКМ&r можно переключать &6режимы стрельбы&r, а чтобы &2сломать&r турель - нужно &oнажать&r &lПКМ&r, &bудерживая кнопку&r &lShift&r."]
+			hide_until_deps_complete: true
+			id: "0BC507C4AF5A0A77"
+			rewards: [
+				{
+					id: "24B86F9C6CDFB06E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 10
+					id: "044ADD52C83E114D"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "58FF7FE616F970A0"
+					item: "dummmmmmy:target_dummy"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 1.0d
+			subtitle: "Создайте турель"
+			tasks: [{
+				id: "0CB037FD0F31E0C5"
+				item: "securitycraft:sentry"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0BC507C4AF5A0A77"]
+			description: [
+				"При помощи "
+				"&b&nинструмента удалённого доступа к турелям&r&r, "
+				"вы можете &lпереключать&r режимы стрельбы &6удалённо&r."
+			]
+			id: "6FD92F4F39752AD8"
+			rewards: [{
+				id: "3C8BEE1523EE35CF"
+				item: "createdeco:gold_coinstack"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "Получите инструмент удалённого доступа к турелям"
+			tasks: [{
+				id: "0B17578541C06500"
+				item: "securitycraft:remote_access_sentry"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0BC507C4AF5A0A77"]
+			description: ["Система трофеев будет &6&lотбивать&r&r &4вражеские снаряды&r и &bвражеские стрелы&r."]
+			id: "1A277096EC5BA76E"
+			rewards: [{
+				count: 3
+				id: "0E9F7368240662F0"
+				item: {
+					Count: 1
+					id: "minecraft:tipped_arrow"
+					tag: {
+						Potion: "minecraft:poison"
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "Создайте систему трофеев"
+			tasks: [{
+				id: "10646FC72B902020"
+				item: "securitycraft:trophy_system"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0642B654131BAEEE"]
+			description: [
+				"При помощи "
+				"&bинструмента удалённого доступа к минам&r, "
+				"вы можете &2взорвать&r или &6обезвредить&r мину &nудалённо&r."
+			]
+			hide_until_deps_complete: true
+			id: "178560E7E6902974"
+			rewards: [{
+				id: "700C37B6BD2EFF2D"
+				item: {
+					Count: 1
+					id: "lrtactical:throwable"
+					tag: {
+						ThrowableId: "lrtactical:flash_grenade"
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "Получите инструмент удалённого доступа к минам"
+			tasks: [{
+				id: "769E7D5A6F12D231"
+				item: "securitycraft:remote_access_mine"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["178560E7E6902974"]
+			description: [
+				"Клеймор &4&nвзрывается&r&r через секунду после того, как &a&lигрок или вражеский моб&r&r пройдет в радиусе &25 блоков&r. С помощью &n&bкусачек&r&r "
+				"можно &l&3обезвредить&r&r клеймор, "
+				"а с &6&nзажённым огнивом&r&r - наоборот, "
+				"&o&aвы можете его включить снова&r&r."
+			]
+			hide_until_deps_complete: true
+			id: "6A4E6C38ED07FE87"
+			rewards: [{
+				id: "6F61A6FD3D9C0F79"
+				item: {
+					Count: 1
+					id: "lrtactical:throwable"
+					tag: {
+						ThrowableId: "lrtactical:smoke_grenade"
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "Создайте клеймор"
+			tasks: [{
+				id: "6EA19BE723F4B266"
+				item: "securitycraft:claymore"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 4.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6D45845D54784061"]
+			description: [
+				"&6&oФальшивое ведро лавы&r&r будет &2наносить урон&r только"
+				"&4&nвражеским мобам&r&r."
+			]
+			hide_until_deps_complete: true
+			id: "7DE1434A7C18110E"
+			rewards: [
+				{
+					id: "3C7FFAF8B8B3ED80"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "371D1E5370EEC3AD"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "Создайте фальшивое ведро лавы"
+			tasks: [{
+				id: "074E0D1B95774919"
+				item: "securitycraft:bucket_f_lava"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6A4E6C38ED07FE87"]
+			description: ["&o&9При прикосновении к фальшивой воде&r&r, вы начнете получать &n&4большой урон&r&r."]
+			hide_until_deps_complete: true
+			id: "401EA3D76A68345D"
+			rewards: [
+				{
+					id: "2B9FB21569CF45B7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5D5BF62D89E6860D"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "Создайте фальшивое ведро воды"
+			tasks: [{
+				id: "26A875D5CB033C0E"
+				item: "securitycraft:bucket_f_water"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["0BC507C4AF5A0A77"]
+			description: [""]
+			id: "0E3739D7E6B78DC9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5EE003AC0B116264"
+				table_id: 2739526834327335328L
+				type: "choice"
+			}]
+			shape: "diamondtier"
+			subtitle: "Получите тазер"
+			tasks: [{
+				id: "080A01B165100CD6"
+				item: {
+					Count: 1
+					id: "securitycraft:taser"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["24E027163F72E19C"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "6454A401F6ADD219"
+			rewards: [{
+				id: "42DA14F9BF5FBB2A"
+				item: "minecraft:coal_block"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.2d
+			subtitle: "Получите универсальный укрепитель блоков первого уровня"
+			tasks: [{
+				id: "0623CAC40DF26EE2"
+				item: {
+					Count: 1
+					id: "securitycraft:universal_block_reinforcer_lvl1"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6454A401F6ADD219"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "608C40E3B46E4FE5"
+			rewards: [{
+				id: "76323623F7707F47"
+				item: "securitycraft:reinforced_iron_block"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "Создайте универсальный укрепитель блоков второго уровня"
+			tasks: [{
+				id: "0CE58A660798195D"
+				item: {
+					Count: 1
+					id: "securitycraft:universal_block_reinforcer_lvl2"
+					tag: {
+						Damage: 0
+					}
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["608C40E3B46E4FE5"]
+			description: [""]
+			id: "194F05B79CBD4104"
+			rewards: [{
+				id: "741F6438FE3AAA4C"
+				item: "securitycraft:reinforced_diamond_block"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			subtitle: "Создайте универсальный укрепитель блоков третьего уровня"
+			tasks: [{
+				id: "624BFA67ABB313D6"
+				item: "securitycraft:universal_block_reinforcer_lvl3"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -0.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["194F05B79CBD4104"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "3E33900FAE2211CB"
+			rewards: [
+				{
+					id: "548DE66EDE674AE7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 3
+					id: "0C13C13285B63691"
+					item: {
+						Count: 1
+						id: "dixtas_armory:iron_shuriken"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "Получите укреплённый железный люк"
+			tasks: [{
+				id: "7D7CA8278AF9BAC8"
+				item: "securitycraft:reinforced_iron_trapdoor"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["3E33900FAE2211CB"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "2F39DEF9567D47E2"
+			rewards: [
+				{
+					id: "7276EFFF32845DE0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 3
+					id: "6C26532EE8468981"
+					item: {
+						Count: 1
+						id: "minecraft:tipped_arrow"
+						tag: {
+							Potion: "minecraft:slowness"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Получите люк с кодовым замком"
+			tasks: [{
+				id: "629A9AC271D9FA20"
+				item: "securitycraft:keypad_trapdoor"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3E33900FAE2211CB"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "3985A5310865320D"
+			rewards: [{
+				id: "5179B66B2E9DD335"
+				item: {
+					Count: 1
+					id: "zombiekit:standard_riot_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.2d
+			subtitle: "Получите люк со сканером"
+			tasks: [{
+				id: "4FAC9D18F632D0B3"
+				item: "securitycraft:scanner_trapdoor"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["57270FDB2F469223"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "5E6C9F4D3BB83455"
+			rewards: [
+				{
+					id: "3572B671E7B96715"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5D1A53A350E46B74"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Получите клавишную панель"
+			tasks: [{
+				id: "7FF09D33AD7EAC1E"
+				item: "securitycraft:keypad_item"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5E6C9F4D3BB83455"]
+			description: ["&o&bПоставьте обычный сундук&r&r и &n&aнажмите по нему ПКМ клавишной панелью&r&r."]
+			hide_until_deps_complete: true
+			id: "3DEA91D1767E2FDE"
+			rewards: [{
+				id: "7C77EF0E32853E94"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "irontier"
+			subtitle: "Получите сундук с кодовым замком"
+			tasks: [{
+				id: "3C27251595D8AB17"
+				item: "securitycraft:keypad_chest"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["5E6C9F4D3BB83455"]
+			description: ["&o&bПоставьте печь&r&r и &n&aнажмите по ней ПКМ клавишной панелью&r&r."]
+			hide_until_deps_complete: true
+			id: "509B6310D3ACAB36"
+			rewards: [
+				{
+					id: "51E6476BD7C6BED5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "74B52D7FAD897B93"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Получите печь с кодовым замком"
+			tasks: [{
+				id: "45CDCA4DFDE84B99"
+				item: "securitycraft:keypad_furnace"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["5E6C9F4D3BB83455"]
+			description: ["&o&bПоставьте плавильную печь&r&r и &n&aнажмите по ней ПКМ клавишной панелью&r&r."]
+			hide_until_deps_complete: true
+			id: "4E85AA07954BA3B1"
+			rewards: [
+				{
+					id: "27B57C3314A0AF89"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 5
+					id: "0E9EA7A9E95BC00D"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Получите плавильную печь с кодовым замком"
+			tasks: [{
+				id: "1130D3B1FE6CBB2F"
+				item: "securitycraft:keypad_blast_furnace"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5E6C9F4D3BB83455"]
+			description: ["&o&bПоставьте бочку&r&r и &n&aнажмите по ней ПКМ клавишной панелью&r&r."]
+			hide_until_deps_complete: true
+			id: "1D54ABC0A609235A"
+			rewards: [
+				{
+					count: 5
+					id: "42F287CD610D4DBE"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "59E39E9E88D4759F"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Получите бочку с кодовым замком"
+			tasks: [{
+				id: "2DBC002CD79273F6"
+				item: "securitycraft:keypad_barrel"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["5E6C9F4D3BB83455"]
+			description: ["&o&bПоставьте коптильню&r&r и &n&aнажмите по ней ПКМ клавишной панелью&r&r."]
+			hide_until_deps_complete: true
+			id: "6393AC0E63A2C12E"
+			rewards: [
+				{
+					id: "304D074A2B5D5438"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 5
+					id: "4EB271C497B4254B"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "Получите коптильню с кодовым замком"
+			tasks: [{
+				id: "1CAE15FEBFC2CB8A"
+				item: "securitycraft:keypad_smoker"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5E6C9F4D3BB83455"]
+			description: ["В витрину можно &n&bположить любой один предмет&r&r и &n&o&9задать код для витрины&r&r&r."]
+			hide_until_deps_complete: true
+			id: "0632A0D509B2BBAA"
+			rewards: [
+				{
+					id: "77D7EB7A5F8F3EA5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7C0A53183D327B33"
+					item: "minecraft:brewing_stand"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "Создайте витрину"
+			tasks: [{
+				id: "573E08001BF454F2"
+				item: "securitycraft:display_case"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"0632A0D509B2BBAA"
+				"5E6C9F4D3BB83455"
+			]
+			description: ["&n&l&eТо же самое&r&r&r, что и витрина, &o&aтолько эта витрина светится&r&r."]
+			hide_until_deps_complete: true
+			id: "65E0F5968617F952"
+			rewards: [
+				{
+					id: "157C0474F83A4FF7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7CAB4071657A4EF5"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "Создайте светящаясю витрину"
+			tasks: [{
+				id: "516E78CD430E8045"
+				item: "securitycraft:glow_display_case"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 11.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["5E6C9F4D3BB83455"]
+			description: ["При помощи &9взломщика кодов&r, вы можете &2&n&lвзламывать&r&r&r любые &bсундуки&r, &bбочки&r и &bпечи&r, защищенные &n&lкодовым замком&r&r, &2считыватели карт&r, &6наборные панели&r. &aВероятность взлома составляет 1/3&r, у вас есть &b&l5 РАЗ&r&r для взлома."]
+			hide_until_deps_complete: true
+			id: "193374FEE44FF347"
+			rewards: [
+				{
+					id: "01B7256CC313E8AF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 2
+					id: "74B4199EC24F7321"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "Создайте взломщик кодов"
+			tasks: [{
+				id: "56A61F41C44379D3"
+				item: {
+					Count: 1
+					id: "securitycraft:codebreaker"
+					tag: {
+						Damage: 0
+					}
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 11.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3B1A1C19311B0764"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "23512362E9B096E0"
+			shape: "irontier"
+			subtitle: "Получите укреплённую железную дверь"
+			tasks: [{
+				id: "792C3EE8BF07183B"
+				item: "securitycraft:door_indestructible_iron_item"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5E6C9F4D3BB83455"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "6930A3AD2D9499E2"
+			rewards: [{
+				id: "77E54B65E359BFA4"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "irontier"
+			subtitle: "Получите рамку с кодовым замком"
+			tasks: [{
+				id: "0C30ECDD4149E183"
+				item: "securitycraft:keypad_frame"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6930A3AD2D9499E2"]
+			description: ["&6Нажмите ПКМ&r клавишной панелью &o&aпо рамке с кодовым замком&r&r и &b&nвы получите наборную панель&r&r."]
+			hide_until_deps_complete: true
+			id: "3B1A1C19311B0764"
+			rewards: [{
+				id: "2386542712DE35C9"
+				item: "supplementaries:bomb"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.2d
+			subtitle: "Получите наборную панель"
+			tasks: [{
+				id: "1D88760DB4605751"
+				item: "securitycraft:keypad"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["23512362E9B096E0"]
+			description: ["&o&b&nДверь открывается с помощью кодового замка&r&r&r, чтобы его поставить - &6&lнажмите ПКМ и задайте код&r&r, который &l&eпожелаете&r&r. "]
+			id: "1BCF32503FE3076D"
+			rewards: [{
+				count: 3
+				id: "1FAA843B24238DBA"
+				item: "naturalist:fur"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Создайте дверь с кодовым замком"
+			tasks: [{
+				id: "6AF34C0149175F0C"
+				item: "securitycraft:keypad_door_item"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 13.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["476A7207CD583069"]
+			description: ["Дверь со сканером &o&6&nпозволяет открыть дверь только владельцу двери&r&r&r."]
+			id: "790571181347A3E0"
+			rewards: [{
+				id: "513BDFCFFED3362C"
+				item: {
+					Count: 1
+					id: "mcore:steel_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Создайте дверь со сканером"
+			tasks: [{
+				id: "161AB4625A470684"
+				item: "securitycraft:scanner_door_item"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 16.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["23512362E9B096E0"]
+			description: [""]
+			id: "476A7207CD583069"
+			rewards: [{
+				id: "098E58F428BD264C"
+				item: "supplementaries:bomb_blue"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Создайте сканер сетчатки"
+			tasks: [{
+				id: "6160AB0D6D5CB55A"
+				item: "securitycraft:retinal_scanner"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 16.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["608C40E3B46E4FE5"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "2817A5FA7AF9D05A"
+			rewards: [
+				{
+					id: "21FAD223EEA31B64"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 6
+					id: "6047A53EBDB121F7"
+					item: {
+						Count: 1
+						id: "supplementaries:bamboo_spikes_tipped"
+						tag: {
+							Damage: 0
+							Potion: "minecraft:long_poison"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Преобразуйте брёвна всех типов в укреплённые брёвна при помощи универсального укрепителя блоков "
+			tasks: [
+				{
+					id: "1AE519996C049390"
+					item: "securitycraft:reinforced_oak_log"
+					type: "item"
+				}
+				{
+					id: "64F1F38D42FD940B"
+					item: "securitycraft:reinforced_spruce_log"
+					type: "item"
+				}
+				{
+					id: "18700CBB8397A87A"
+					item: "securitycraft:reinforced_jungle_log"
+					type: "item"
+				}
+				{
+					id: "156594F9EC5B4923"
+					item: "securitycraft:reinforced_acacia_log"
+					type: "item"
+				}
+				{
+					id: "72CBC6EE3BF76911"
+					item: "securitycraft:reinforced_dark_oak_log"
+					type: "item"
+				}
+				{
+					id: "3D64F532ECEFDE5E"
+					item: "securitycraft:reinforced_cherry_log"
+					type: "item"
+				}
+				{
+					id: "6B3DE64D523813A0"
+					item: "securitycraft:reinforced_bamboo_block"
+					type: "item"
+				}
+				{
+					id: "76C273F6441D9A1A"
+					item: "securitycraft:reinforced_mangrove_log"
+					type: "item"
+				}
+			]
+			title: "Укреплённые брёвна"
+			x: -2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"3DEA91D1767E2FDE"
+				"5E6C9F4D3BB83455"
+			]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "2E831218695E9392"
+			rewards: [{
+				count: 3
+				id: "27BF83B41BCDD725"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Создайте безопасные морские лодки"
+			tasks: [
+				{
+					id: "2FA963A698568E85"
+					item: "securitycraft:oak_security_sea_boat"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "04D6788178D4E956"
+					item: "securitycraft:spruce_security_sea_boat"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "22E99D487B629AD1"
+					item: "securitycraft:birch_security_sea_boat"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "06C3BDFDFB91FC0F"
+					item: "securitycraft:jungle_security_sea_boat"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "35E67325BB9BEB4E"
+					item: "securitycraft:acacia_security_sea_boat"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "3222B2DBDBD70CA9"
+					item: "securitycraft:dark_oak_security_sea_boat"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "2837151F859F31E8"
+					item: "securitycraft:mangrove_security_sea_boat"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "37C6DC23C24C1203"
+					item: "securitycraft:cherry_security_sea_boat"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "20516DA13DC32A90"
+					item: "securitycraft:bamboo_security_sea_raft"
+					only_from_crafting: true
+					type: "item"
+				}
+			]
+			title: "Безопасные морские лодки"
+			x: 7.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0642B654131BAEEE"]
+			description: [
+				"Преобразуйте &2&l&nблоки&r&r&r в "
+				"&4&l&nблоки с минами&r&r&r при помощи &6&lверстака&r&r."
+				""
+				"{image:ftbquests:block/block_mine_craft width:182 height:100 align:center}"
+			]
+			hide_until_deps_complete: true
+			id: "6EAD3FDEBCB70336"
+			rewards: [
+				{
+					count: 5
+					id: "70FB38AC2BF67878"
+					item: {
+						Count: 1
+						id: "lrtactical:throwable"
+						tag: {
+							ThrowableId: "lrtactical:molotov"
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6ACC43D5ADDAB221"
+					table_id: 5799989739830734296L
+					type: "choice"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Преобразуйте блоки "
+			tasks: [
+				{
+					id: "04150F98BA3AB2FB"
+					item: "securitycraft:stone_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "192397F257BE6385"
+					item: "securitycraft:cobblestone_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "2900F4912A3DE7C9"
+					item: "securitycraft:deepslate_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "5B79FC6EE10D9C24"
+					item: "securitycraft:cobbled_deepslate_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "3590EB79339E6CA8"
+					item: "securitycraft:dirt_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "254C5AA542559ADC"
+					item: "securitycraft:gravel_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "20C00FF4C2A84DD5"
+					item: "securitycraft:sand_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "24DFA8DA1AD683B8"
+					item: "securitycraft:coal_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "49B01E3EB1F04CF8"
+					item: "securitycraft:deepslate_coal_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "1FD2BD9A3A29969D"
+					item: "securitycraft:iron_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "73999A36903AD00D"
+					item: "securitycraft:deepslate_iron_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "52090BA7EB2F44B4"
+					item: "securitycraft:copper_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "381E235851FFC7D3"
+					item: "securitycraft:deepslate_copper_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "075235314327B0A2"
+					item: "securitycraft:gold_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "605FD848C95A519C"
+					item: "securitycraft:deepslate_gold_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "0E105DEC76789155"
+					item: "securitycraft:redstone_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "7A5358B7377B8D5D"
+					item: "securitycraft:deepslate_redstone_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "068F72992146DAC4"
+					item: "securitycraft:emerald_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "132F65F64F2B68F9"
+					item: "securitycraft:deepslate_emerald_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "7EF26AFCC645BFE2"
+					item: "securitycraft:lapis_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "40990269617FC85B"
+					item: "securitycraft:deepslate_lapis_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "14AF3D455EF322E9"
+					item: "securitycraft:diamond_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "294C683A987710D6"
+					item: "securitycraft:deepslate_diamond_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "12F26D13173B8EB6"
+					item: "securitycraft:ancient_debris_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "1E6FB3E0201C639E"
+					item: "securitycraft:furnace_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "31D5D9E3602CD0E8"
+					item: "securitycraft:smoker_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					id: "29953DD7DCAC6269"
+					item: "securitycraft:blast_furnace_mine"
+					only_from_crafting: true
+					type: "item"
+				}
+			]
+			title: "Блоки с минами"
+			x: 3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["194F05B79CBD4104"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "65DA90B908263B44"
+			rewards: [{
+				count: 3
+				id: "15B8E32D51F4E240"
+				item: "survival_instinct:bear_trap"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Преобразуйте доски всех типов в укреплённые доски при помощи универсального укрепителя блоков "
+			tasks: [
+				{
+					id: "6B95B01D5401276E"
+					item: "securitycraft:reinforced_oak_planks"
+					type: "item"
+				}
+				{
+					id: "7428679BBBC87114"
+					item: "securitycraft:reinforced_spruce_planks"
+					type: "item"
+				}
+				{
+					id: "700D6646579A8A83"
+					item: "securitycraft:reinforced_birch_planks"
+					type: "item"
+				}
+				{
+					id: "308CC20F3146F73C"
+					item: "securitycraft:reinforced_jungle_planks"
+					type: "item"
+				}
+				{
+					id: "30691D1A0A252E20"
+					item: "securitycraft:reinforced_acacia_planks"
+					type: "item"
+				}
+				{
+					id: "74533B787DC91F91"
+					item: "securitycraft:reinforced_dark_oak_planks"
+					type: "item"
+				}
+				{
+					id: "747EC38EF1C90896"
+					item: "securitycraft:reinforced_cherry_planks"
+					type: "item"
+				}
+				{
+					id: "1B48536AC9404F19"
+					item: "securitycraft:reinforced_bamboo_planks"
+					type: "item"
+				}
+			]
+			title: "Укреплённые доски"
+			x: -2.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["6454A401F6ADD219"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "798F1F5452E7B2EB"
+			rewards: [{
+				count: 6
+				id: "0601F5FCB915C32B"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Получите укреплённую лестницу при помощи универсального укрепителя блоков"
+			tasks: [{
+				id: "744BFEF4F9932C73"
+				item: "securitycraft:reinforced_ladder"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"7DE1434A7C18110E"
+				"401EA3D76A68345D"
+			]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "26934C3A60EA92DA"
+			rewards: [{
+				id: "47FB3B0A591608AB"
+				item: {
+					Count: 1
+					id: "zombiekit:standard_riot_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.2d
+			subtitle: "Получите кусачки"
+			tasks: [{
+				id: "479D5C4D5A07F5C6"
+				item: {
+					Count: 1
+					id: "securitycraft:wire_cutters"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -12.5d
+		}
+		{
+			dependencies: [
+				"3DEA91D1767E2FDE"
+				"1D54ABC0A609235A"
+				"6393AC0E63A2C12E"
+				"509B6310D3ACAB36"
+				"4E85AA07954BA3B1"
+				"0632A0D509B2BBAA"
+				"65E0F5968617F952"
+			]
+			description: ["&o&9Портфелю нужно задать код для открытия&r&r, а также - &o&aпортфель вмещает до 12 слотов&r&r."]
+			hide_until_deps_complete: true
+			id: "6B284089DE28C8C5"
+			rewards: [{
+				id: "112D7667408BB39F"
+				item: {
+					Count: 1
+					id: "zombiekit:standard_riot_leggings"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "netheritetier"
+			size: 1.2d
+			subtitle: "Получите портфель"
+			tasks: [{
+				id: "5E12E97239B6960F"
+				item: "securitycraft:briefcase"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["24E027163F72E19C"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "7169C6E9A78CC416"
+			rewards: [{
+				count: 15
+				id: "73750584B54D7401"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.2d
+			subtitle: "Получите универсальный модификатор блоков"
+			tasks: [{
+				id: "3CBF52B79A258C68"
+				item: "securitycraft:universal_block_modifier"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1BCF32503FE3076D"]
+			description: [
+				"&lЭлектрифицированный железный забор&r будет наносить урон &bвсем&r, кто &2соприкасается с ним&r (кроме владельца), "
+				"а также данный забор - &n&eпрочный&r&r."
+			]
+			hide_until_deps_complete: true
+			id: "4F7C280F4C24353C"
+			rewards: [{
+				id: "6A1FB9A017901AC8"
+				item: "binocularsmod:binoculars"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Получите электрифицированный железный забор"
+			tasks: [{
+				id: "6FAA16F13F11CF57"
+				item: "securitycraft:electrified_iron_fence"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"4F7C280F4C24353C"
+				"790571181347A3E0"
+			]
+			description: [
+				"&o&n&9Укреплённая электрифицированная железная калитка&r&r&r "
+				"может быть &l&2только&r&r открыта &bс помощью наборной панели и т.д&r, она также &o&eбудет наносить урон всем, кто дотронется до него&r&r (кроме владельца). И также - &3&oон очень прочный&r&r."
+			]
+			hide_until_deps_complete: true
+			id: "13C2FB875A100E77"
+			rewards: [{
+				id: "52B652E6FBA558C9"
+				item: {
+					Count: 1
+					id: "zombiekit:standard_riot_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.2d
+			subtitle: "Получите укреплённую электрифицированную железную калитку"
+			tasks: [{
+				id: "337C4B71F79B85C2"
+				item: "securitycraft:reinforced_fence_gate"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7169C6E9A78CC416"]
+			description: [
+				"&o&l&9Датчик движения для света&r&r&r будет включаться в радиусе ... блоков, "
+				"&l&aтоесть радиус блоков вы настраиваете сами&r&r. "
+			]
+			hide_until_deps_complete: true
+			id: "5721DADE6F40F441"
+			rewards: [{
+				count: 3
+				id: "11A29E80A7EC8238"
+				item: "createdeco:netherite_nugget"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Получите датчик движения для света"
+			tasks: [{
+				id: "7F28780D364AC858"
+				item: "securitycraft:motion_activated_light"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7169C6E9A78CC416"]
+			description: ["Ловушка в полу &l&2пропадает&r&r на некоторое время, когда на нее &l&bнаступает игрок&r&r, если на него наступит &6вражеский моб&r, то ничего &2не случится&r. Чтобы настроить эту ловушку, нужен &6универсальный модификатор блоков&r."]
+			hide_until_deps_complete: true
+			id: "7D8E4FEE3B870378"
+			rewards: [{
+				count: 9
+				id: "04A65C46DCBFDD8A"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Создайте ловушку в полу"
+			tasks: [{
+				id: "64A274E60A37773A"
+				item: "securitycraft:floor_trap"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 9.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7169C6E9A78CC416"]
+			description: ["Ловушка-клетка &2запирает&r любого &l&6в клетку&r&r, в виде &bукреплённо железных прутьев&r. Эту ловушку нужно будет &o&2настроить&r&r, чтобы любых &2запирало в клетку&r. Чтобы настроить эту ловушку, нужен &6универсальный модификатор блоков&r. "]
+			hide_until_deps_complete: true
+			id: "79DE372265B6E3C2"
+			rewards: [
+				{
+					count: 3
+					id: "7F584D4E18071F40"
+					item: "minecraft:dropper"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4B90CC9228444D4F"
+					item: {
+						Count: 1
+						id: "minecraft:tipped_arrow"
+						tag: {
+							Potion: "minecraft:harming"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6FA9459C484E29CB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "irontier"
+			subtitle: "Создайте ловушку-клетку"
+			tasks: [{
+				id: "0AB474CD4B64815B"
+				item: "securitycraft:cage_trap"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"26934C3A60EA92DA"
+				"5721DADE6F40F441"
+				"7D8E4FEE3B870378"
+				"79DE372265B6E3C2"
+				"0E3739D7E6B78DC9"
+				"1A277096EC5BA76E"
+				"6FD92F4F39752AD8"
+				"2F39DEF9567D47E2"
+				"3985A5310865320D"
+				"790571181347A3E0"
+				"4F7C280F4C24353C"
+				"13C2FB875A100E77"
+				"65DA90B908263B44"
+				"2817A5FA7AF9D05A"
+				"798F1F5452E7B2EB"
+				"2E831218695E9392"
+				"6B284089DE28C8C5"
+				"65E0F5968617F952"
+				"193374FEE44FF347"
+				"6EAD3FDEBCB70336"
+			]
+			description: [
+				"&l&6Поздравляю&r&r, "
+				"вы &2освоили&r все навыки и правила &bОхраны&r и &bзащиты&r и теперь вы становитесь:"
+				"\"&o&9Мастер-стражом&r&r\"!"
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:black_juggernaut_armor_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "208FD4BDC8299DD5"
+			rewards: [
+				{
+					id: "114B8EF9709CAA87"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							Damage: 0
+							Durability: 3000
+							GunCurrentAmmoCount: 30
+							GunFireMode: "AUTO"
+							GunId: "tacz:ak47"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "06E2996052BEE37B"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							Damage: 0
+							GunCurrentAmmoCount: 5
+							GunFireMode: "SEMI"
+							GunId: "tacz:ai_awp"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 60
+					id: "2811FAFE601EE4B7"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:762x39"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 30
+					id: "167AC628C2E49E62"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:338"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			size: 1.4d
+			tasks: [{
+				id: "578336E2EEA50C10"
+				title: "Стать \"Мастер-Стражом\""
+				type: "checkmark"
+			}]
+			title: "Мастер-cтраж"
+			x: 6.5d
+			y: -15.0d
+		}
+	]
+	title: "Охрана и защита"
+}

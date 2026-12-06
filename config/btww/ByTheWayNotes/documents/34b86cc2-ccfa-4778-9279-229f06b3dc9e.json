@@ -1,0 +1,67 @@
+{
+  "id": "34b86cc2-ccfa-4778-9279-229f06b3dc9e",
+  "type": "NOTE",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1787954585844,
+  "updatedAt": 1787954671511,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Записку эту прочитай и \nуничтожь. Насчёт того ствола,с прошлых времён. Я его \nприпрятал у себя, в сейфе. \nЕсли что, сейф заперт. Ключ у Стена, поищи в его комнате.\nМеня не будет, так что заход и забирай своё.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Сразу справа от входа. Там \nхолодильник а за ним сейф. \nОткрой его. \nВсё там.\n\nГенри.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Read this note and destroy it. \nAbout that gun from the old \ndays. I hid it in my place, in the safe. If anything, the safe is \nlocked. The key is with Stan, \nlook in his room.\nI won’t be there, so come by \nand take what’s yours.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Right to the right of the \nentrance. There’s a \nrefrigerator there, and behind it is a safe. \nOpen it. \nEverything is there.\n\nHenry.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 17
+    },
+    {
+      "item": {
+        "item": "survival_instinct:aluminium"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "zombiekit:rubber"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartsrifle"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:gunpartssniper"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "tacz:hcar"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

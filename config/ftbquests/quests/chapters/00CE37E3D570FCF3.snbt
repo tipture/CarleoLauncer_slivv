@@ -1,0 +1,146 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "00CE37E3D570FCF3"
+	group: ""
+	icon: "createdeco:decal_warning"
+	id: "00CE37E3D570FCF3"
+	images: [{
+		height: 3.2d
+		image: "by_the_way_menu:textures/wau_title_ru.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 4.0d
+		y: -6.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Шёпот руин принадлежит &lим&r. Жадным до плоти &4тварям&r, новый порядок этого сломанного мира. Здесь каждый рассвет — не начало, а лишь &6передышка между схватками&r. Каждый шаг &4отмеряет тебе секунды&r."
+				""
+				"Выживает только тот, кто &nслушает тишину&r.&r"
+				""
+				"Считай каждый патрон. Верь только оружию в руках. "
+				"&l&6И не забывай:&r&r "
+				"Самые страшные чудовища носят &2человеческие лица&r... а некоторые из Заражённых научились &5проламывать стены&r, и слышен лишь стремительный &9топот&r тех, кто не знает усталости."
+			]
+			icon: "minecraft:zombie_head"
+			id: "3A3A0DC4909AA3EE"
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "Новые обычаи"
+			tasks: [{
+				id: "108511973DBEE3A7"
+				type: "checkmark"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Адаптация\",\"color\":\"#e74f06\"}]}"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&6Наша цель&r — подарить СНГ-сообществу &bуникальный опыт выживания&r, пропитанный вайбом апокалипсиса и духом:"
+				""
+				"&lThe Last of Us&r"
+				""
+				"Эта сборка — не просто набор новых предметов и существ. &6Это фундаментальное переосмысление идеи «пройти Майнкрафт»&r. Мы бросаем вызов устоявшейся формуле."
+				""
+				"Забудьте о Аде и Энде. "
+				"Ваша главная цель — &bкосмос&r. Чтобы достичь её, вам предстоит пройти огромный путь. "
+				"&l&eWork in progress&r&r"
+				""
+				"&lПрежде всего стоит понимать что это песочница и все ваши действия это ваше решение.&r"
+			]
+			icon: "yuushya:button_sign_question"
+			id: "391418ABE1AB946D"
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "«World After Us» для Minecraft"
+			tasks: [{
+				id: "062279EC904E7687"
+				title: "О чём сборка?"
+				type: "checkmark"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"О чём сборка?\",\"color\":\"#78bcff\"}]}"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"{\"text\": \"\", \"extra\": [{\"text\":\"Сборка создана командой  \"},{\"text\":\"CarleoPlace\",\"bold\":\"true\",\"color\":\"#456cff\"}]}"
+				""
+				"&o&lНажмите на галочку, чтобы получить ссылки на наши интернет-ресурсы!&r&r"
+			]
+			icon: "yuushya:button_sign_love"
+			id: "287DB816324DE950"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "tellraw @p {\"text\":\"Сборка создана командой Carleo Place! Наши ресурсы:\"}"
+					elevate_perms: true
+					icon: "brewinandchewin:beer"
+					id: "26156CA5F0B06CA4"
+					title: "Авторы"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @p {\"text\":\"→ Telegram\",\"color\":\"&5\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/CarleoPlace\"}}"
+					elevate_perms: true
+					icon: "survival_instinct:wine"
+					id: "63625033ED7FF53C"
+					title: "ТГк"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @p {\"text\":\"→ Discord\",\"color\":\"&5\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/g3xRxsT638\"}}"
+					elevate_perms: true
+					icon: "moa_decor_art:esculturaeldiscobolo"
+					id: "38A3C6C649365454"
+					title: "Дискорд"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @p {\"text\":\"→ Boosty\",\"color\":\"&5\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://boosty.to/carleoplace\"}}"
+					elevate_perms: true
+					icon: "minecraft:enchanted_golden_apple"
+					id: "131534529EA5BCC5"
+					title: "Бусти"
+					type: "command"
+				}
+			]
+			size: 1.2d
+			subtitle: "Вдруг интересно"
+			tasks: [{
+				id: "755778CDA4D02322"
+				type: "checkmark"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Наши ресурсы\",\"color\":\"#e98a00\"}]}"
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"За выполнение заданий вы получаете &bразличные награды&r."
+				""
+				"&6Иногда в качестве награды можно получить просто полезный предмет&r, &aа некоторые квесты обязательны для дальнейшего продвижения в сборке&r."
+			]
+			icon: "ftbquests:book"
+			id: "74AD22644C7CDD3A"
+			size: 1.2d
+			subtitle: "Немаловажно"
+			tasks: [{
+				id: "099CF9352F25D0B9"
+				type: "checkmark"
+			}]
+			title: "{\"text\": \"\", \"extra\": [{\"text\":\"Система квестов\",\"color\":\"#6deae7\"}]}"
+			x: 5.5d
+			y: -2.0d
+		}
+	]
+	title: "Вступление"
+}

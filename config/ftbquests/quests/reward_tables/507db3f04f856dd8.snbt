@@ -1,0 +1,12 @@
+{
+	id: "507DB3F04F856DD8"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ count: 16, item: "createdeco:gold_coin" }
+		{ count: 5, item: "createdeco:netherite_coin" }
+		{ count: 48, item: "createdeco:copper_coin" }
+		{ count: 8, item: "createdeco:iron_coin" }
+	]
+	title: "Монеты"
+}

@@ -1,0 +1,1157 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "57BCFC2F2F6B886B"
+	group: "2E8F682EE1354B6E"
+	icon: {
+		Count: 1
+		id: "createbigcannons:solid_shot"
+		tag: { }
+	}
+	id: "57BCFC2F2F6B886B"
+	images: [{
+		height: 6.6d
+		image: "ftbquests:block/create_big_cannons"
+		rotation: 0.0d
+		width: 25.0d
+		x: -9.5d
+		y: -8.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6B434D2DB036B6BD"]
+			description: ["        &n&lСлепи&r&r песок для отливки"]
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "011FEEE6CBC6768C"
+			rewards: [{
+				count: 5
+				id: "17BADEC52A331C92"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				count: 8L
+				id: "3F68F5A2C084B56D"
+				item: "createbigcannons:casting_sand"
+				type: "item"
+			}]
+			title: "Песок для отливки"
+			x: -18.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"011FEEE6CBC6768C"
+				"074F788425268E25"
+			]
+			description: ["    &n&lЗачерпни&r&r расплавленного чугуна"]
+			id: "3EEDEB8C3C0A0B83"
+			rewards: [{
+				id: "6CB6BB232E84B1E7"
+				item: "createbigcannons:cast_iron_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "53BEB1335BD7FC8E"
+				item: "createbigcannons:molten_cast_iron_bucket"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"011FEEE6CBC6768C"
+				"074F788425268E25"
+			]
+			description: ["    &n&lЗачерпни&r&r расплавленной бронзы"]
+			id: "7D4C639EAD0BC051"
+			rewards: [{
+				count: 15
+				id: "15F6E9295A140661"
+				item: "createbigcannons:bronze_scrap"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "0FC2D2E4A2F9D6D0"
+				item: "createbigcannons:molten_bronze_bucket"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"011FEEE6CBC6768C"
+				"074F788425268E25"
+			]
+			description: ["     &n&lЗачерпни&r&r расплавленной стали"]
+			id: "3F4CD9946E03D272"
+			rewards: [{
+				id: "05BDC60E97022939"
+				item: "mcore:steel_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "35C1FD63ABC8EC36"
+				item: "createbigcannons:molten_steel_bucket"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"011FEEE6CBC6768C"
+				"074F788425268E25"
+			]
+			description: ["    &n&lЗачерпни&r&r расплавленной незер-стали"]
+			id: "5F4C93EB38C8C04D"
+			rewards: [{
+				id: "4A0601AB750C939D"
+				item: "createbigcannons:nethersteel_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "1908F7CCB20E9150"
+				item: "createbigcannons:molten_nethersteel_bucket"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6B434D2DB036B6BD"]
+			hide_until_deps_complete: true
+			icon: "createdeco:decal_warning"
+			icon_scale: 2.0d
+			id: "074F788425268E25"
+			shape: "square"
+			subtitle: "Ты можешь получить только один ресурс (обязательно в ведре для продвижения)"
+			tasks: [{
+				id: "153DE1B3B4E7612F"
+				title: "1"
+				type: "checkmark"
+			}]
+			title: "Пояснение 1"
+			x: -17.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"3EEDEB8C3C0A0B83"
+				"7D4C639EAD0BC051"
+				"5F4C93EB38C8C04D"
+				"3F4CD9946E03D272"
+				"0DDDB6E7B5EDC139"
+			]
+			dependency_requirement: "one_completed"
+			description: ["          &n&lВырежи&r&r литейную форму"]
+			hide_dependency_lines: false
+			id: "6D4CF6F203E4FC3A"
+			min_required_dependencies: 2
+			rewards: [{
+				count: 10
+				id: "6D0848F04FD5BFFF"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "470F653FFA581720"
+				item: "createbigcannons:medium_cast_mould"
+				type: "item"
+			}]
+			x: -15.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6B434D2DB036B6BD"]
+			hide_until_deps_complete: true
+			icon: "createdeco:decal_warning"
+			icon_scale: 2.0d
+			id: "0DDDB6E7B5EDC139"
+			shape: "square"
+			subtitle: "Тебе понадобятся ещё другие формы (смотри, какие возможные отливки есть на конкретный материал), но среднюю всё равно надо получить. *Лучше отливать сразу целую пушку*."
+			tasks: [{
+				id: "73C86BDF7D679769"
+				title: "2"
+				type: "checkmark"
+			}]
+			title: "Пояснение 2"
+			x: -15.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["258B97B37E3C2726"]
+			icon: "createdeco:decal_warning"
+			icon_scale: 2.0d
+			id: "77EAB7A00AB8AE95"
+			shape: "square"
+			subtitle: "Перемещение пушки нужно только через штуковины. При ломании киркой выпадут самородки или лом."
+			tasks: [{
+				id: "3989E7842CB90908"
+				title: "3"
+				type: "checkmark"
+			}]
+			title: "Пояснение 3"
+			x: -12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"782D0E52A3D672BF"
+				"7CC78A68306BEC88"
+			]
+			icon: "createdeco:decal_warning"
+			icon_scale: 2.0d
+			id: "2F94E3046385493A"
+			shape: "square"
+			subtitle: "Классический снаряд - 2 пороха и снаряд. Но ты можешь использовать и другие наконечники (в самом низу насадки на них и линии, указывающие, к чему они подходят)"
+			tasks: [{
+				id: "095BC4C7C66EE0D1"
+				title: "4"
+				type: "checkmark"
+			}]
+			title: "Пояснение 4"
+			x: -8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2F94E3046385493A"]
+			icon: "createdeco:decal_warning"
+			icon_scale: 2.0d
+			id: "07BE5F26736C90FB"
+			shape: "square"
+			subtitle: "Дальше можно сделать автопушку"
+			tasks: [{
+				id: "79D0DA639FB4E606"
+				title: "5"
+				type: "checkmark"
+			}]
+			title: "Пояснение 5"
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["77EAB7A00AB8AE95"]
+			description: [
+				"         &n&lСделай&r&r крепление пушки."
+				"{@pagebreak}"
+				"   Позволяет поворачивать пушку по вертикали."
+			]
+			id: "782D0E52A3D672BF"
+			rewards: [{
+				id: "7A7B473CA6B5666E"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "51A90F3ED5AC1E91"
+				item: "createbigcannons:cannon_mount"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -10.2d
+			y: -4.0d
+		}
+		{
+			dependencies: ["77EAB7A00AB8AE95"]
+			description: [
+				"&n&lСделай&r&r удлинитель пушечной установки."
+				"{@pagebreak}"
+				"   Позволяет поворачивать пушку по горизонтали."
+			]
+			id: "7CC78A68306BEC88"
+			rewards: [{
+				id: "2C1A0AA7D6FC30A5"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "0F9924E2D273393A"
+				item: "createbigcannons:cannon_mount_extension"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -10.2d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6D4CF6F203E4FC3A"]
+			description: [
+				"         &n&lСделай&r&r пушечную дрель."
+				"{@pagebreak}"
+				"   Нужна для &cпрорезания отверстий&r в заготовках пушек. Для сверления нужны &2вращатель&r и &bбак с водой&r."
+				" Сверло и заготовка пушки должны вращаться в &4разных направлениях&r и с &4одинаковой скоростью&r. К сверлу должна &bподаваться вода&r для охлаждения сверла."
+			]
+			id: "258B97B37E3C2726"
+			rewards: [{
+				count: 5
+				id: "04F6B5AB7149E7A7"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			subtitle: "Туннели им не сверлятся"
+			tasks: [{
+				id: "0AFE43B7D05B7059"
+				item: "createbigcannons:cannon_drill"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -13.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["258B97B37E3C2726"]
+			description: [
+				"      &n&lСделай&r&r 4 удлинителя поршня."
+				"{@pagebreak}"
+				"   Нужны для удлинения поршня."
+			]
+			id: "432AA0F60F992191"
+			rewards: [{
+				count: 2
+				id: "3A926587B55DD353"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.3d
+			tasks: [{
+				count: 4L
+				id: "65B184DB27CF792C"
+				item: { Count: 4, id: "create:piston_extension_pole" }
+				type: "item"
+			}]
+			title: "Удлинитель поршня"
+			x: -15.0d
+			y: -4.9d
+		}
+		{
+			dependencies: ["258B97B37E3C2726"]
+			description: ["      &n&lСделай&r&r наращиватель слоёв"]
+			id: "5EAA641DB8B18847"
+			rewards: [
+				{
+					id: "1D1A44CC4BF5E026"
+					item: "mcore:steel_ingot"
+					type: "item"
+				}
+				{
+					id: "69AB2FE47612FF80"
+					item: "createbigcannons:nethersteel_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Он нужен только если используешь сталь или незер-сталь"
+			tasks: [{
+				id: "70CB028EAB8CD4F7"
+				item: "createbigcannons:cannon_builder"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2F94E3046385493A"]
+			description: ["       *для завершения получить*"]
+			id: "01DE6040C0D92C00"
+			rewards: [{
+				count: 4
+				id: "4A85466C575471DA"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.3d
+			tasks: [{
+				id: "349ED92D0749F929"
+				item: {
+					Count: 1
+					id: "createbigcannons:solid_shot"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -8.75d
+			y: -1.2d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "3F37BF6ACFCB5B77"
+			rewards: [{
+				id: "1B8CE733911A2ADB"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.3d
+			tasks: [{
+				id: "32309B53E40813CE"
+				item: {
+					Count: 1
+					id: "createbigcannons:ap_shot"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -10.05d
+			y: 0.1d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "2837BA4DF1E4AF53"
+			rewards: [{
+				count: 5
+				id: "40F7A36E476BF0BC"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.3d
+			tasks: [{
+				id: "633B515C1A9402EF"
+				item: {
+					Count: 1
+					id: "createbigcannons:he_shell"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -12.0d
+			y: 1.4d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "22C558949206DB69"
+			rewards: [{
+				count: 5
+				id: "3A284DBA18771AB8"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.3d
+			tasks: [{
+				id: "3854E627858DFB69"
+				item: {
+					Count: 1
+					id: "createbigcannons:ap_shell"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.4d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "75CD2923BF940818"
+			rewards: [{
+				count: 5
+				id: "0207D1DDB7BDE31D"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.3d
+			tasks: [{
+				id: "42FDEBF7997D5A6A"
+				item: {
+					Count: 1
+					id: "createbigcannons:shrapnel_shell"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -10.7d
+			y: 1.4d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "476A305B7E70E5AE"
+			rewards: [{
+				count: 5
+				id: "6BB403E5980284AF"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.3d
+			tasks: [{
+				id: "04CFD8A88FA971AD"
+				item: {
+					Count: 1
+					id: "createbigcannons:fluid_shell"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -8.1d
+			y: 1.4d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "00D7EC56C2A62850"
+			rewards: [{
+				count: 5
+				id: "366DF17F54F6A3E2"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.3d
+			tasks: [{
+				id: "317EB7AA67B114D4"
+				item: {
+					Count: 1
+					id: "createbigcannons:drop_mortar_shell"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -9.4d
+			y: 1.4d
+		}
+		{
+			dependencies: ["2F94E3046385493A"]
+			description: ["       *для завершения получить*"]
+			id: "179895592454EDAF"
+			rewards: [{
+				count: 2
+				id: "7F10BFA980765994"
+				item: "survival_instinct:cloth"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.2d
+			tasks: [{
+				id: "06E48B50AD042C03"
+				item: {
+					Count: 1
+					id: "createbigcannons:powder_charge"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -7.35d
+			y: -1.8d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "73A70B8D64ECFF6F"
+			rewards: [{
+				id: "3FBD8C228F52F660"
+				item: "minecraft:stone"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.3d
+			tasks: [{
+				id: "5C4E2FD382D55AA5"
+				item: "createbigcannons:mortar_stone"
+				type: "item"
+			}]
+			x: -8.75d
+			y: 0.1d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "2361953F639E5903"
+			rewards: [{
+				count: 2
+				id: "64A6F4EE80C1FEFC"
+				item: "minecraft:white_wool"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.3d
+			tasks: [{
+				id: "737558B6CE4BCABB"
+				item: "createbigcannons:bag_of_grapeshot"
+				type: "item"
+			}]
+			x: -7.45d
+			y: 0.1d
+		}
+		{
+			dependencies: ["01DE6040C0D92C00"]
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "6AFEFFD8CB87BF5D"
+			rewards: [{
+				count: 5
+				id: "0D388CE2E6071B56"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.3d
+			tasks: [{
+				id: "68D0DFE8659803D0"
+				item: {
+					Count: 1
+					id: "createbigcannons:smoke_shell"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -6.8d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"01DE6040C0D92C00"
+				"3F37BF6ACFCB5B77"
+				"2837BA4DF1E4AF53"
+				"3F37BF6ACFCB5B77"
+				"75CD2923BF940818"
+				"476A305B7E70E5AE"
+				"00D7EC56C2A62850"
+				"2F82847F13832A3A"
+			]
+			dependency_requirement: "one_completed"
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "1505FA94FF3AC35A"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "76DDEE38B6C41ACF"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.3d
+			tasks: [{
+				id: "13156A9B90A7C4A1"
+				item: "createbigcannons:tracer_tip"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 3.35d
+		}
+		{
+			dependencies: [
+				"2837BA4DF1E4AF53"
+				"22C558949206DB69"
+				"75CD2923BF940818"
+				"476A305B7E70E5AE"
+				"6AFEFFD8CB87BF5D"
+				"00D7EC56C2A62850"
+				"2F82847F13832A3A"
+			]
+			dependency_requirement: "one_completed"
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "1C9E5C2E4EDE32F2"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "628A2045626B6919"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.3d
+			tasks: [{
+				id: "31BDFFE6B06E4B88"
+				item: "createbigcannons:impact_fuze"
+				type: "item"
+			}]
+			x: -10.7d
+			y: 3.35d
+		}
+		{
+			dependencies: [
+				"2837BA4DF1E4AF53"
+				"22C558949206DB69"
+				"75CD2923BF940818"
+				"476A305B7E70E5AE"
+				"6AFEFFD8CB87BF5D"
+				"00D7EC56C2A62850"
+				"2F82847F13832A3A"
+			]
+			dependency_requirement: "one_completed"
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "7866C479B0567DD0"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "74306312E851C100"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.3d
+			tasks: [{
+				id: "652E12E22BDEC654"
+				item: {
+					Count: 1
+					id: "createbigcannons:timed_fuze"
+					tag: {
+						FuzeTimer: 20
+					}
+				}
+				type: "item"
+			}]
+			x: -9.4d
+			y: 3.35d
+		}
+		{
+			dependencies: [
+				"00D7EC56C2A62850"
+				"6AFEFFD8CB87BF5D"
+				"75CD2923BF940818"
+				"476A305B7E70E5AE"
+				"22C558949206DB69"
+				"2837BA4DF1E4AF53"
+				"2F82847F13832A3A"
+			]
+			dependency_requirement: "one_completed"
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "2FA33A78F55CF921"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "5647DE307D3144B1"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.3d
+			tasks: [{
+				id: "4768EC1445DF0316"
+				item: {
+					Count: 1
+					id: "createbigcannons:proximity_fuze"
+					tag: {
+						DetonationDistance: 1
+					}
+				}
+				type: "item"
+			}]
+			x: -8.1d
+			y: 3.35d
+		}
+		{
+			dependencies: [
+				"2837BA4DF1E4AF53"
+				"22C558949206DB69"
+				"75CD2923BF940818"
+				"476A305B7E70E5AE"
+				"6AFEFFD8CB87BF5D"
+				"00D7EC56C2A62850"
+				"2F82847F13832A3A"
+			]
+			dependency_requirement: "one_completed"
+			description: ["                    *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "059473C284DC62B5"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "37DD8441EB7A66FF"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.3d
+			tasks: [{
+				id: "7E357E3607466C82"
+				item: {
+					Count: 1
+					id: "createbigcannons:delayed_impact_fuze"
+					tag: {
+						FuzeTimer: 20
+					}
+				}
+				type: "item"
+			}]
+			x: -6.8d
+			y: 3.35d
+		}
+		{
+			dependencies: [
+				"00D7EC56C2A62850"
+				"6AFEFFD8CB87BF5D"
+				"476A305B7E70E5AE"
+				"75CD2923BF940818"
+				"22C558949206DB69"
+				"2837BA4DF1E4AF53"
+				"2F82847F13832A3A"
+			]
+			dependency_requirement: "one_completed"
+			description: ["       *для завершения получить*"]
+			hide_dependency_lines: true
+			id: "0CFE520A105104C1"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "72FE2AF78E5CF100"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.3d
+			tasks: [{
+				id: "0842D3AFA1BE0481"
+				item: "createbigcannons:wired_fuze"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.35d
+		}
+		{
+			dependencies: [
+				"4B064D516DE0F814"
+				"51E6065BA5EE7464"
+			]
+			description: [" &n&lСделай&r контейнер для боеприпасов"]
+			id: "18ACB26CE6CDD952"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "512EE06967C2E296"
+					item: "create:iron_sheet"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2A7FDE629D1F1A62"
+					item: "create:brass_nugget"
+					type: "item"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "60667E3386A94B56"
+				item: {
+					Count: 1
+					id: "createbigcannons:autocannon_ammo_container"
+					tag: { }
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 1.8d
+			y: -3.0d
+		}
+		{
+			dependencies: ["07BE5F26736C90FB"]
+			description: ["&n&lВыпили&r лист-заготовку патрона для автопушки"]
+			id: "31DABA8CFF0C25FC"
+			rewards: [{
+				id: "068C8A92D25F2FAC"
+				item: "createdeco:netherite_nugget"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.1d
+			tasks: [{
+				id: "12BC27910EB58B8E"
+				item: "createbigcannons:autocannon_cartridge_sheet"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["31DABA8CFF0C25FC"]
+			description: ["  &n&lВыпили&r пустой пулемётный патрон"]
+			id: "70469E260014AC22"
+			rewards: [{
+				id: "0AA4F5B8AB3E216D"
+				item: "createdeco:netherite_nugget"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.0d
+			tasks: [{
+				id: "73FA17DC591FE35B"
+				item: "createbigcannons:empty_machine_gun_round"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["70469E260014AC22"]
+			description: ["       &n&lСделай&r&r пулемётный патрон"]
+			id: "4B064D516DE0F814"
+			rewards: [{
+				id: "484896097A2F1E8D"
+				item: "createdeco:netherite_nugget"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.0d
+			tasks: [{
+				id: "5A7F41091B57C000"
+				item: {
+					Count: 1
+					id: "createbigcannons:machine_gun_round"
+					tag: { }
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["258B97B37E3C2726"]
+			description: [
+				"      &n&lСделай&r&r пушечный заряжатель."
+				"{@pagebreak}"
+				"   Нужен для &bзаталкивания&r в пушку снарядов. &6Спереди крепится толкатель&r, с &eзади удлинители поршня&r."
+			]
+			id: "278CAB23C895C653"
+			rewards: [{
+				count: 10
+				id: "3FE60537CABE7310"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.3d
+			tasks: [{
+				id: "0CEAE2472E1C029B"
+				item: "createbigcannons:cannon_loader"
+				type: "item"
+			}]
+			x: -13.5d
+			y: -4.9d
+		}
+		{
+			dependencies: ["258B97B37E3C2726"]
+			description: ["    &n&lСделай&r&r толкательную насадку."]
+			id: "7C39B73DD3815F2B"
+			rewards: [{
+				count: 5
+				id: "294CA0A7A18226BD"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.3d
+			tasks: [{
+				id: "7A64C56CE90A576E"
+				item: "createbigcannons:ram_head"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -4.9d
+		}
+		{
+			dependencies: ["07BE5F26736C90FB"]
+			description: [
+				"       &n&lВыпили&r&r все 3 формы автопушки."
+				"{@pagebreak}"
+				"   Действия все те же самые, что и при обычной пушке."
+			]
+			id: "30B51671F9A29648"
+			rewards: [{
+				count: 2
+				id: "470096D1B141D176"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.1d
+			tasks: [
+				{
+					id: "27A71BF61E375245"
+					item: "createbigcannons:autocannon_breech_cast_mould"
+					type: "item"
+				}
+				{
+					id: "2D9F55D746C710A3"
+					item: "createbigcannons:autocannon_recoil_spring_cast_mould"
+					type: "item"
+				}
+				{
+					id: "1BA087AFE918CB46"
+					item: "createbigcannons:autocannon_barrel_cast_mould"
+					type: "item"
+				}
+			]
+			x: -5.35d
+			y: -1.65d
+		}
+		{
+			dependencies: ["31DABA8CFF0C25FC"]
+			description: ["&n&lСпрессуй&r&r пустой патрон для автопушки"]
+			id: "3D3292D2343E7F11"
+			rewards: [{
+				id: "3025D436F43219E7"
+				item: "createdeco:netherite_nugget"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.0d
+			tasks: [{
+				id: "536AC5A76A785D33"
+				item: "createbigcannons:empty_autocannon_cartridge"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3D3292D2343E7F11"]
+			description: ["&n&lПомести&r&r заполненный патрон для автопушки."]
+			id: "51E6065BA5EE7464"
+			rewards: [{
+				id: "02CD033955E83DFA"
+				item: "createdeco:netherite_nugget"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.0d
+			tasks: [{
+				id: "37875684FD1B95E0"
+				item: "createbigcannons:filled_autocannon_cartridge"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["51E6065BA5EE7464"]
+			description: ["&n&lСделай&r&r бронебойный снаряд для автопушки"]
+			id: "10E5013024C525E0"
+			rewards: [{
+				id: "0BF66F74B730A304"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "14C707E8B4AD719A"
+				item: {
+					Count: 1
+					id: "createbigcannons:ap_autocannon_round"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["51E6065BA5EE7464"]
+			description: ["&n&lСделай&r&r зенитный снаряд для автопушки"]
+			id: "3682790D0F33674C"
+			rewards: [{
+				id: "2B6A420C60DBAC12"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "4F7773449DA8022C"
+				item: {
+					Count: 1
+					id: "createbigcannons:flak_autocannon_round"
+					tag: { }
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"10E5013024C525E0"
+				"3682790D0F33674C"
+			]
+			dependency_requirement: "one_completed"
+			description: ["     &n&lСделай&r&r патрон для автопушки"]
+			id: "12B343BF40FF9E2D"
+			rewards: [
+				{
+					count: 3
+					id: "5CCE23E7D1F9BFB7"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "044D62199152AB30"
+					item: "createdeco:netherite_nugget"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5AB812A2527682AB"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			size: 1.1d
+			tasks: [{
+				id: "6F66B09B0F2FBE41"
+				item: {
+					Count: 1
+					id: "createbigcannons:autocannon_cartridge"
+					tag: {
+						Projectile: {
+							Count: 1
+							id: "createbigcannons:ap_autocannon_round"
+						}
+					}
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.05d
+		}
+		{
+			dependencies: ["6B434D2DB036B6BD"]
+			description: ["   &7Линии&r показывают &aк чему можно прицепить данный наконечник&r. Наконечник крепится на &6оранжевый квадрат при наведении&r."]
+			hide_dependency_lines: true
+			icon: "createdeco:decal_warning"
+			icon_scale: 2.0d
+			id: "2F82847F13832A3A"
+			shape: "square"
+			subtitle: "Дальше можно сделать автопушку"
+			tasks: [{
+				id: "7A21A05C70092E9E"
+				title: "7"
+				type: "checkmark"
+			}]
+			title: "Пояснение 7"
+			x: -8.7d
+			y: 5.0d
+		}
+	]
+	title: "Большие пушки"
+}

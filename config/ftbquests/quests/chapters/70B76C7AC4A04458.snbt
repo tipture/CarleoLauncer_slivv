@@ -1,0 +1,1089 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "70B76C7AC4A04458"
+	group: "7D31D6365BCF2012"
+	icon: {
+		Count: 1
+		id: "tacz:modern_kinetic_gun"
+		tag: {
+			Damage: 0
+			Durability: 3000
+			GunCurrentAmmoCount: 30
+			GunFireMode: "AUTO"
+			GunId: "tacz:ak47"
+			HasBulletInBarrel: 1b
+		}
+	}
+	id: "70B76C7AC4A04458"
+	images: [
+		{
+			height: 1.5d
+			image: "quark:textures/attribute/armor.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			height: 5.0d
+			image: "dummmmmmy:item/target_dummy"
+			order: 50
+			rotation: 0.0d
+			width: 5.0d
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/arrow"
+			rotation: 80.0d
+			width: 2.0d
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:item/bow_pulling_2"
+			rotation: 115.0d
+			width: 3.0d
+			x: -12.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "tacz:textures/ammo/slot/58x42.png"
+			rotation: 30.0d
+			width: 1.0d
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/arrow"
+			rotation: 30.0d
+			width: 2.0d
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "tacz:textures/ammo/slot/rpg_rocket.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			height: 3.0d
+			image: "tacz:textures/gun/slot/m700.png"
+			rotation: 63.0d
+			width: 3.0d
+			x: -9.7d
+			y: 2.5d
+		}
+		{
+			height: 3.0d
+			image: "tacz:textures/gun/slot/rpg7.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			dependency: "0290687BED2E5223"
+			height: 1.2d
+			image: "createbigcannons:item/machine_gun_round"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.0d
+			y: 4.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Первый грохот выстрела станет символом начала &cновой эры&r. Чтобы получить доступ к мощи огнестрельного оружия, необходимо &aраздобыть или скрафтить&r на специальном верстаке. "
+				""
+				"Оружие можно не только сделать на верстоке, но и найти исследуя мир или купить у торговца."
+				""
+				"&lP.S. Оружие требует ухода и имеет вес в зависимости от типа оружия. При &l&cнизком уровне прочности&r &lоружие &4стреляет мендленнее и повышается шанс клина.&r&r"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					Damage: 0
+					GunCurrentAmmoCount: 7
+					GunFireMode: "SEMI"
+					GunId: "tacz:deagle"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "7D312044CD30E534"
+			rewards: [{
+				count: 16
+				id: "264BA5EFFF879BDA"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "Мощь, которую нужно заслужить"
+			tasks: [{
+				id: "7F2828BC44BBDC85"
+				item: {
+					Count: 1
+					id: "tacz:modern_kinetic_gun"
+					tag: {
+						Damage: 0
+						GunCurrentAmmoCount: 30
+						GunFireMode: "AUTO"
+						GunId: "tacz:ak47"
+						HasBulletInBarrel: 1b
+					}
+				}
+				type: "item"
+			}]
+			title: "Оружие"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D312044CD30E534"]
+			description: [
+				"Получите любой обвес для оружия."
+				""
+				"   Меню настройки обвесов открывается на &a[Z]&r при &cудерживании оружия в руках&r."
+				"   При наведении &eкурсора на него и удерживании Shift&r будет показан &bсписок&r оружия, к которому данный обвес подходит."
+				"   Обвесы омеют &aпрочность&r. При доведении прочности &4до 0&r, обвсесы слетают с оружия в инвентарь и требуют починки"
+			]
+			id: "551BB2CBAD963B87"
+			rewards: [{
+				count: 5
+				id: "10C70D4C8F662C6E"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Бывают полезными"
+			tasks: [{
+				id: "1C566AEF7B2A90EA"
+				item: {
+					Count: 1
+					id: "tacz:attachment"
+					tag: {
+						AttachmentId: "tacz:muzzle_silencer_ptilopsis"
+						Damage: 0
+					}
+				}
+				title: "Любой обвес"
+				type: "item"
+			}]
+			title: "Обвесы"
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7D312044CD30E534"]
+			dependency_requirement: "one_completed"
+			description: [
+				"В нём можно хранить патроны для убобной переноски на вылозках."
+				""
+				"   &eВ железный ящик&r помещается &e1 вид и 192 патрона&r"
+				""
+				"   &eВ золотой ящик&r помещается &e2 вида и 384 патрона&r"
+				""
+				"   &eВ алмазный ящик&r помещается &e3 вида и 576 патронов&r"
+			]
+			id: "4F6D4474720ABB1D"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "25C9F9E2606B2DDC"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			subtitle: "Получить один из трёх ящиков для патронов"
+			tasks: [
+				{
+					disable_toast: true
+					id: "14DC3AA73EB97721"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "06A70558E061F954"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 1
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "42EBBE93E0E8C01C"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ящик с патронами"
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"Первый шаг к &cотработке ударов&r — &cправильная стойка&r и &cрасчёт дистанции&r. Чтобы начать оттачивать своё мастерство, необходимо &aустановить&r манекен на ровной поверхности."
+				""
+				"&bP.S. Манекен сделан из подручных материалов и при попадании сильно дрожит.&r"
+			]
+			id: "2E91192A6045A09B"
+			rewards: [
+				{
+					count: 4
+					id: "6A57015EF9FEAEDE"
+					item: "createdeco:copper_coinstack"
+					type: "item"
+				}
+				{
+					id: "63629C65C90EE4AC"
+					item: "survival_instinct:steellium"
+					type: "item"
+				}
+			]
+			subtitle: "Сила в повторении"
+			tasks: [{
+				id: "3CD466D72B265CBC"
+				item: "dummmmmmy:target_dummy"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7D312044CD30E534"]
+			description: [
+				"Первый шаг к меткому выстрелу — &cправильная стойка&r и &cконтроль дыхания&r. "
+				"Чтобы начать оттачивать своё мастерство, необходимо &aустановить&r мишень на просторной и безопасной территории."
+			]
+			id: "08AA74B51F12492A"
+			rewards: [
+				{
+					count: 10
+					id: "5B0A0D83502CF5C7"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					id: "6E874AA4E31DCC19"
+					item: "createdeco:copper_coinstack"
+					type: "item"
+				}
+			]
+			subtitle: "Проверим, насколько метко вы стреляете"
+			tasks: [{
+				id: "28746484EC8ED7AB"
+				item: "tacz:target"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "mcore:titanium_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1BDF04A282783CCE"
+			rewards: [
+				{
+					count: 20
+					id: "2E2335CD97BE05EB"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0A0CB6C3264583D6"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Получить полный комплект титановой брони"
+			tasks: [
+				{
+					disable_toast: true
+					id: "49BE9263216703A0"
+					item: {
+						Count: 1
+						id: "mcore:titanium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4CE241D234FEB490"
+					item: {
+						Count: 1
+						id: "mcore:titanium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0B8BAB539DA2D189"
+					item: {
+						Count: 1
+						id: "mcore:titanium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6068B5E4118C7419"
+					item: {
+						Count: 1
+						id: "mcore:titanium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Титановый дровосек"
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1BDF04A282783CCE"]
+			description: [""]
+			icon: {
+				Count: 1
+				id: "zombiekit:standard_tactical_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "34FCF746E1BC26FF"
+			rewards: [
+				{
+					count: 3
+					id: "793167A2785DFFA6"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "026B4FB0FFD52DCC"
+					item: "createdeco:netherite_coinstack"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Как Леон Кеннеди?"
+			tasks: [
+				{
+					disable_toast: true
+					id: "0C54740ED08060A0"
+					item: {
+						Count: 1
+						id: "zombiekit:standard_tactical_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "142C92994DC801AC"
+					item: {
+						Count: 1
+						id: "zombiekit:standard_tactical_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "657CA8FEF6F9D172"
+					item: {
+						Count: 1
+						id: "zombiekit:standard_tactical_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "67F27654565C4FAE"
+					item: {
+						Count: 1
+						id: "zombiekit:standard_tactical_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ну-у-у... И зачем тебе это?"
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7D312044CD30E534"]
+			description: [
+				"&eСоздайте наковальню&r для починки уставшего ствола."
+				"{@pagebreak}"
+				"От &3прочности&r оружия зависит &bскорострельность&r, чем &3она выше&r тем &bбыстрее стреляешь&r и дольше живёшь. "
+				""
+				"Для починки нужен &aопыт&r, &9сталь&r и &cнезеритовый лом&r. &eНезеритовый лом&r нужен &eтолько для&r починки &eтяжёлого оружия и минигана&r."
+				""
+				"Чиниться как и в обычном майне."
+			]
+			id: "056E612AC305DE72"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 3
+				id: "67BCF6CAEC4FD49B"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "41A03C185F44896A"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			description: [
+				"В этом верстаке можно создать оружие из &aмода TaCZ&r. &cПатроны и обвесы делать в нём нельзя&r."
+				"То, что в нём не делается, можно найти в структурах!"
+			]
+			id: "53E491D2764D649D"
+			rewards: [{
+				count: 10
+				id: "56CD34EE610E98BB"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "База из верстаков по оружию"
+			tasks: [{
+				id: "194A90DCE4B242D0"
+				item: "tacz:gun_smith_table"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["53E491D2764D649D"]
+			description: ["На этом верстаке создаются патроны"]
+			id: "1A34513887A97433"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 4
+				id: "68A1931703160DB1"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "550F11C20EDB78F5"
+				item: {
+					Count: 1
+					id: "tacz:workbench_a"
+					tag: {
+						BlockId: "tacz:ammo_workbench"
+					}
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["53E491D2764D649D"]
+			description: ["В этом верстаке создаются обвесы"]
+			id: "0B896D2B9BCE059C"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 3
+				id: "4BDC9F1BBD94025B"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "5A5D88CF5CA0403B"
+				item: {
+					Count: 1
+					id: "tacz:workbench_c"
+					tag: {
+						BlockId: "tacz:attachment_workbench"
+					}
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["53E491D2764D649D"]
+			description: ["В нём создаются &5гранаты&r, &6оружие ближнего боя&r и &eщит.&r"]
+			id: "5F450BACF2BB666A"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 5
+				id: "07886EAA4FEB3EE6"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "6299728BB651A4E8"
+				item: {
+					Count: 1
+					id: "tacz:workbench_b"
+					tag: {
+						BlockId: "lrtactical:smith_table"
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			description: ["&lЭтот рюкзак&r изготавливается из &6кроличьей шкурки&r, что делает его &bневероятно удобным и практичным&r для любых путешествий."]
+			id: "22F647DBCC785226"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 16
+				id: "48BF400526CBD84A"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Практичность, проверенная в пути"
+			tasks: [{
+				id: "23BCFE318E5C9DC9"
+				item: "by_the_way_items:joel_backpack"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["22F647DBCC785226"]
+			description: [
+				"&lПрочный экспедиционный рюкзак&r с уникальной &6системой апгрейда&r. Увеличивайте его &lвместимость&r от &aмедного уровня&r и до &9незеритового&r, а также находите и устанавливайте на него &6дополнительные улучшения&r."
+				"{@pagebreak}"
+				"Улучшенные рюкзаки и апгрейды к ним (&a&oкроме проигрывателя&r) можно &cтолько найти в локациях&r"
+			]
+			id: "483ED302A6489553"
+			rewards: [
+				{
+					count: 8
+					id: "132EA649D5002AC2"
+					item: "brewinandchewin:cocoa_fudge"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5C83A0F5FD4CBE57"
+					item: "brewinandchewin:ham_and_cheese_sandwich"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			subtitle: "Расширенный доступ к вещам"
+			tasks: [{
+				id: "308846BA2721A65C"
+				item: "by_the_way_items:tactical_backpack"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["22F647DBCC785226"]
+			description: [
+				"&lЧастый расходник&r в этом мире."
+				"Защитит, &aвылечит&r и позволит взять больше вещей."
+			]
+			hide_until_deps_complete: true
+			id: "10C6233FB680B738"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "565E046EAD81D37D"
+				item: "createdeco:iron_coinstack"
+				type: "item"
+			}]
+			size: 1.1d
+			subtitle: "Защита и комфорт"
+			tasks: [
+				{
+					id: "2F699C44B900C5FA"
+					item: "survival_instinct:cloth"
+					type: "item"
+				}
+				{
+					id: "344F894CB33EE33C"
+					item: "zombiekit:cloth"
+					type: "item"
+				}
+			]
+			x: -0.6d
+			y: -0.25d
+		}
+		{
+			dependencies: ["483ED302A6489553"]
+			id: "5D11B717A8C0B764"
+			invisible: true
+			rewards: [
+				{
+					count: 2
+					id: "2335965F7A3E79CA"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "474A0EBA11EACDCB"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "017825961F9A4AD8"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							Damage: 0
+							GunCurrentAmmoCount: 30
+							GunFireMode: "AUTO"
+							GunId: "tacz:ak47"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3865352FA91B8D22"
+					table_id: 6821850195255769687L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "072AF02943578F09"
+					table_id: 2230002163515429076L
+					type: "random"
+				}
+			]
+			subtitle: "Вижу много лута"
+			tasks: [
+				{
+					disable_toast: true
+					id: "47E93D7B2F40E4C2"
+					item: "sophisticatedbackpacks:copper_backpack"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5CA01B6E497259A9"
+					item: "sophisticatedbackpacks:iron_backpack"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2D0DE5B1E8554C70"
+					item: "sophisticatedbackpacks:gold_backpack"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "145942F72BE2C491"
+					item: "sophisticatedbackpacks:diamond_backpack"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5C50CCB5DC2A6FD8"
+					item: "sophisticatedbackpacks:netherite_backpack"
+					type: "item"
+				}
+			]
+			title: "На все случаи жизни"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["483ED302A6489553"]
+			id: "289A71FBEA4591A9"
+			rewards: [
+				{
+					id: "3B6115D69FD2B85D"
+					item: {
+						Count: 1
+						id: "immersive_weathering:flower_crown"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "52A680A96E719BBF"
+					item: "createdeco:gold_coin"
+					type: "item"
+				}
+				{
+					id: "628A7D78158E488C"
+					item: "createdeco:netherite_coinstack"
+					type: "item"
+				}
+			]
+			subtitle: "С музыкой веселее"
+			tasks: [{
+				id: "255EAC90336842D7"
+				item: "sophisticatedbackpacks:advanced_jukebox_upgrade"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7D312044CD30E534"]
+			description: [
+				"В каждый ремень можно поместить &cтолько 1 оружие&r"
+				"Оружие достаётся и убирается в ремень на клавишу &a[J]&r &7(по умолчанию)&r"
+				""
+				"Ремень помещаеться в специальный слот в &dcurios&r "
+				""
+				"Разница между разными ремнями заключается во времени нажатия на клавишу и до готовности ведения огня:"
+				"   &2Простой ремень - 1 секунда"
+				"   "
+				"   &2Улучшенный ремень - 0.9 секунды"
+				""
+				"   &2Быстрый ремень - 0.45 секунды"
+				""
+				"   &2Тактический ремень - 0 секунд"
+			]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						Items: [ ]
+						Size: 1
+					}
+				}
+				id: "taczslings:sling_tier_4"
+			}
+			id: "38E2F9A1AAAB039C"
+			rewards: [
+				{
+					count: 8
+					id: "3120A93A231CFBD7"
+					item: "createdeco:iron_coin"
+					type: "item"
+				}
+				{
+					id: "0C898C8CC3F20614"
+					item: "createdeco:gold_coin"
+					type: "item"
+				}
+			]
+			subtitle: "Удобное хранение оружие в путешествии"
+			tasks: [
+				{
+					id: "3E363AAA9AE4ED9C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 1
+							}
+						}
+						id: "taczslings:sling_tier_1"
+					}
+					type: "item"
+				}
+				{
+					id: "03B663323C858D76"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 1
+							}
+						}
+						id: "taczslings:sling_tier_2"
+					}
+					type: "item"
+				}
+				{
+					id: "21C4F74B6622885D"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 1
+							}
+						}
+						id: "taczslings:sling_tier_3"
+					}
+					type: "item"
+				}
+				{
+					id: "1E9DD8728B71AC2A"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 1
+							}
+						}
+						id: "taczslings:sling_tier_4"
+					}
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7D312044CD30E534"]
+			description: ["Слеплено из песка и глины "]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "0290687BED2E5223"
+			rewards: [{
+				id: "418BFF831CF4374C"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Замок не слепишь к сожалению"
+			tasks: [{
+				id: "57CB7543BD87EBF1"
+				item: "by_the_way_apocalypse_stuff:clay_sand_mixture"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7D312044CD30E534"]
+			description: ["Принцип работы как у &eкамнереза,&r закинул обожённую форму, выбрал нужный патрон и прессуешь "]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "1EFC97FDA0092961"
+			rewards: [{
+				count: 2
+				id: "015685FBA88AFD09"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Маленький и надёжный"
+			tasks: [{
+				id: "030D165FB9F1F176"
+				item: "by_the_way_apocalypse_stuff:manual_press"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4261EC73265601B6"
+				"1EFC97FDA0092961"
+			]
+			description: ["Спрессовать под ручным прессом, &aмаксимум 16 в 1 стоте&r"]
+			id: "75472E809BB2853B"
+			rewards: [{
+				id: "478558A1CFBDAFDB"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "5238F33A69220545"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(by_the_way_apocalypse_stuff:casing_molds)"
+					}
+				}
+				title: "Форма для отливки"
+				type: "item"
+			}]
+			title: "Форма для отливки"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0290687BED2E5223"]
+			description: ["Спрессовать смесь глины и песка, &aмаксимум 16 в 1 стоте&r"]
+			id: "02C428B9941DB38A"
+			rewards: [{
+				count: 2
+				id: "0B31439450903E10"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "30C621968E76BAF8"
+				item: "by_the_way_apocalypse_stuff:raw_casting_mold"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["02C428B9941DB38A"]
+			description: ["Обжечь сырую литейную форму, &aмаксимум 16 в 1 стоте&r"]
+			id: "4261EC73265601B6"
+			rewards: [{
+				count: 2
+				id: "4A9951ECC367E57C"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6FF012CCB5485398"
+				item: "by_the_way_apocalypse_stuff:fired_casting_mold"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"75472E809BB2853B"
+				"582A95876FFFBB8C"
+			]
+			description: ["Отлить гильзу через дозатор"]
+			id: "4101CA39E502C08B"
+			rewards: [{
+				count: 2
+				id: "247D6796642C3A18"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "57716059AEEEDAB4"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(by_the_way_apocalypse_stuff:casings)"
+					}
+				}
+				title: "Гильза"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4101CA39E502C08B"]
+			description: ["Сделать на столе любой патрон"]
+			id: "0749CCEFBC2D245A"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 4
+				id: "58B3082426EB5B31"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "goldtier"
+			subtitle: "Можно и на охоту"
+			tasks: [{
+				id: "644D42201094775A"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:12g"
+					}
+				}
+				type: "item"
+			}]
+			title: "Любой патрон"
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7D312044CD30E534"]
+			description: ["Наполнить ведро раславленной латунью"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "582A95876FFFBB8C"
+			rewards: [{
+				count: 4
+				id: "497BC46C39EF42D2"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Жидкое золото"
+			tasks: [{
+				id: "07F3FDAA125799C3"
+				item: "by_the_way_apocalypse_stuff:molten_brass_bucket"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+	title: "Снаряжение"
+}

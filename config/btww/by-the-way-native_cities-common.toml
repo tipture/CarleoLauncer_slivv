@@ -1,0 +1,27 @@
+
+#By The Way Native Cities Configuration
+[general]
+	#The profile that should be used for Lost Cities world generation
+	selectedProfile = "aaaaaaaaz15Flat"
+
+#Reject random Lost Cities centers near mountains using the original terrain
+#Changes require reopening the world or restarting the server; existing chunks are not changed
+[cityMountainGuard]
+	enabled = true
+	#Range: -64 ~ 320
+	maxAllowedHeight = 120
+	#Range: 0 ~ 256
+	bufferBlocks = 48
+	rejectMountainBiomes = true
+	checkHeightDifference = true
+	#Range: 0 ~ 384
+	maxHeightDifference = 40
+	debugLogging = false
+
+#Extra zombie and husk spawning inside Lost Cities city chunks
+[cityZombieSpawning]
+	#Universal multiplier for the mod's native city spawning
+	#0 disables it, 0.8 is the balanced default, 2.5 is the maximum rate
+	#Range: 0.0 ~ 2.5
+	spawnIntensityMultiplier = 0.8
+

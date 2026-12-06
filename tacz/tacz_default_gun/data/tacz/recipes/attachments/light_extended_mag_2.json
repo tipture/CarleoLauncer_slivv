@@ -1,0 +1,37 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:attachmentparts"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "type": "forge:nbt",
+        "item": "tacz:attachment",
+        "nbt": {
+          "AttachmentId": "tacz:light_extended_mag_1"
+        }
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacz:light_extended_mag_2"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

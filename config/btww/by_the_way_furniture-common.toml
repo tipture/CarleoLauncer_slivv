@@ -1,0 +1,11 @@
+
+[client]
+	#Show tooltip when looking at shelves
+	showShelfTooltip = true
+
+[portableStorage]
+	#Item IDs forbidden in bags and other portable inventories using PortableStorageRules.
+	#Use namespace:item_id. Missing optional mods are allowed. Empty list disables the blacklist.
+	#Also checks items nested in serialized containers. Existing contents can still be removed.
+	blockedItems = ["by_the_way_furniture:symka", "by_the_way_items:joel_backpack", "by_the_way_items:joel_backpack2", "sophisticatedbackpacks:backpack"]
+

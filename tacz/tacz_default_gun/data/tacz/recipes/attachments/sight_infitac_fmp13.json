@@ -1,0 +1,45 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:attachmentparts"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "item": "mcore:titanium_sheet"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "create:framed_glass_pane"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "item": "minecraft:redstone"
+      },
+      "count": 12
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacz:sight_infitac_fmp13"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

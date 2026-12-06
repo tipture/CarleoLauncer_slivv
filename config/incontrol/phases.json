@@ -1,0 +1,14 @@
+[
+  {
+    "name": "after_day50",
+    "conditions": {
+      "mindaycount": 50
+    }
+  },
+  {
+    "name": "until_day10",
+    "conditions": {
+      "maxdaycount": 10
+    }
+  }
+]

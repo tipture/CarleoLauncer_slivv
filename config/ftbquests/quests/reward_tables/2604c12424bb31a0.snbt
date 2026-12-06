@@ -1,0 +1,53 @@
+{
+	id: "2604C12424BB31A0"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "lrtactical:throwable"
+				tag: {
+					ThrowableId: "lrtactical:molotov"
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "lrtactical:throwable"
+				tag: {
+					ThrowableId: "lrtactical:m67"
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "lrtactical:throwable"
+				tag: {
+					ThrowableId: "lrtactical:rgn"
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "lrtactical:throwable"
+				tag: {
+					ThrowableId: "lrtactical:smoke_grenade"
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "lrtactical:throwable"
+				tag: {
+					ThrowableId: "lrtactical:flash_grenade"
+				}
+			}
+		}
+	]
+	title: "Гранаты"
+}

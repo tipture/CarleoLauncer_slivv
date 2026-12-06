@@ -1,0 +1,757 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "04E5FBD0A0A3F2B6"
+	group: "2E8F682EE1354B6E"
+	icon: "createaddition:copper_wire"
+	id: "04E5FBD0A0A3F2B6"
+	images: [{
+		height: 3.0d
+		image: "ftbquests:block/create_crafts_additions"
+		rotation: 0.0d
+		width: 15.0d
+		x: 13.5d
+		y: -10.0d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3FB87FF3DFFDE6B8"]
+			description: ["           &n&lСделай&r&r стак катушек"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "73F068249CA89F9E"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 4
+				id: "608E13A9F7173544"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			subtitle: "По виду дерево, а делается из железа"
+			tasks: [{
+				count: 64L
+				id: "4EDE42107D2B1AEE"
+				item: "createaddition:spool"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 13.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"5291ED5E5B46BB11"
+				"73F068249CA89F9E"
+			]
+			description: [
+				" &n&lНамотай&r&r медный провод на катушку"
+				"{@pagebreak}"
+				"   Подключается к &6низковольтным коннекторам.&r"
+				" &6После использования катушка сохранится.&r"
+			]
+			hide_until_deps_visible: true
+			id: "0939C385891810CD"
+			rewards: [{
+				id: "018B50B6DC563627"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "5DBC8D3A61F0B832"
+				item: "createaddition:copper_spool"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 13.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"36AA3076966ACE16"
+				"73F068249CA89F9E"
+			]
+			description: [
+				"&n&lНамотай&r&r золотой провод на катушку."
+				"{@pagebreak}"
+				"   Подключается к &6низковольтным коннекторам.&r"
+				" &6После использования катушка сохранится.&r"
+			]
+			hide_until_deps_visible: true
+			id: "46F8A4E26E33E2A9"
+			rewards: [{
+				id: "06122566F7A5EEF3"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "129E1F7B8A6FAD5E"
+				item: "createaddition:gold_spool"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 13.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"5B22C1AB9438E9DE"
+				"73F068249CA89F9E"
+			]
+			description: [
+				"&n&lНамотай&r&r электровый провод на катушку."
+				"{@pagebreak}"
+				"   Подключается к &6высоковольтным коннекторам.&r"
+				" &6После использования катушка сохранится.&r"
+			]
+			hide_until_deps_visible: true
+			id: "4B2B4E7FC527AA7D"
+			rewards: [{
+				id: "417A106B884AC23E"
+				item: "createaddition:electrum_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "19522D88E1217573"
+				item: "createaddition:electrum_spool"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 13.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4ED877A0C287F320"]
+			description: ["          &n&lПолучи&r&r медный провод"]
+			id: "5291ED5E5B46BB11"
+			rewards: [{
+				id: "3A2D4BB04E0A9277"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "396FCBAFE25C6500"
+				item: "createaddition:copper_wire"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4ED877A0C287F320"]
+			description: ["          &n&lПолучи&r&r золотой провод"]
+			id: "36AA3076966ACE16"
+			rewards: [{
+				id: "10EF977D77857A5A"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "7401F38FBF935036"
+				item: "createaddition:gold_wire"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4ED877A0C287F320"]
+			description: ["       &n&lПолучи&r&r электровый провод"]
+			id: "5B22C1AB9438E9DE"
+			rewards: [{
+				id: "0661122044621FE1"
+				item: "createaddition:electrum_ingot"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1F7BA091E80C03CC"
+				item: "createaddition:electrum_wire"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4ED877A0C287F320"]
+			description: ["         &n&lПолучи&r&r медный стержень"]
+			id: "1CB16A48521CD847"
+			rewards: [
+				{
+					id: "649A332EF867EA98"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "5AD7BFA51F42E53C"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "5C1DBE8806BA34F1"
+				item: "createaddition:copper_rod"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4ED877A0C287F320"]
+			description: ["       &n&lПолучи&r&r железный стержень"]
+			id: "67980F96AA9DFF2B"
+			rewards: [
+				{
+					id: "28740CB271CE09FB"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "0996C164B8D815D4"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "7A445B1F774D0581"
+				item: "createaddition:iron_rod"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4ED877A0C287F320"]
+			description: ["       &n&lПолучи&r&r золотой стержень"]
+			id: "1FBF7837171E742C"
+			rewards: [
+				{
+					id: "5376E35D48C2FA3A"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "4FB6741AEF9D98FC"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1659717C30284358"
+				item: "createaddition:gold_rod"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["091C6D334DB44B0F"]
+			description: ["      &n&lСпрессуй&r&r слиток электролита"]
+			id: "43B6CFC4CD431CDE"
+			rewards: [{
+				id: "2F1472D196AC2309"
+				item: "createaddition:electrum_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D9DEC85B6836C10"
+				item: "createaddition:electrum_sheet"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3FB87FF3DFFDE6B8"]
+			description: ["        &n&lСпрессуй&r&r цинковый слиток"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "752C88DC51B1A0AC"
+			rewards: [{
+				id: "74A87F7422B58102"
+				item: "create:zinc_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "16D5B4A99DFAE002"
+				item: "createdeco:zinc_sheet"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"0939C385891810CD"
+				"28CD09E5D122B93A"
+				"67980F96AA9DFF2B"
+			]
+			description: [
+				"          &n&lПолучи&r&r электромотор."
+				"{@pagebreak}"
+				"   Нужен для &eпревращения&r &bэл. энергии&r в &8механическую&r, а именно в вращение вала."
+			]
+			hide_dependency_lines: true
+			id: "7DA5764A520C6095"
+			rewards: [
+				{
+					count: 2
+					id: "38BE1960068056E1"
+					item: "createaddition:iron_rod"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "34B6754C1FFF88B5"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "5F887F11E701CE09"
+				item: "createaddition:electric_motor"
+				type: "item"
+			}]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"67980F96AA9DFF2B"
+				"0939C385891810CD"
+				"28CD09E5D122B93A"
+			]
+			description: [
+				"            &n&lПолучи&r&r генератор"
+				"{@pagebreak}"
+				"   Нужен для &6превращает&r &8механической энергии&r в &bэл. энергию&r."
+			]
+			hide_dependency_lines: true
+			id: "61682647665A273F"
+			rewards: [
+				{
+					count: 2
+					id: "61416FD66EEAFA4E"
+					item: "createaddition:iron_rod"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4D8322B59E41912D"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				id: "1339D6996510C2FB"
+				item: "createaddition:alternator"
+				type: "item"
+			}]
+			x: 18.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"707FD9CA88457986"
+				"73829290B0E80F3D"
+				"6D33C038FC5ADBFE"
+				"707FD9CA88457986"
+				"091C6D334DB44B0F"
+				"43B6CFC4CD431CDE"
+				"4C90D8E5D7616757"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"       &n&lСделай&r&r прокатный станок"
+				"{@pagebreak}"
+				"   Нужен для получения &aпроводов, стержней и тд&r."
+				" Для &6автоматического&r использования к прокатному станку надо на &bвходе и выходе поставить по шлюзу&r."
+			]
+			hide_until_deps_visible: true
+			id: "4ED877A0C287F320"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "6AA601CB66ED22AE"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "0CA8EF2AE33213E0"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [{
+				id: "59700C90668CEFF6"
+				item: "createaddition:rolling_mill"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 11.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"36AA3076966ACE16"
+				"5B22C1AB9438E9DE"
+				"28CD09E5D122B93A"
+				"1CB16A48521CD847"
+			]
+			description: [
+				"         &n&lСделай&r&r 9 аккумуляторов."
+				"{@pagebreak}"
+				"   Нужно для &6хранение&r и &bиспользования&r энергии в различных штуковинах."
+			]
+			hide_dependency_lines: true
+			id: "59538E6C80D44BB8"
+			min_required_dependencies: 3
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "444EFFF92D12B8C0"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "787921346E234DCF"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "netheritetier"
+			tasks: [{
+				count: 9L
+				id: "473A1F0A27A47F80"
+				item: "createaddition:modular_accumulator"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "9 аккумуляторов"
+			x: 18.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0939C385891810CD"]
+			description: [
+				"&n&lСделай&r&r портативный энергетический интерфейс."
+				"{@pagebreak}"
+				"   Нужен для &6зарядки аккумуляторов&r на штуковинах, &aбез их остановки&r. Между двумя интерфейсами должно быть &cрасстояние в 1 или 2 блока&r."
+			]
+			id: "6E8FEA71C540BE10"
+			rewards: [{
+				count: 2
+				id: "3437339CDA9C5651"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			subtitle: "Телефон не заряжается, я проверял"
+			tasks: [{
+				id: "028E061A262E5112"
+				item: "createaddition:portable_energy_interface"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1CB16A48521CD847"]
+			description: [
+				"             &l&nСделай&r&r коннектор."
+				"{@pagebreak}"
+				"   Это &6низковольтный коннектор&r. К нему можно присоединить &aдо 4 проводов&r."
+			]
+			id: "57A5A0722D58D366"
+			rewards: [
+				{
+					id: "26440C710EEDD60C"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "7FCB3367DEA5D867"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			tasks: [{
+				count: 6L
+				id: "4189DE4FA4673B0A"
+				item: "createaddition:connector"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"50EC80178B58F478"
+				"1FBF7837171E742C"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"       &n&lСделай&r&r большой коннектор."
+				"{@pagebreak}"
+				"   Это &6высоковольтный коннектор&r. К нему можно присоединить &aдо 6 проводов&r."
+			]
+			id: "56F3AA932B54763C"
+			rewards: [
+				{
+					count: 2
+					id: "373766D666D14167"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "11650C3C09B238A3"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			tasks: [{
+				count: 6L
+				id: "3C22E069E634DE38"
+				item: "createaddition:large_connector"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"707FD9CA88457986"
+				"752C88DC51B1A0AC"
+			]
+			description: ["          &n&lСделать&r&r конденсатор"]
+			id: "28CD09E5D122B93A"
+			rewards: [
+				{
+					count: 5
+					id: "6C6A97A30BE1CB64"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "0470A9D4F6649305"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "52A51F165CD9B1FA"
+					item: "create:zinc_ingot"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 1.0d
+			subtitle: "Мега-конденсатор"
+			tasks: [{
+				disable_toast: true
+				id: "30C4C2132805D4A7"
+				item: "createaddition:capacitor"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Конденсатор"
+			x: 12.2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3FB87FF3DFFDE6B8"]
+			description: ["         &l&nПолучи&r золотой слиток."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "091C6D334DB44B0F"
+			rewards: [{
+				count: 2
+				id: "10F723D29374D4A7"
+				item: "createaddition:electrum_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "0B5932BA30F49F4C"
+				item: "createaddition:electrum_ingot"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3FB87FF3DFFDE6B8"]
+			description: ["         &n&lСпрессуй&r&r медный слиток"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "707FD9CA88457986"
+			rewards: [{
+				count: 4
+				id: "2B1E78D04B5405C8"
+				item: "create:copper_nugget"
+				type: "item"
+			}]
+			tasks: [{
+				id: "056989D9597CD9DB"
+				item: "create:copper_sheet"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["73829290B0E80F3D"]
+			description: ["         &n&lСпрессуй&r&r золотой слиток"]
+			id: "6D33C038FC5ADBFE"
+			rewards: [{
+				count: 4
+				id: "577E8B9678B76799"
+				item: "minecraft:gold_nugget"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "657C439E7E98459D"
+				item: "create:golden_sheet"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3FB87FF3DFFDE6B8"]
+			description: ["         &l&nПолучи&r золотой слиток."]
+			hide_dependency_lines: true
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			id: "73829290B0E80F3D"
+			rewards: [{
+				count: 2
+				id: "657E93D5E5F26915"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "655BCE0E540309FD"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4ED877A0C287F320"]
+			description: ["       &n&lПолучи&r&r цинковый стержень"]
+			id: "50EC80178B58F478"
+			rewards: [
+				{
+					id: "54A412220F65A1EE"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "70F7249B5B215298"
+					item: "createaddition:electrum_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1191DA20E19F13AD"
+				item: "createaddition:electrum_rod"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3FB87FF3DFFDE6B8"]
+			description: [""]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: "createdeco:decal_warning"
+			id: "4C90D8E5D7616757"
+			shape: "none"
+			tasks: [{
+				id: "44918F85CA4EB474"
+				type: "checkmark"
+			}]
+			title: "Ты можешь получить только одну зависимость для продвижения "
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5291ED5E5B46BB11"]
+			id: "229D21757BBBE3C1"
+			invisible: true
+			rewards: [{
+				id: "3C0A0A524514F9A5"
+				item: "createaddition:electrum_ingot"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				count: 192L
+				id: "7FE0826B660EDBFD"
+				item: "createaddition:copper_wire"
+				type: "item"
+			}]
+			title: "Ты чью кухню вынес?"
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"0939C385891810CD"
+				"57A5A0722D58D366"
+			]
+			description: [
+				"          &n&lПолучи&r&r катушку Теслы"
+				"{@pagebreak}"
+				"При подаче редсигнала и тока, бьёт током в радиусе 3 блока"
+			]
+			hide_dependency_lines: true
+			id: "17330F8B3CBDAD15"
+			rewards: [
+				{
+					count: 5
+					id: "1A69BF4F122E0598"
+					item: "createaddition:electrum_wire"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5AE96FFCE8A734B0"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			subtitle: "Великий учёный Никола Тесла очень устал, опустился в кресло"
+			tasks: [{
+				id: "67B34D1C3DE879E7"
+				item: "createaddition:tesla_coil"
+				type: "item"
+			}]
+			x: 18.0d
+			y: -4.0d
+		}
+	]
+	title: "Электричество"
+}

@@ -1,0 +1,584 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "44ED47906ADED2DF"
+	group: "7D31D6365BCF2012"
+	icon: "survival_instinct:medkit_bag"
+	id: "44ED47906ADED2DF"
+	images: [
+		{
+			height: 9.0d
+			image: "ftbquests:block/body_limbs"
+			order: 1
+			rotation: 0.0d
+			width: 9.0d
+			x: -6.5d
+			y: -2.5d
+		}
+		{
+			height: 2.0d
+			image: "quark:textures/attribute/attack_damage.png"
+			order: 20
+			rotation: 10.0d
+			width: 2.0d
+			x: -10.5d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "ftbteams:textures/add.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: 3.5d
+		}
+		{
+			height: 1.0d
+			image: "customnpcs:textures/marks/pointer.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: 4.5d
+		}
+		{
+			height: 0.5d
+			image: "zombiekit:textures/screens/weapon/2.png"
+			order: 20
+			rotation: 0.0d
+			width: 0.5d
+			x: -10.5d
+			y: 4.5d
+		}
+		{
+			height: 1.4d
+			image: "minecraft:textures/particle/goldheart_2.png"
+			rotation: 0.0d
+			width: 1.4d
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			height: 2.0d
+			image: "quark:textures/attribute/attack_damage.png"
+			order: 20
+			rotation: -10.0d
+			width: 2.0d
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "ftbteams:textures/add.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			height: 1.0d
+			image: "customnpcs:textures/marks/pointer.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			height: 0.5d
+			image: "zombiekit:textures/screens/weapon/2.png"
+			order: 20
+			rotation: 0.0d
+			width: 0.5d
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			height: 0.5d
+			image: "zombiekit:textures/screens/weapon/2.png"
+			order: 20
+			rotation: 0.0d
+			width: 0.5d
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			height: 0.4d
+			image: "minecraft:item/leather"
+			rotation: 0.0d
+			width: 0.4d
+			x: -9.5d
+			y: 4.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["221B42BEA49B1B30"]
+			dependency_requirement: "one_completed"
+			description: ["&cСтандартная аптечка&r для травм конечностей. Обеспечивает &l&nполное восстановление&r&r функциональности повреждённых конечностей с &aвосстанавливающим эффектом&r. Эффективен даже при &4критических повреждениях&r."]
+			id: "778E32A53B8E4443"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "5E2CBDA981D6B4BC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "69E144ECA1A217F6"
+					item: "minecraft:string"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			subtitle: "Шанс снова держать оружие"
+			tasks: [{
+				count: 3L
+				id: "48EA305AE9C7C51F"
+				item: "legendarysurvivaloverhaul:medkit"
+				type: "item"
+			}]
+			title: "Аптечка"
+			x: -9.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7F8A8AC014851E98"]
+			description: ["В &4критических ситуациях&r, сопровождающихся &lневыносимой болью&r, &aморфин&r может быть использован для &l&bэкстренного обезболивания&r&r. Его эффект позволяет временно облегчить состояние."]
+			id: "345255EC6EADC3FF"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 8
+				id: "23A57ABA22E94B23"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			subtitle: "Экстренное обезболивание"
+			tasks: [{
+				id: "2777C3445C66EFCF"
+				item: "legendarysurvivaloverhaul:morphine"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3D5BE4F3D3C6AFB0"]
+			description: ["&6&lПластырь&r&r предназначен для &bлокального закрытия&r небольших &4повреждений&r на ограниченном участке тела &n&l(до 1 конечности)&r&r. &lОн полезен&r в ситуациях, когда требуется &aбыстро наложить&r защитную повязку."]
+			id: "7EEAC87DB7AA6EA2"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "2007FC8CC8A99BC8"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 2
+					id: "1BEF7445A7A9156F"
+					item: "survival_instinct:cloth"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			size: 1.1d
+			subtitle: "Приклеил и бежишь дальше"
+			tasks: [{
+				count: 2L
+				id: "453549C6D6D63A5C"
+				item: { Count: 2, id: "legendarysurvivaloverhaul:plaster" }
+				type: "item"
+			}]
+			title: "Пластырь"
+			x: -10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7F8A8AC014851E98"]
+			description: ["Целебное снадобье, исцеляющее &a&lконечности&r&r и &eвосстанавливающее здоровье&r с течением времени."]
+			id: "5365DCA0DAEBBE3D"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "26E7CD61C1B68DDA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1C56923901D3C71A"
+					item: "survival_instinct:adrenaline_syringe"
+					type: "item"
+				}
+			]
+			subtitle: "Спиртом его не разбавишь, но подлечиться сможешь"
+			tasks: [{
+				id: "4A8A49FE6CDF1DDC"
+				item: "legendarysurvivaloverhaul:tonic"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7EEAC87DB7AA6EA2"]
+			description: ["&lОбычный бинт&r, останавливающий кровотечение &n&4до трёх конечностей&r&r."]
+			id: "221B42BEA49B1B30"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "5D6A1B6033A180EA"
+				item: "spelunkers_charm:old_miners_bundle"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.05d
+			subtitle: "Компактный, эффективный"
+			tasks: [{
+				id: "1DB6A036C2B1255D"
+				item: "legendarysurvivaloverhaul:bandage"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3D5BE4F3D3C6AFB0"]
+			description: ["Ряд растений из арсенала &bнародной медицины&r является &eперспективным&r сырьём для &lпропитки бинтов&r благодаря своим &n&aантимикробным&r&r и &n&aрегенерирующим&r&r свойствам."]
+			id: "38263F35427DF2DD"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 4
+				id: "4D113231ACB604AD"
+				item: "survival_instinct:alcohol_wipes"
+				type: "item"
+			}]
+			shape: "foodtier"
+			size: 1.1d
+			subtitle: "Природная сила в каждой нити"
+			tasks: [{
+				id: "63AAFE710A86E53B"
+				item: "legendarysurvivaloverhaul:healing_herbs"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			description: ["           &lЛечит - инфекцию&r"]
+			hide_until_deps_visible: false
+			id: "314B14BF5EB58714"
+			rewards: [
+				{
+					id: "4E5B1896880CC7F8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "32657D62262756AD"
+					item: "createdeco:netherite_nugget"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.2d
+			subtitle: "Споры спасения"
+			tasks: [{
+				id: "108E7BD5B367A378"
+				item: "by_the_way_items:antidote_syringe"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			description: ["&lУрон получаемый из любого источника увеличивается&r"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "legendarysurvivaloverhaul:textures/mob_effect/vulnerability.png"
+				}
+			}
+			id: "1F2435FEFFBC2ECC"
+			rewards: [{
+				id: "24A65B4BE899B418"
+				item: "legendarysurvivaloverhaul:plaster"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 1.0d
+			subtitle: "Вызвано повреждением вашего туловища"
+			tasks: [{
+				id: "01E00E7E1BA3A034"
+				title: "Уязвимость"
+				type: "checkmark"
+			}]
+			title: "Уязвимость"
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			description: ["С этим эффектом урон при падении &bувеличивается на 20%&r"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "legendarysurvivaloverhaul:textures/mob_effect/hard_falling.png"
+				}
+			}
+			id: "3690EA02AEB5D309"
+			rewards: [{
+				id: "5C5D2DC825F310C1"
+				item: "survival_instinct:cloth"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 0.95d
+			subtitle: "Вызвано повреждением ваших ног"
+			tasks: [{
+				id: "780CFDC2A64A7E8C"
+				title: "Тяжёлая рана"
+				type: "checkmark"
+			}]
+			title: "Тяжёлая рана"
+			x: -3.65d
+			y: -0.9500000000000001d
+		}
+		{
+			description: ["&lЗамедляет скорость вашего передвижения&r"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:textures/mob_effect/slowness.png"
+				}
+			}
+			id: "58EEC9013B9E84CB"
+			rewards: [{
+				id: "001CC1D7F0A0C471"
+				item: "legendarysurvivaloverhaul:plaster"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 0.95d
+			subtitle: "Вызвано повреждением ваших ног"
+			tasks: [{
+				id: "5BBAEC7C2EF0968A"
+				title: "Замедление"
+				type: "checkmark"
+			}]
+			title: "Замедление"
+			x: -3.65d
+			y: 0.0d
+		}
+		{
+			description: ["&lОслабляет ваш урон от атаки&r"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:textures/mob_effect/weakness.png"
+				}
+			}
+			id: "3CAC689F2FE226A4"
+			rewards: [{
+				id: "5A2C0FF710968A76"
+				item: "survival_instinct:cloth"
+				type: "item"
+			}]
+			shape: "goldtier"
+			size: 0.95d
+			subtitle: "Вызвано повреждением ваших рук"
+			tasks: [{
+				id: "29520EEA41FDFB7F"
+				title: "Слабость"
+				type: "checkmark"
+			}]
+			title: "Слабость"
+			x: -3.38d
+			y: -4.275d
+		}
+		{
+			description: ["&l&bНить&r - &lнужна при создании пластыря&r"]
+			id: "3D5BE4F3D3C6AFB0"
+			rewards: [{
+				count: 8
+				id: "3B329B8D3868BA9B"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			size: 1.3d
+			subtitle: "Закорючки в мире лекарств"
+			tasks: [{
+				id: "16A6709C6DCD0A73"
+				item: "minecraft:string"
+				title: "Из этого можно сделать пластырь"
+				type: "item"
+			}]
+			title: "Нитки"
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5016A300FF9E6C13"]
+			description: ["Ускоренное &aзаживление&r ран, хотя и &lменее эффективное&r, чем у фабричных аналогов."]
+			id: "0DF641AFB5FBC1E0"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "1D9CC66098831C7E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "1C37FEB6F9D41AA4"
+					item: "createdeco:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "foodtier"
+			size: 1.1d
+			subtitle: "Эффект вполсилы, но цена вполовину"
+			tasks: [{
+				id: "30DB3DF0C6162CAD"
+				item: "survival_instinct:homemade_bandage"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5016A300FF9E6C13"]
+			description: ["Эти бинты не только &bзащищают рану&r, но и &6&lускоряют регенерацию&r&r."]
+			id: "6E4F0BA6AE8C0CD5"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "2E014DDC14678DAC"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "foodtier"
+			size: 1.1d
+			subtitle: "Рана затянется, как никогда"
+			tasks: [{
+				id: "06D69EB6FBD09D91"
+				item: "survival_instinct:bandage"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			description: ["&lСпиртовые салфетки&r — это &bпропитанная этанолом&r стерильная основа, которая используется для изготовления &cлекарств&r."]
+			id: "5016A300FF9E6C13"
+			rewards: [{
+				count: 2
+				id: "291BF46FBC0D1F8F"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "foodtier"
+			size: 1.3d
+			subtitle: "Универсальный антисептик"
+			tasks: [{
+				id: "6D506A5724299F3A"
+				item: "survival_instinct:alcohol_wipes"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5365DCA0DAEBBE3D"
+				"345255EC6EADC3FF"
+			]
+			description: ["Мгновенно &bвосстанавливает силы&r и бодрость, нейтрализует &4любые негативные состояния&r и обеспечивает &a&lполную регенерацию организма&r&r в кратчайшие сроки."]
+			id: "3377E144854BAB48"
+			rewards: [
+				{
+					id: "60279C3C7B76B63E"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							Damage: 0
+							GunCurrentAmmoCount: 20
+							GunFireMode: "BURST"
+							GunId: "tacz:b93r"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 18
+					id: "1B6CB1ACC5FD29C2"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:9mm"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0BFD7B2943ED74A7"
+					item: "createdeco:netherite_coin"
+					type: "item"
+				}
+			]
+			subtitle: "Единственная необходимая вещь в критической ситуации"
+			tasks: [{
+				id: "0A1F8FF57440AB64"
+				item: "survival_instinct:survival_medkit"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -3.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0DF641AFB5FBC1E0"]
+			description: ["&cРасширенная аптечка&r для конечностей обеспечивает &6восстановление до шести поврежденных конечностей&r за счет применения более &aэффективных регенеративных компонентов&r, направленных на &lглубокое&r заживление тканей."]
+			id: "7F8A8AC014851E98"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 2
+					id: "5B907E05ED5137F8"
+					item: "survival_instinct:cloth"
+					type: "item"
+				}
+				{
+					id: "2CDE2911A001DCEF"
+					item: "survival_instinct:antibiotics"
+					type: "item"
+				}
+				{
+					id: "703023512B7034A7"
+					item: "survival_instinct:analgesic"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			size: 1.05d
+			subtitle: "Регенерация перезагружена"
+			tasks: [{
+				id: "5C6FBAEF2E7C9CFF"
+				item: "survival_instinct:medkit_bag"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Продвинутое лечение"
+			x: -3.5d
+			y: 5.5d
+		}
+	]
+	title: "Лечение"
+}

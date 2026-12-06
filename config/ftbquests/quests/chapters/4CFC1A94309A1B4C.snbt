@@ -1,0 +1,1710 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4CFC1A94309A1B4C"
+	group: "2E8F682EE1354B6E"
+	icon: "create:wrench"
+	id: "4CFC1A94309A1B4C"
+	images: [{
+		height: 3.0d
+		image: "ftbquests:block/create_title"
+		rotation: 0.0d
+		width: 12.0d
+		x: -3.0d
+		y: -7.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"      &n&lПолучи&r андезитовый сплав&r"
+				"{@pagebreak}"
+				"   Андезитовый сплав - основа &4любого&r механизма. Без него не получится построить ни одну ферму и не поедет поезд."
+				"   Так что в следующем походе в шахту накопай андезита с железом, да и побольше. Ведь его понадобится ну очень много, и это ещё мягко сказано."
+			]
+			hide_dependency_lines: true
+			id: "3DBC4EDA68FB0267"
+			rewards: [{
+				id: "1B766E45104F477C"
+				item: "spelunkers_charm:old_miners_bundle"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			size: 1.2d
+			subtitle: "Основа основ"
+			tasks: [{
+				count: 10L
+				id: "0B3AE5ECB279D911"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			x: -5.3999999999999995d
+			y: -1.7999999999999998d
+		}
+		{
+			dependencies: ["3DBC4EDA68FB0267"]
+			description: [
+				"             &l&nСделать&r 64 валов&r"
+				"{@pagebreak}"
+				"   Простое, но незаменимое. Пригодится для крафтов или передачи энергии на расстояния. "
+			]
+			icon: "create:shaft"
+			id: "05F3A38D23DEE102"
+			rewards: [{
+				count: 5
+				id: "19CB283DB852BF80"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.1d
+			tags: ["create"]
+			tasks: [{
+				count: 64L
+				id: "15EBCB4A14167777"
+				item: "create:shaft"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "64 вала"
+			x: -2.9499999999999993d
+			y: -3.8000000000000003d
+		}
+		{
+			dependencies: ["3DBC4EDA68FB0267"]
+			description: [
+				"      &l&nПолучить&r андезитовый корпус&r"
+				"{@pagebreak}"
+				"   База для &eвсего&r, применяется для создания базовых помощников."
+			]
+			id: "339F63A5A101C643"
+			rewards: [{
+				count: 3
+				id: "4158781A450D4A09"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "791C2A6E297A802D"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			description: ["Надеть очки и взять в руки гаечный ключ"]
+			id: "708135FF0CFF4867"
+			rewards: [{
+				count: 3
+				id: "07CEBD921952918B"
+				item: "createdeco:gold_coin"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				advancement: "create:wrench_goggles"
+				criterion: ""
+				icon: "create:goggles"
+				id: "35DCAC5DC4B24BB8"
+				title: "Допуск к работе"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: -1.7999999999999998d
+		}
+		{
+			dependencies: ["3DBC4EDA68FB0267"]
+			description: [
+				"  &l&nСделать&r парус ветряной мельницы&r"
+				"{@pagebreak}"
+				"От их количества зависит &3максимальная нагрузка&r и &3базовая скорость&r ветряной мельницы."
+			]
+			id: "2CFB2A9F3331FC84"
+			rewards: [{
+				count: 3
+				id: "7ABBAA2EED97CCAC"
+				item: "create:sail_frame"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				count: 10L
+				id: "5414DB66BEF48B4F"
+				item: "create:white_sail"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Парус ветряной мельницы"
+			x: -3.0d
+			y: -1.79d
+		}
+		{
+			dependencies: [
+				"2CFB2A9F3331FC84"
+				"55173A35515F1E02"
+			]
+			description: [
+				"                 &l&nСобрать&r ветряную мельницу&r"
+				"{@pagebreak}"
+				"   Малоскоростная &216 об/мин&r без регулятора, но может выдержать нагрузку &4(при достаточном количестве парусов)&r в &28192 ен&r."
+			]
+			id: "09AB7B17D6DF8D64"
+			rewards: [{
+				count: 5
+				id: "42CDBFB6972A292D"
+				item: "createdeco:netherite_nugget"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				advancement: "create:windmill"
+				criterion: ""
+				id: "25EAD11A21065318"
+				type: "advancement"
+			}]
+			title: "Ветер задувает свечу, но раздувает костёр"
+			x: -1.5d
+			y: -1.79d
+		}
+		{
+			dependencies: ["05F3A38D23DEE102"]
+			description: [
+				"             &l&nСделать&r шестерню&r"
+				"{@pagebreak}"
+				"Один из полезных гостей на твоём заводе."
+				""
+				"   При подаче вращения на вал по центру шестерни, допустим &eпо часовой стрелке&r и подсоединим уже вторую шестерню к первой, то у второй &eпоменяется направление вращения, будет против часовой стрелки&r."
+				""
+				"   При присоединении большой шестерни к малой, скорость на большой будет в &42 раза меньше&r от скорости малой шестерни."
+				"Например:"
+				"   Скорость вращения шестерни &216 об/мин&r, присоединили большую и скорость стала &28 об/мин&r."
+			]
+			id: "655C27FDC0ABC8D1"
+			rewards: [{
+				count: 2
+				id: "3C9F9C37FD494160"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				count: 10L
+				id: "66CBE6377C63ADD4"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			x: -1.4999999999999991d
+			y: -5.0d
+		}
+		{
+			dependencies: ["05F3A38D23DEE102"]
+			description: [
+				"       &l&nСделать&r большую шестерню&r"
+				"{@pagebreak}"
+				"Один из полезных гостей на твоём заводе, только большего размера."
+				""
+				"   При подаче вращения на вал по центру шестерни, допустим &eпо часовой стрелке&r и подсоединим уже вторую шестерню к первой, то у второй &eпоменяется направление вращения, будет против часовой стрелки&r."
+				""
+				"   При присоединении малой шестерни к большой, скорость на большой будет в &42 раза больше&r от скорости малой шестерни."
+				"Например:"
+				"   Скорость вращения шестерни &216 об/мин&r, присоединили малую и скорость стала &232 об/мин&r."
+			]
+			id: "370242451ABF6AFA"
+			rewards: [{
+				count: 5
+				id: "500E3B13BB2792CA"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.3d
+			tasks: [{
+				count: 10L
+				id: "60317CFB3C5ECCD7"
+				item: "create:large_cogwheel"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["05F3A38D23DEE102"]
+			description: [
+				"         &l&nСделать&r водяное колесо&r"
+				""
+				"{@pagebreak}"
+				"   Простой и малопроизводительный источник энергии."
+				""
+				"   Нагрузка суммируется от &eколичества колёс, соединённых между собой в одну конструкцию&r. Выходную нагрузку можно вычислить по формуле &a256*n=x&r, где &d256-нагрузка 1 колеса&r,"
+				"&dn-количество колёс&r,"
+				"&dx-максимальная выходная нагрузка&r."
+				""
+				"   Скорость &4не увеличивается никак&r. &bОстаётся 8 об/мин&r. "
+			]
+			id: "3429B73EEEB30B76"
+			rewards: [{
+				count: 3
+				id: "3D00B4627EE87FB3"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				count: 5L
+				id: "06C77126EA4D5D8F"
+				item: "create:water_wheel"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -1.4999999999999991d
+			y: -3.8000000000000003d
+		}
+		{
+			dependencies: ["05F3A38D23DEE102"]
+			description: [
+				"   &l&nСделать&r большое водяное колесо&r"
+				"{@pagebreak}"
+				"   Посложнее и более эффективный источник энергии по сравнению со своим младшим братом. Только нагрузку даёт в 2 раза больше, а скорость снижает в 2 раза."
+				""
+				"   Нагрузка суммируется от &eколичества колёс, соединённых между собой в одну конструкцию&r. Выходную нагрузку можно вычислить по формуле &9512*n=x&r, где &d512-нагрузка 1 колеса&r,"
+				"&dn-количество колёс&r,"
+				"&dx-максимальная выходная нагрузка&r."
+				""
+				"   Скорость &4не увеличивается никак&r. &bОстаётся 4 об/мин.&r"
+			]
+			id: "1BAA38D5F9471CDE"
+			rewards: [{
+				count: 5
+				id: "2AA02D86A7B2D77F"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "woodtier"
+			size: 1.3d
+			tasks: [{
+				count: 10L
+				id: "7B07356F4120679C"
+				item: "create:large_water_wheel"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.8000000000000007d
+		}
+		{
+			dependencies: ["339F63A5A101C643"]
+			description: [
+				"      &l&nСделать&r механический пресс&r"
+				"{@pagebreak}"
+				"   Вот и первый твой небольшой помощник. С помощью него сможешь превращать слитки в листы для дальнейшего использования."
+				"   Потребляет &4много нагрузки&r, что может потребовать &6снижения скорости&r или &6увеличения запаса нагрузки&r."
+			]
+			id: "67DD94EFA12E641F"
+			rewards: [
+				{
+					count: 3
+					id: "284C7512B465FB9E"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "3D2591753BF95880"
+					item: "createdeco:gold_coin"
+					type: "item"
+				}
+			]
+			shape: "irontier"
+			tasks: [{
+				id: "002D824FD41DD573"
+				item: "create:mechanical_press"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"339F63A5A101C643"
+				"67DD94EFA12E641F"
+			]
+			description: [
+				"      &l&nСделать&r механический смеситель&r"
+				"{@pagebreak}"
+				"   Подача энергии происходит через шестерню (направление вращения не влияет.)."
+				""
+				"   Работает &4только&r со связкой &4с чашей&r. На чашу можно поставить &2фильтр&r и &2автоматизировать&r крафты."
+				"Также в некоторых крафтах используется &6нагрев,&r для этого надо использовать &6горелку всполоха&r."
+			]
+			id: "11562E51C1BC3524"
+			min_required_dependencies: 2
+			rewards: [{
+				count: 2
+				id: "6B183B7108707A62"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "049C6D449878A16B"
+				item: "create:mechanical_mixer"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"339F63A5A101C643"
+				"67DD94EFA12E641F"
+			]
+			description: [
+				"     &l&nСделать&r автономный активатор&r"
+				"{@pagebreak}"
+				"   Подаётся энергия через вал (направление вращения неважно). Взаимодействует на &22 блока&r в сторону, куда направлена рука (&aигнорирует 1 блок&r, т.е. может ставить сквозь забор или любой другой блок.)."
+				""
+				"   Активатор может:"
+				"&eСтавить блоки;&r"
+				"&eИспользовать предметы (вёдра, ножницы и др.);&r"
+				"&eАктивировать блоки (рычаг и т.д.);&r"
+				"&eСобирать блоки;&r"
+				"&eАтаковать существ.&r"
+				""
+				"   У активатора есть &3фильтр&r, при помещении предмета в него, активатор будет работать &3только с этим предметом&r. И любой другой предмет будет &4проходить, игнорируя&r активатор."
+				" "
+				"   Подача и выгрузка предметов может производиться &1автоматически&r через шлюзы или через механическую руку."
+				"{@pagebreak}"
+				"   По &bумолчанию&r, активатор использует режим &bПКМ.&r При использовании &eПКМ гаечным ключом&r рука сожмётся в кулак и &eрежим станет ЛКМ.&r"
+			]
+			id: "0CB884D3B398A429"
+			min_required_dependencies: 2
+			rewards: [{
+				count: 2
+				id: "20C711A987DE098C"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Чё тыкаешь мне тут?!"
+			tasks: [{
+				id: "262E6E72FF6D8566"
+				item: "create:deployer"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"339F63A5A101C643"
+				"3DBC4EDA68FB0267"
+			]
+			description: [
+				"                &l&nСделать&r депо&r"
+				"{@pagebreak}"
+				"   Полезный предмет, на нём размещаются предметы для дальнейшей работы с ними. "
+				"&6Примеры:&r"
+				"&aПрессовка&r"
+				"&2Наполнение через дозатор&r"
+				"&aИспользование автономного активатора&r"
+			]
+			id: "5FD3CE9158775F0C"
+			min_required_dependencies: 2
+			rewards: [{
+				count: 2
+				id: "6114C811C88B07AB"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "woodtier"
+			subtitle: "Не то в котором поезд"
+			tasks: [{
+				id: "0BCD74C88526AC4E"
+				item: "create:depot"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"339F63A5A101C643"
+				"67DD94EFA12E641F"
+			]
+			description: [
+				"     &l&nСделать&r вентилятор в корпусе&r"
+				"{@pagebreak}"
+				"   Может дуть как на &3вдув против часовой стрелки&r, так и на &bвыдув по часовой стрелке&r. "
+				""
+				"   Нужен для:"
+				"&4Массового плавления&r (вентилятор вместе с лавой)"
+				""
+				"&3Массового наполнения&r (вентилятор вместе с огнём душ)"
+				""
+				"&cМассового копчения&r (вентилятор вместе с костром)"
+				""
+				"&1Массового промывания&r (вентилятор вместе с водой)"
+			]
+			id: "2FF0F628F8E66475"
+			min_required_dependencies: 2
+			rewards: [{
+				count: 2
+				id: "43D8442131508524"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Как карлсон не сможешь("
+			tasks: [{
+				id: "3BB7C86F26DC47A0"
+				item: "create:encased_fan"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["72AC6C5ACD595B16"]
+			description: ["        &n&lПолучить&r&r латунный слиток"]
+			hide_until_deps_complete: true
+			id: "79634B00C2D8573A"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 3
+					id: "02D215F23EAA4024"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "5EDC2A60373FFCC5"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			tasks: [{
+				id: "12D25060EAFAABBF"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.3d
+		}
+		{
+			description: ["У тебя теперь есть самый бесполезный предмет в игре"]
+			id: "53C51C6EC19968B5"
+			invisible: true
+			rewards: [{
+				id: "4823086B20E21C2C"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						Level: 2
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "65C328E2A9250009"
+				item: "createdeco:netherite_sheet"
+				type: "item"
+			}]
+			title: "Бесполезная вещь"
+			x: -9.0d
+			y: -1.7999999999999998d
+		}
+		{
+			description: [
+				"            &l&nСделать&r суперклей&r"
+				"{@pagebreak}"
+				"   Объединяет набор блоков в одну конструкцию."
+				"   Это может пригодиться в некоторых случаях, таких как:"
+				""
+				"&eветряная мельница,&r"
+				"&6поезд,&r"
+				"&eподвижные части на механическом вращателе,&r"
+				"&6и др.&r"
+			]
+			id: "3CC7717D5B0DB9AC"
+			rewards: [{
+				count: 2
+				id: "45EB6A5AADAC2FBB"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			shape: "irontier"
+			size: 1.0d
+			subtitle: "НЕ НЮХАТЬ"
+			tasks: [{
+				id: "2150D5FA0DDA279A"
+				item: {
+					Count: 1
+					id: "create:super_glue"
+					tag: {
+						Damage: 0
+					}
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["05F3A38D23DEE102"]
+			description: [
+				"           &l&nПолучить&r 64 ремней.&r"
+				"{@pagebreak}"
+				"Их можно расположить:"
+				""
+				"&eгоризонтально&r"
+				""
+				"&eвертикально&r"
+				""
+				"&eдиагонально&r &4только по квадрату максимум 15 Х 15&r блоков"
+			]
+			id: "4C8C434610E7715A"
+			progression_mode: "linear"
+			rewards: [
+				{
+					count: 5
+					id: "1832E9883636E12A"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "5B2DBED1367EC2B5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "woodtier"
+			tasks: [{
+				count: 64L
+				id: "6B7B05700CE60427"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			x: -2.999999999999999d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"370242451ABF6AFA"
+				"2FF0F628F8E66475"
+				"09AB7B17D6DF8D64"
+				"3429B73EEEB30B76"
+				"67DD94EFA12E641F"
+				"11562E51C1BC3524"
+				"05F3A38D23DEE102"
+				"655C27FDC0ABC8D1"
+				"3FB87FF3DFFDE6B8"
+				"3F637BFB55F9E558"
+				"44A953309EEE8EE5"
+				"3CC7717D5B0DB9AC"
+			]
+			description: [
+				"       &n&lПолучить&r&r горелку всполоха"
+				"{@pagebreak}"
+				"   Нужна для крафтов с &6нагревом&r или &bперегревом,&r для нагрева можно использовать &6любое, что горит&r (лаву и т.д., даже яйца)."
+				""
+				"Для &bперегрева&r нужно использовать &bторт всполоха&r или &bбиоэтанол&r (аддон big cannons)"
+				"{@pagebreak}"
+				"   Также на горелку можно надеть &cруководство&r по готовке для приготовления различных блюд. "
+			]
+			hide_dependency_lines: true
+			id: "72AC6C5ACD595B16"
+			min_required_dependencies: 5
+			rewards: [
+				{
+					id: "0FDB1FEF13553F03"
+					item: {
+						Count: 1
+						id: "minecraft:flint_and_steel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "13C3A34F633B62BF"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			size: 1.2d
+			subtitle: "Осторожно горячо"
+			tasks: [{
+				id: "12D5A69D8C9F038E"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			x: 1.7999999999999998d
+			y: -1.7999999999999998d
+		}
+		{
+			dependencies: ["6A2D90665C12D40E"]
+			description: [
+				"    &n&lСделать&r механический сборщик"
+				"{@pagebreak}"
+				"   Можно использовать для создания &aбольших предметов&r (дробильных колёс) или для &eавтоматического создания предметов&r."
+				"{@pagebreak}"
+				"   Стрелки на сборщиках &aдолжны соединяться в линию&r и &aвыходить с 1 места&r. Менять направление стрелок &bПКМ+ключ&r."
+				"   "
+			]
+			id: "5F57E35496421472"
+			rewards: [{
+				count: 3
+				id: "60E19A3B038BD8CF"
+				item: "minecraft:blaze_powder"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "79ADC02EAC32D6DB"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5F57E35496421472"]
+			description: [
+				"  &n&lПолучить&r пару дробильных колёс"
+				"{@pagebreak}"
+				"   Пара дробильных колёс должны вращаться &cнавстречу друг другу&r."
+				"При попадании предмета в место их соединения, он будет подвержен обработке дроблением."
+			]
+			id: "7A1D1AB99D15AB1D"
+			rewards: [
+				{
+					count: 2
+					id: "4388587CB87EDD97"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0E0F57DEDC592A61"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			size: 1.2d
+			tasks: [{
+				count: 2L
+				id: "113C7C9449CCFBEF"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.3999999999999995d
+		}
+		{
+			dependencies: ["5F57E35496421472"]
+			id: "5344C9E10CDF0760"
+			invisible: true
+			rewards: [{
+				count: 2
+				id: "0FE0C1319F4FCACD"
+				item: "create:shaft"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "48C13FE7AC184C62"
+				item: {
+					Count: 1
+					id: "create:extendo_grip"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Эндермен на минималках"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5344C9E10CDF0760"]
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "3A70282BC2C20F42"
+			invisible: true
+			invisible_until_tasks: 1
+			rewards: [{
+				count: 5
+				id: "0235637AC1938C64"
+				item: "create:shaft"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				advancement: "create:extendo_grip_dual"
+				criterion: ""
+				id: "77F63F55A0E4E3ED"
+				type: "advancement"
+			}]
+			title: "Ну ты и Дядя Стёпа"
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"72AC6C5ACD595B16"
+				"79634B00C2D8573A"
+			]
+			description: ["       &n&lПолучить&r латунный корпус"]
+			hide_until_deps_complete: true
+			id: "6A2D90665C12D40E"
+			rewards: [{
+				count: 10
+				id: "2A0ACBF31DB7602E"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "14230FC2748DA4F3"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6A2D90665C12D40E"]
+			description: ["      &n&lПолучить&r механизм точности"]
+			id: "678EF3B6A0F150A8"
+			rewards: [
+				{
+					id: "064E2C409210B38C"
+					item: "minecraft:target"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3BAAF97C77342A19"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			tasks: [{
+				id: "6B1F12163AED9996"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["678EF3B6A0F150A8"]
+			description: [
+				"      &n&lСделать&r механическую руку"
+				"{@pagebreak}"
+				"   Перед тем как поставить руку, нужно сначала показать ей &bоткуда брать (вход, 1 раз ПКМ по депо или шлюзу)&r и &6куда помещать (выход, 2 раз ПКМ по депо или шлюзу)&r."
+				"  Убирается вход/выход ЛКМ"
+			]
+			id: "5DAB8E87D54F4593"
+			min_required_dependencies: 1
+			rewards: [{
+				count: 10
+				id: "0739FCA7E627A1BA"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			shape: "irontier"
+			subtitle: "Без него как без рук"
+			tasks: [{
+				id: "678E7C9771DB1827"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5DAB8E87D54F4593"]
+			description: [""]
+			hide_text_until_complete: true
+			id: "6411A217559A374A"
+			invisible: true
+			rewards: [
+				{
+					id: "479495CAF254D7DA"
+					item: "create:empty_schematic"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "50683CD0829A537D"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "none"
+			subtitle: "О! Ты знаешь эту ачивку"
+			tasks: [{
+				advancement: "create:musical_arm"
+				criterion: ""
+				icon: "minecraft:music_disc_pigstep"
+				id: "13E897635CD0866B"
+				title: "Классный трек MP3 скачать"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["72AC6C5ACD595B16"]
+			description: [
+				"               &l&nСделать&r&r трубу"
+				"{@pagebreak}"
+				"   Нужна для соединения жидкостных баков между собой или с водоёмом."
+			]
+			hide_until_deps_complete: true
+			id: "646A4283988F4F37"
+			rewards: [{
+				count: 3
+				id: "301A3C161943F19A"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "6A01AC10BD224CC5"
+				item: "create:fluid_pipe"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["646A4283988F4F37"]
+			description: [
+				"               &n&lСделать&r&r помпу"
+				"{@pagebreak}"
+				"   Нужна для перегонки жидкости. Помпа взаимодействует &cмаксимум&r в радиусе &916 блоков&r (15 в одну и 15 в другую, между ними - помпа). "
+				"   Стрелка на помпе показывает направление перекачки, и &cскорость вращения не влияет&r на дистанцию работы. "
+				"   Для изменения направления перекачки нужно &6ключом нажать по помпе&r."
+			]
+			id: "6B434D2DB036B6BD"
+			rewards: [{
+				count: 5
+				id: "2FFF58457EBA96F8"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "3CE1D4328871FBF8"
+				item: "create:mechanical_pump"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["72AC6C5ACD595B16"]
+			description: [
+				"       &n&lЗапустить&r&r паровой двигатель"
+				"{@pagebreak}"
+				"   Для работы парового двигателя нужно:"
+				"&61) Котёл (min 2х2х1)&r "
+				"&62) Паровые двигатели (min 1)&r"
+				"&63) Источник воды (min 3x1)&r"
+				""
+				"{@pagebreak}"
+				"   При &cсоблюдении всех условий&r, паровой двигатель будет выдавать скорость &264 об/мин&r. И много нагрузки и &2ен&r. "
+			]
+			hide_until_deps_complete: true
+			id: "5D17DB448129B10A"
+			rewards: [
+				{
+					count: 10
+					id: "391E63F6CCD36DA3"
+					item: "createdeco:gold_coin"
+					type: "item"
+				}
+				{
+					id: "1A2937C75C425CCB"
+					item: "createdeco:industrial_iron_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "create:steam_engine"
+				criterion: ""
+				icon: "create:steam_engine"
+				id: "4CA3D1DD8642D420"
+				title: "паровой двигатель"
+				type: "advancement"
+			}]
+			title: "Паровой двигатель"
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"646A4283988F4F37"
+				"6B434D2DB036B6BD"
+				"5DAB8E87D54F4593"
+				"7A1D1AB99D15AB1D"
+				"38B52F37C774BFF8"
+				"43F1669614F3F815"
+			]
+			description: ["         &n&lПолучить&r прочный лист"]
+			hide_dependency_lines: true
+			id: "29936B0B02DF93D2"
+			rewards: [{
+				id: "7E765C6F5A1F039C"
+				item: "minecraft:ancient_debris"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "023FC96003267079"
+				item: "create:sturdy_sheet"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.79d
+		}
+		{
+			dependencies: ["29936B0B02DF93D2"]
+			description: [
+				" &n&lПолучить&r&r железнодорожный корпус"
+				"{@pagebreak}"
+				"   Из него получаются колёса для поездов"
+			]
+			id: "406217AF295DABE5"
+			rewards: [{
+				id: "713CC2BC1F88E760"
+				item: "minecraft:ancient_debris"
+				type: "item"
+			}]
+			shape: "diamondtier"
+			tasks: [{
+				id: "17E6A0B88BD07293"
+				item: "create:railway_casing"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["29936B0B02DF93D2"]
+			description: ["&n&lПолучить&r&r 80 железнодорожных путей"]
+			id: "51B88F1667F4FB6F"
+			rewards: [
+				{
+					id: "7D96653118132124"
+					item: "createdeco:decal_up"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "5F73680E32E7776B"
+					item: "minecraft:stone"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				count: 80L
+				id: "4CDAA4D0AB703157"
+				item: "create:track"
+				type: "item"
+			}]
+			title: "Железнодорожные пути"
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["22914A28F6F2A094"]
+			description: [
+				"       Собрать свой первый поезд "
+				"{@pagebreak}"
+				"   Смотря на рельсы и держа в руке станцию, нажми на рельсы и поставь станцию рядом. Стрелка покажет направление поезда."
+			]
+			id: "3B66B38190DB82FC"
+			rewards: [{
+				count: 3
+				id: "647035F3F7B33D5C"
+				item: "create:schedule"
+				type: "item"
+			}]
+			shape: "netheritetier"
+			subtitle: "чу чух чу чух чу чух"
+			tasks: [{
+				advancement: "create:train"
+				criterion: ""
+				id: "6CBD2C906AC5CAD4"
+				type: "advancement"
+			}]
+			title: "ПАРОВОЗИК ТОМАС"
+			x: 12.0d
+			y: -1.79d
+		}
+		{
+			description: [
+				"          &l&nПолучить&r слиток меди&r"
+				"{@pagebreak}"
+				"   Нужна, конечно, везде: и патроны, и трубы, и просто чтобы было."
+			]
+			hide_until_deps_complete: true
+			id: "3FB87FF3DFFDE6B8"
+			rewards: [{
+				count: 2
+				id: "0D4BFB30C222A30D"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				id: "05B5D06D4CDCD048"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			title: "Может, сдадим?"
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["72AC6C5ACD595B16"]
+			description: [
+				"        &n&lСделать&r&r жидкостный бак"
+				"{@pagebreak}"
+				"   Хранилище для жидкостей. Объём зависит от количества поставленных рядом жидкостных баков. "
+				"   &a1х1, 2х2, 3х3&r и высотой &cмаксимум 32&r."
+			]
+			hide_until_deps_complete: true
+			id: "38B52F37C774BFF8"
+			rewards: [{
+				id: "6060269A8F358488"
+				item: "minecraft:water_bucket"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "3DB31004356C3AC8"
+				item: "create:fluid_tank"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["51B88F1667F4FB6F"]
+			id: "0A9684EDBC3CF432"
+			invisible: true
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "53C40A3BC4E9873B"
+					item: {
+						Count: 1
+						id: "minecraft:written_book"
+						tag: {
+							author: "Mamont.50"
+							display: {
+								Name: "{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFFFFF\",\"text\":\"Транссибирская магистраль\"}"
+							}
+							filtered_title: "Транспибирская"
+							pages: [
+								"{\"text\":\"Транссибирская железнодорожная магистраль (Транссиб), Великий Сибирский Путь (историческое название) — железная дорога между Челябинском и Владивостоком, соединяющая европейскую часть России с крупнейшими\"}"
+								"{\"text\":\"восточносибирскими и дальневосточными промышленными городами. Построена в 1891—1916 годы. Длина магистрали по окончании строительства, без учёта КВЖД, составляла около 7 тыс.км. Самая длинная в России и в мире железная дорога. Высшая точка\"}"
+								"{\"text\":\"пути: Яблоновый перевал (1019 м над уровнем моря). В 2002 году завершена полная электрификация.\\n\\nРезультатом строительства Транссибирской магистрали стала возникшая к 1905 году возможность впервые в истории\"}"
+								"{\"text\":\"Евразии следовать поездом без использования паромных переправ от берегов Атлантического океана (из Западной Европы) до берегов Тихого океана (до Владивостока). Транссиб соединяет Европейскую часть, Урал, Сибирь и Дальний Восток\"}"
+								"{\"text\":\"Восток России, российские западные, северные и южные порты, а также железнодорожные выходы в Европу, с одной стороны, с тихоокеанскими портами и железнодорожными выходами в Азию.\"}"
+							]
+							resolved: 1b
+							title: "Транспибирская"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 128
+					id: "43A930F4C382ABE1"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "04A4282EE6CBD15C"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+			]
+			shape: "none"
+			tasks: [{
+				count: 999L
+				id: "54BC381BB423D885"
+				item: "create:track"
+				type: "item"
+			}]
+			title: "Транссибирская магистраль"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5F57E35496421472"]
+			id: "106CF7033A6EEF32"
+			invisible: true
+			rewards: [{
+				count: 5
+				id: "3BC4E5E3A0FD89C4"
+				item: "minecraft:potato"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "147C4DF97A7A54D1"
+				item: {
+					Count: 1
+					id: "create:potato_cannon"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["646A4283988F4F37"]
+			hide_text_until_complete: true
+			icon_scale: 1.4d
+			id: "5C6A835A3EBFD02E"
+			invisible: true
+			rewards: [{
+				count: 2
+				id: "14A05BCC06FD34DF"
+				item: "createdeco:brass_coin"
+				type: "item"
+			}]
+			shape: "none"
+			subtitle: "Подглядовать нехорошо!"
+			tasks: [{
+				advancement: "create:glass_pipe"
+				criterion: ""
+				icon: "create:fluid_pipe"
+				id: "6F82DB80224CA1D3"
+				title: "шпионишь?"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["33D80D49B670DD72"]
+			description: [
+				"&n&lСделать&r редстоуновый передатчик сигнала"
+				"{@pagebreak}"
+				"У него есть два принципа работы:"
+				"1) Отдаёт редсигнал (на антенне &cне будет круга&r)"
+				"2) Принимает сигнал (на антенне &cпоявится круг&r)"
+				"Переключить режим &bключ+ПКМ&r или &bShift+ПКМ&r"
+				"   Как поставить частоту: на передатчике есть &6два отсека&r. На них размещаешь &dлюбые&r предметы. Это и будет частота данного передатчика."
+				"(если частота &cна отдающем и принимающем передатчике разная, то сигнал &4не дойдёт&r)."
+			]
+			icon_scale: 1.6d
+			id: "5FAED655CB396530"
+			rewards: [{
+				count: 2
+				id: "3E3EEEB80688C065"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			shape: "woodtier"
+			tasks: [{
+				id: "2F3271F869700716"
+				item: "create:redstone_link"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5FAED655CB396530"]
+			description: [
+				"&n&lСделать и использовать&r контроллер связей"
+				"{@pagebreak}"
+				"   Как работает:"
+				" На редстоуновый передатчик сигнала (который в состоянии приёма сигнала) и в контроллер ставишь одинаковую частоту."
+				"  &aПервый слот - W"
+				"  &aВторой слот - S"
+				"  &aТретий слот - A&r"
+				"  &aЧетвёртый слот - D"
+				"  &aПятый слот - Shift (или то, на что приседаешь)"
+				"  &aШестой слот - Space"
+			]
+			icon_scale: 1.6d
+			id: "13D296B8C4937804"
+			rewards: [{
+				count: 2
+				id: "17FFE1E0B1CD1EB5"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			shape: "woodtier"
+			subtitle: "Можно хоть с диванна"
+			tasks: [{
+				advancement: "create:linked_controller"
+				criterion: ""
+				id: "6E86CC0429C5DE8C"
+				title: "Контроллер связей"
+				type: "advancement"
+			}]
+			title: "Беспроводное управление"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["678EF3B6A0F150A8"]
+			description: [
+				"&n&lСделать&r регулятор скорости вращения"
+				"{@pagebreak}"
+				"              Как он работает:"
+				"На него сверху ставишь большую шестерню. Дальше есть два варианта: 1) Обороты подаёшь к &4регулятору&r и скорость будет расти на &2шестерне&r. 2) Обороты подаёшь к &4шестерне&r и скорость будет расти на &2регуляторе&r."
+			]
+			id: "43F1669614F3F815"
+			rewards: [
+				{
+					count: 2
+					id: "1C63FE3518C7CCD9"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					id: "2FF0038874242B60"
+					item: "create:shaft"
+					type: "item"
+				}
+			]
+			shape: "woodtier"
+			tasks: [{
+				id: "1E1B33DFF9F6F9CE"
+				item: "create:rotation_speed_controller"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.7d
+		}
+		{
+			dependencies: ["3FB87FF3DFFDE6B8"]
+			icon_scale: 1.1d
+			id: "4C1BCF528744E75A"
+			invisible: true
+			rewards: [
+				{
+					count: 3
+					id: "2DCD080E8D93C4CE"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "26AAD0D55B9AC370"
+					item: "spelunkers_charm:old_miners_bundle"
+					type: "item"
+				}
+			]
+			shape: "none"
+			tasks: [{
+				id: "38DB2B72058AE098"
+				item: "minecraft:copper_block"
+				type: "item"
+			}]
+			title: "Ну точно надо!"
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"51B88F1667F4FB6F"
+				"406217AF295DABE5"
+			]
+			description: [
+				"      &l&nСделать&r контроллер поезда"
+				"{@pagebreak}"
+				"   Нужен для &aуправления поездом&r, без него не поедет."
+				" И ещё сидушку перед ним поставь, чтобы не слететь во время езды."
+			]
+			id: "22914A28F6F2A094"
+			rewards: [
+				{
+					count: 2
+					id: "7BEF29A0052CCEC0"
+					item: "createdeco:netherite_nugget"
+					type: "item"
+				}
+				{
+					id: "4B0F1646E6F7096F"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			shape: "diamondtier"
+			tasks: [{
+				id: "1ED677ACF704EED7"
+				item: "create:controls"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.79d
+		}
+		{
+			dependencies: ["05F3A38D23DEE102"]
+			description: [
+				"&l&nСделать&r подшипник ветряной мельницы.&r"
+				"{@pagebreak}"
+				"   Этот подшипник нужен &4только&r для ветряной мельницы."
+			]
+			id: "55173A35515F1E02"
+			rewards: [{
+				id: "70579D3F1CC487C5"
+				item: "create:turntable"
+				type: "item"
+			}]
+			tasks: [{
+				id: "42B8E5FA6EB927DD"
+				item: "create:windmill_bearing"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["339F63A5A101C643"]
+			description: [
+				"&l&nПолучить&r горизонтальную коробку передач&r"
+				"{@pagebreak}"
+				"   Позволяет &9поворачивать&r вал &9горизонтально&r на &190°&r и &aменяет направление вращения&r по прямому направлению "
+			]
+			id: "44A953309EEE8EE5"
+			rewards: [{
+				count: 2
+				id: "7540A02B414923DB"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			subtitle: "Туда"
+			tasks: [{
+				id: "17EBB6BA91326B5D"
+				item: "create:gearbox"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["339F63A5A101C643"]
+			description: [
+				"&l&nПолучить&r вертикальную коробку передач&r"
+				"{@pagebreak}"
+				"   Позволяет &9поворачивать&r вал &9вертикально&r на &990°&r и &aменяет направление вращения&r по прямому направлению"
+			]
+			id: "3F637BFB55F9E558"
+			rewards: [{
+				count: 2
+				id: "5F3EF694D0A0AF0E"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			subtitle: "Сюда"
+			tasks: [{
+				id: "2A58123107368149"
+				item: "create:vertical_gearbox"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3DBC4EDA68FB0267"]
+			description: [
+				"    &l&nСделать 4&r андезитовых шлюза.&r"
+				"{@pagebreak}"
+				"   Нужны для &3вытаскивания и помещения&r предметов из хранилищ."
+				""
+				"   &4Стрелка&r показывает режим, &4брать/выдавать&r. Поменять можно нажатием ПКМ с &aключом&r в руке. "
+			]
+			id: "6B1D531D72534856"
+			rewards: [{
+				id: "265067D26A472062"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				count: 4L
+				id: "2B6531994CFE18F1"
+				item: "create:andesite_funnel"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "4 андезитовых шлюза"
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["79634B00C2D8573A"]
+			description: [
+				"     &l&nСделать 4&r латунных шлюза.&r"
+				"{@pagebreak}"
+				"   Нужны для &3вытаскивания и помещения&r предметов из хранилищ."
+				""
+				"   &4Стрелка&r показывает режим, &4брать/выдавать&r. Поменять можно нажатием ПКМ с &aключом&r в руке. "
+				"{@pagebreak}"
+				"   В отличие от андезитового, у латунного есть &eфильтр&r. Через него можно &9регулировать передвижение предметов по складу или ферме&r. Также можно в фильтре &6установить количество предметов, которые выйдут за 1 операцию&r."
+			]
+			id: "0C9026DF6242D637"
+			rewards: [{
+				id: "68924D2600E3324E"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				count: 4L
+				id: "316035BAB1CF16DE"
+				item: "create:brass_funnel"
+				type: "item"
+			}]
+			title: "4 латунных шлюза"
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3DBC4EDA68FB0267"]
+			description: [
+				"   &l&nСделать&r 4 андезитовых туннеля&r"
+				"{@pagebreak}"
+				"   Если сбоку туннеля &2будет дополнительная лента&r или будет находиться шлюз, то он будет отделять по 1 предмету на &2отходящую ленту&r с каждой проходящей стопки предметов по &eглавной ленте&r."
+				"Также можно помещать на &eглавную ленту&r предметы через &2дополнительную ленту&r."
+			]
+			id: "778C27AB0F1DF163"
+			rewards: [{
+				id: "572BD5D39BE7542B"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			shape: "irontier"
+			tasks: [{
+				count: 4L
+				id: "4DCE67A5D01991C4"
+				item: "create:andesite_tunnel"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "4 андезитовых туннеля"
+			x: -6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["79634B00C2D8573A"]
+			description: [
+				"    &l&nСделать&r 4 латунных туннеля&r"
+				"{@pagebreak}"
+				""
+				"   Если сбоку туннеля &2будет дополнительная лента&r или будет находиться шлюз, то он будет отделять по 1 предмету на &2отходящую ленту&r с каждой проходящей стопки предметов по &eглавной ленте&r."
+				"Также можно помещать на &eглавную ленту&r предметы через &2дополнительную ленту&r."
+				"{@pagebreak}"
+				"   В отличие от андезитового, у латунного есть &eфильтр&r. Через него можно &9регулировать передвижение предметов по складу или ферме&r."
+			]
+			id: "19B2FFAC609DD086"
+			rewards: [{
+				id: "0679B6FBC23A1106"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			shape: "goldtier"
+			tasks: [{
+				id: "0DB322270C52839A"
+				item: "create:brass_tunnel"
+				type: "item"
+			}]
+			title: "4 латунных туннеля"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72AC6C5ACD595B16"]
+			description: [
+				"        &n&lПолучить&r&r торт всполоха"
+				"{@pagebreak}"
+				"   Нужен для &bперегрева&r горелки всполоха"
+			]
+			hide_until_deps_complete: true
+			id: "1299FBD9D6FA1675"
+			rewards: [
+				{
+					id: "19430BD5D6BD089E"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "08FB77DCAF272CD4"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			shape: "goldtier"
+			subtitle: "Он не вкусный, я пробовал "
+			tasks: [{
+				id: "76AE2848C72A212B"
+				item: "create:blaze_cake"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.7999999999999998d
+		}
+		{
+			dependencies: ["6A2D90665C12D40E"]
+			description: [
+				"Материал для создания таких предметов, как:"
+				""
+				"&eПередатчик информации"
+				"&eСкладской передатчик"
+				"&eРедстоуновый передатчик сигнала&r"
+			]
+			id: "33D80D49B670DD72"
+			rewards: [{
+				id: "0F27A4BC9A7FCBE6"
+				item: "brewinandchewin:vodka"
+				type: "item"
+			}]
+			tasks: [{
+				id: "048A762F544E100C"
+				item: "create:transmitter"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["370242451ABF6AFA"]
+			description: [
+				"      &n&lСделать&r&r цепной конвейер"
+				"{@pagebreak}"
+				"   Подай на &e1&r конвейер вращательную энергию, и, связав его со вторым через цепь &9(максимум на 1 конвейер до 4 подключаемых)&r, можно передавать энергию, не тяня валы к точке."
+				"   От конвейера можно подсоединить энергию снизу или сверху выхода."
+			]
+			id: "07612E1CCC068929"
+			rewards: [{
+				count: 3
+				id: "126F3D4EA19E15F4"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			subtitle: "Можно и покататься"
+			tasks: [{
+				id: "48A54EA2AF7986F4"
+				item: "create:chain_conveyor"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3DBC4EDA68FB0267"]
+			description: [
+				"                &l&nСделать&r&r чашу"
+				"{@pagebreak}"
+				"   Используется в сочетании с &7механическим прессом&r, &3миксером&r, &eгорелкой всполоха&r или &9автоматическим активатором&r."
+				"{@pagebreak}"
+				"   Ингредиенты можно закидывать &dвручную,&r подавать через &aшлюзы&r, &4желоба&r или &6механической рукой&r. Также можно и вынимать предметы из неё."
+				"{@pagebreak}"
+				"   Для &4извлечения&r предметов с помощью &aшлюзов&r и &6механических рук&r их может быть &dмного&r, а при использовании &bдепо&r, &bжелобов&r или &bконвейера&r возможен &4только 1 выход&r."
+			]
+			id: "41D6617AC4ABAE3C"
+			rewards: [{
+				count: 8
+				id: "3B2605CBCECE9D98"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			subtitle: "Основная емкость для большинства автоматических процессов."
+			tasks: [{
+				id: "6838EC8FE8D86053"
+				item: "create:basin"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["72AC6C5ACD595B16"]
+			description: [
+				"             &n&lСделать&r&r дозатор"
+				"{@pagebreak}"
+				"  Используется для наполнения предметов, лежащих только на &aдепо.&r Наполнять дозатор можно только из &6жидкостного бака через помпу&r."
+			]
+			hide_until_deps_complete: true
+			id: "3A92A75229205FB5"
+			rewards: [{
+				count: 10
+				id: "60C9B48233D3383C"
+				item: "createdeco:copper_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "662C2A5E7E614033"
+				item: "create:spout"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["41D6617AC4ABAE3C"]
+			description: [
+				"      &n&lСделать&r&r крышку для плавки "
+				"{@pagebreak}"
+				"   Используется &4только&r вместе с &4чашей&r и нужна для &cплавки&r различных металлов до расплавленного состояния "
+			]
+			id: "3F7D41E242BB1C21"
+			rewards: [{
+				count: 6
+				id: "1341D26D821A3287"
+				item: "createdeco:iron_coin"
+				type: "item"
+			}]
+			subtitle: "К сожалению супа с ней не сваришь"
+			tasks: [{
+				id: "2EB704AFDD179FD0"
+				item: "createbigcannons:basin_foundry_lid"
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: -7.5d
+			y: -4.0d
+		}
+	]
+	title: "Основы"
+}

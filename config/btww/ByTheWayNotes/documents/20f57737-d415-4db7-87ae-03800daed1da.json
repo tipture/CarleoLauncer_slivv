@@ -1,0 +1,307 @@
+{
+  "id": "20f57737-d415-4db7-87ae-03800daed1da",
+  "type": "BOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1788829724691,
+  "updatedAt": 1788830230782,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Чтож, я решил писатьсвой дневник. Да, \nдошёл до такого. \nНу, бывает чё...\n\nСегодня я решил \nпойти. \nСпросите куда? Да \nопять искать что-нибудь стоящее.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Брэдфорд, как всегдане хочет никуда \nидти, МакМиллан \nболеет.\nПришёл я уже поздно,бляха. Алёна, наша \nновенькая, как \nвсегда грустная.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Хотя времени прошлоуже достаточно \nмного, но она всё \nравно плачет. Не \nзнаю, как так можно...\n\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Чтож, новый день. \nЩас буду чистить \nзубы и срать. Позже с Томасом сгоняем в город. \nЛадно, в город мы несходили.. мне уже \nсил не хватило.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Зато Фиона нас \nнакормила своими \nвкусностями.\nПрям как Анжелика...\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Прошло уже не знаю сколько времени, как я не писал этот \nдневник. Не знаю, \nнаскучило, чтоли.\n\nСегодня мы с Капитаном МакМилланом пойдём в путь довольнодалёкий",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "где-то на неделю. \nТак что, дневник, \nувидимся с тобой \nчерез неделю.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Спасибо за всё, брат.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Я закопал твоё \nоружие рядом с \nпалаткой Сидорова!",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Well, I’ve decided to \nwrite my diary. Yes, \nI’ve come to that. \nWell, it happens...\nToday I decided \nto go. Ask where? \nYes, again, to look forsomething worthwhile.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Bradford, as always, doesn’t want to go \nanywhere, and \nMcMillan is sick.\nI got here late, damn \nit. \nAlena, our new girl, is as sad as ever.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Although quite a lot \nof time has passed, \nshe’s still crying. \nI don’t know how \nthat’s possible…",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Well, it’s a new day. \nI’m going to brush \nmy teeth and take a \nshit. Later, Thomas \nand I are going to \nhead into the city. \nOkay, we didn’t go intothe city… I just didn’thave the strength \nanymore...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "But Fiona fed us with her delicious treats.\nJust like Angelica...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I don’t know how muchtime has passed sinceI last wrote in this \ndiary. I don’t know, \nmaybe I got bored or something.\nToday, Captain \nMcMillan and I are \ngoing on a rather \nlong journey",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "for about a week. \nSo, diary, \nwe’ll see each other \nin a week.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Thank you for \neverything, brother.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I buried your \nweapon next to \nSidorov’s tent!",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

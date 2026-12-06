@@ -1,0 +1,187 @@
+{
+  "id": "6fc3e621-4d5a-42c0-870f-df25f9b2868b",
+  "type": "NOTEBOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1788051565798,
+  "updatedAt": 1788051865416,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "День 1\nЯ сделал это. Забрался. Теперь я на высоте тридцати метров над адом. Вся местность как на \nладони. Здесь я в \nбезопасности.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "День 14\nВнизу, у опор, сегодня \nтёрлась стая заражён\nных. Они реагируют на \nлюбой шум, поэтому я \nдаже дышать стараюсь тише ветра. С едой \nплохо консерв осталосьна пару дней. Придется спускаться. Очень не \nхочется. Я вижу их тени внизу...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "День 18\nЕле вернулся. Руки \nтрясутся так, что едва держу ручку.\nВылазка прошла паршиво.В магазине было темно. Я не заметил одного за прилавком.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Он кинулся на меня, но яотбился, пристрелил емубашку, но он успел меня как-то царапнуть...\n\nПлечо горит огнём. Перевязал бинтом. Надеюсь, пронесёт.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "День 19\nНе пронесло.\nРана потемнела, от неё по венам ползут черныенити. Жар такой, что \nплавятся мозги. Я знаю этот симптом. Видел егоу других.\n\nСмешно: у меня полная \nсумка еды, а кусок в \nгорло не лезет.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "День 20\nНочью снился старый \nмир. Шум метро, запах \nкофе, люди, уткнувшиесяв телефоны. Проснулся \nот сильной слабости. \nСил нет. Встать не могу.Я просто усну здесь,\nвысоко над землей.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "День...\nХолодно.\nТемнеет.\nКонец связи.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Day 1\nI did it. I’ve made it. Now \nI’m thirty meters above \nhell. The whole area is in plain sight. I’m safe here.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Day 14\nDown below, near the supports, a pack of infectedones was hanging aroundtoday. They react to any noise, so I’m trying to \nbreathe as quietly as thewind. The food situation isbad I only have a coupleof days’ worth of cannedfood left. I’ll have to go down. I really don’t want to.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I can see their shadows down there...\nDay 18\nI barely made it back. My hands are shaking so \nmuch that I can barely \nhold the pen.\nThe outing went badly. \nIt was dark in the store. I didn’t notice one \nperson behind the \ncounter.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "He rushed at me, but I \nfought back, shot him in \nthe chest, but he \nmanaged to scratch me \nsomehow...\n\nMy shoulder is on fire. \nI bandaged it. I hope it’s nothing serious.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Day 19\nIt didn’t work out.\nThe wound has darkened,and black threads are \ncrawling along my veins. \nThe fever is so intense \nthat my brain is melting. \nI know this symptom. I’ve seen it in others.\n\nIt’s funny: I have a full \nbag of food, but I can’t \neat a single bite. ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Day 20\nAt night, the old world \ncame to me in a dream. \nThe noise of the subway, the smell of coffee, \npeople with their faces \nburied in their phones. \nWoke up from severe \nweakness. I have no \nstrength. I can’t get up. \nI’ll just fall asleep here,\nhigh above the ground.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Day...\nIt’s cold.\nIt’s getting dark.\n...",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

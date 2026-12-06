@@ -1,0 +1,39 @@
+
+["Sling Delays (in Ticks)"]
+	#Tier 1 Draw Time
+	#Range: 0 ~ 100
+	tier1_draw = 20
+	#Tier 1 Store Time
+	#Range: 0 ~ 100
+	tier1_store = 14
+	#Tier 1 Swap Time
+	#Range: 0 ~ 100
+	tier1_swap = 18
+	#Tier 2 Draw Time
+	#Range: 0 ~ 100
+	tier2_draw = 12
+	#Tier 2 Store Time
+	#Range: 0 ~ 100
+	tier2_store = 7
+	#Tier 2 Swap Time
+	#Range: 0 ~ 100
+	tier2_swap = 12
+	#Tier 3 Draw Time
+	#Range: 0 ~ 100
+	tier3_draw = 9
+	#Tier 3 Store Time
+	#Range: 0 ~ 100
+	tier3_store = 5
+	#Tier 3 Swap Time
+	#Range: 0 ~ 100
+	tier3_swap = 6
+	#Tier 4 Draw Time
+	#Range: 0 ~ 100
+	tier4_draw = 0
+	#Tier 4 Store Time
+	#Range: 0 ~ 100
+	tier4_store = 0
+	#Tier 4 Swap Time
+	#Range: 0 ~ 100
+	tier4_swap = 0
+

@@ -1,0 +1,677 @@
+{
+    "TransformHasDisplay": 0b,
+    "TransformHasAdvanced": 0b,
+    "AttackInvisible": 1b,
+    "Weapons": [
+        {
+            "Slot": 0b,
+            "id": "minecraft:writable_book",
+            "tag": {
+                "display": {
+                    "Name": "{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFFFFF\",\"text\":\"Прости..\"}"
+                }
+            },
+            "Count": 1b
+        }
+    ],
+    "AbsorptionAmount": 0.0f,
+    "IsStatue": 0b,
+    "SpawnCycle": 3,
+    "Accuracy": 60,
+    "MovingPatern": 1,
+    "HideBodyWhenKilled": 1b,
+    "RoleOptions": [
+        {
+            "Value": "Что случилось?",
+            "Slot": 1
+        }
+    ],
+    "ReturnToStart": 0b,
+    "NPCDialogOptions": [
+    ],
+    "FactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "ActiveRange": 32,
+    "Resistances": {
+        "Knockback": 1.4084507f,
+        "Explosion": 1.0633802f,
+        "Melee": 1.5f,
+        "Arrow": 1.6971831f
+    },
+    "CloakTexture": "",
+    "ForgeCaps": {
+        "curios:inventory": {
+            "Curios": [
+            ]
+        },
+        "tacz:synced_entity_data": [
+        ],
+        "brewinandchewin:tipsy_numbed_hearts": {
+            "numbed_health": 0.0f,
+            "ticks_until_damage": 0
+        },
+        "hordes:hordespawn": "",
+        "brewinandchewin:raging": {
+            "stacks": 0,
+            "ticks_until_reset": 0
+        }
+    },
+    "HandDropChances": [
+        0.085f,
+        0.085f
+    ],
+    "OverlayGlowing": 1b,
+    "treechop:chopSettings": {
+        "sneakBehavior": "INVERT_CHOPPING",
+        "chopInCreativeMode": 0b,
+        "treesMustHaveLeaves": 1b,
+        "fellingEnabled": 1b,
+        "isSynced": 0b,
+        "choppingEnabled": 1b
+    },
+    "pSize": 15,
+    "BossColor": 0,
+    "BossBar": 0b,
+    "MovingState": 0,
+    "MovingPause": 1b,
+    "FireRate": 1,
+    "OnAttack": 0,
+    "pArea": 0,
+    "GroundSound": "tacz:target_block_hit",
+    "pRender3D": 1b,
+    "ArmorItems": [
+        {
+        },
+        {
+        },
+        {
+        },
+        {
+        }
+    ],
+    "Scripts": [
+    ],
+    "FiringSound": "customnpcs:m4a1_shoot",
+    "ShowName": 1,
+    "LinkedNpcName": "",
+    "LootMode": 0,
+    "Armor": [
+        {
+            "Slot": 0b,
+            "ForgeCaps": {
+                "cold_sweat:item_insulation": {
+                    "insulation": [
+                    ]
+                }
+            },
+            "id": "immersive_weathering:flower_crown",
+            "tag": {
+                "Autoreforge": 1b,
+                "Damage": 0
+            },
+            "Count": 1b
+        }
+    ],
+    "CanSprint": 0b,
+    "ForgeData": {
+        "enhancedai:follow_ranges_processed": 1b,
+        "enhancedai": {
+            "targeting": {
+                "follow_ranges_processed": 1b,
+                "alert_range": 32
+            },
+            "spawning": {
+            },
+            "leaders": {
+            },
+            "actual_blindness": {
+            },
+            "random_stroll": {
+                "random_stroll_chance_multiplier": 0.65d
+            }
+        },
+        "insanelib": {
+            "tags": {
+                "block_light": 11,
+                "sky_light": 15
+            }
+        },
+        "cnpcmarkdata": {
+            "marks": [
+            ]
+        },
+        "enhancedai:sprint": 0b,
+        "insanelib:spawn_type": 3b
+    },
+    "ReactsToFire": 0b,
+    "NpcInteractNPCLines": {
+        "Lines": [
+        ]
+    },
+    "SkinUrl": "",
+    "PotionEffect": 0,
+    "RoleDialog": "(плачет)",
+    "IgnoreCobweb": 0b,
+    "ModRev": 18,
+    "KilledTime": 0L,
+    "TransformHasRole": 0b,
+    "DropChance": [
+        {
+            "Integer": 45.0f,
+            "Slot": 0
+        },
+        {
+            "Integer": 20.0f,
+            "Slot": 1
+        },
+        {
+            "Integer": 5.0f,
+            "Slot": 2
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 3
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 4
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 5
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 6
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 7
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 8
+        }
+    ],
+    "MoveSpeed": 7,
+    "NpcAttackLines": {
+        "Lines": [
+        ]
+    },
+    "Fire": -1s,
+    "CombatRegen": 0,
+    "WalkingRange": 10,
+    "PositionOffsetZ": 5.0f,
+    "DeathTime": 0s,
+    "CanDrown": 1b,
+    "pStick": 0b,
+    "pDamage": 5,
+    "Orientation": 0,
+    "StandingState": 0,
+    "HitSound": "bloodbits:blood",
+    "Carapace": 0b,
+    "pEffect": 0,
+    "AggroRange": 5,
+    "OnGround": 1b,
+    "MaxFiringRange": 45,
+    "pPhysics": 0b,
+    "TransformHasJob": 0b,
+    "CanLeap": 0b,
+    "Attributes": [
+        {
+            "Name": "minecraft:generic.movement_speed",
+            "Modifiers": [
+                {
+                    "Amount": 1.0880001783370972E-4d,
+                    "UUID": [I;2088655917,514868042,-2054210888,525501228],
+                    "Name": "im_modifier",
+                    "Operation": 0
+                },
+                {
+                    "Amount": -0.05d,
+                    "UUID": [I;244402426,-2067247350,-2065724591,1612534030],
+                    "Name": "Maximum random speed decrease",
+                    "Operation": 1
+                }
+            ],
+            "Base": 0.3499999940395355d
+        },
+        {
+            "Name": "minecraft:generic.knockback_resistance",
+            "Modifiers": [
+                {
+                    "Amount": 2.720000445842743E-4d,
+                    "UUID": [I;2088655917,514868042,-2054210888,525501228],
+                    "Name": "im_modifier",
+                    "Operation": 0
+                }
+            ],
+            "Base": 0.0d
+        },
+        {
+            "Name": "minecraft:generic.attack_knockback",
+            "Base": 0.0d
+        },
+        {
+            "Name": "puffish_attributes:ranged_resistance_shred",
+            "Base": 0.0d
+        },
+        {
+            "Name": "minecraft:generic.max_health",
+            "Modifiers": [
+                {
+                    "Amount": 1.5d,
+                    "UUID": [I;2088655917,514868042,-2054210888,525501228],
+                    "Name": "im_modifier",
+                    "Operation": 0
+                },
+                {
+                    "Amount": 0.79d,
+                    "UUID": [I;820060300,-301513841,-1706973262,626731587],
+                    "Name": "Maximum random health increase",
+                    "Operation": 1
+                }
+            ],
+            "Base": 40.0d
+        },
+        {
+            "Name": "forge:entity_reach",
+            "Base": 0.8282856485126004d
+        },
+        {
+            "Name": "minecraft:generic.attack_damage",
+            "Modifiers": [
+                {
+                    "Amount": 0.40000326556563376d,
+                    "UUID": [I;2088655917,514868042,-2054210888,525501228],
+                    "Name": "im_modifier",
+                    "Operation": 0
+                },
+                {
+                    "Amount": 0.19d,
+                    "UUID": [I;-1726603188,921387364,-1981209425,892917166],
+                    "Name": "Maximum random damage increase",
+                    "Operation": 1
+                }
+            ],
+            "Base": 5.0d
+        },
+        {
+            "Name": "tacz:tacz.bullet_resistance",
+            "Base": 0.0d
+        },
+        {
+            "Name": "forge:step_height_addition",
+            "Base": 0.0d
+        },
+        {
+            "Name": "puffish_attributes:ranged_damage",
+            "Base": 0.0d
+        },
+        {
+            "Name": "forge:swim_speed",
+            "Base": 11.199999809265137d
+        },
+        {
+            "Name": "puffish_attributes:life_steal",
+            "Base": 0.0d
+        },
+        {
+            "Name": "puffish_attributes:toughness_shred",
+            "Base": 0.0d
+        },
+        {
+            "Name": "puffish_attributes:healing",
+            "Base": 0.0d
+        },
+        {
+            "Name": "minecraft:generic.follow_range",
+            "Modifiers": [
+                {
+                    "Amount": -0.04220922608449449d,
+                    "UUID": [I;1084528332,1007700841,-1285808924,-1035023186],
+                    "Name": "Random spawn bonus",
+                    "Operation": 1
+                }
+            ],
+            "Base": 32.0d
+        },
+        {
+            "Name": "minecraft:generic.armor",
+            "Base": 0.0d
+        },
+        {
+            "Name": "puffish_attributes:armor_shred",
+            "Base": 0.0d
+        },
+        {
+            "Name": "forge:entity_gravity",
+            "Base": 0.08d
+        },
+        {
+            "Name": "minecraft:generic.armor_toughness",
+            "Base": 0.0d
+        },
+        {
+            "Name": "forge:block_reach",
+            "Base": 4.5d
+        },
+        {
+            "Name": "puffish_attributes:resistance_shred",
+            "Base": 0.0d
+        },
+        {
+            "Name": "puffish_attributes:stealth",
+            "Base": 0.0d
+        },
+        {
+            "Name": "minecraft:generic.flying_speed",
+            "Base": 0.699999988079071d
+        }
+    ],
+    "FactionID": 0,
+    "NpcScenes": {
+        "Scenes": [
+        ]
+    },
+    "Name": "Алёна",
+    "NpcAngrySound": "",
+    "VisibleAvailability": {
+        "AvailabilityScoreboardObjective": "",
+        "AvailabilityDialog3Id": -1,
+        "AvailabilityFaction2Stance": 0,
+        "AvailabilityDialog4": 0,
+        "AvailabilityQuest2": 0,
+        "AvailabilityFaction": 0,
+        "AvailabilityDialog2Id": -1,
+        "AvailabilityQuest3Id": -1,
+        "AvailabilityQuest": 0,
+        "AvailabilityMinPlayerLevel": 0,
+        "AvailabilityQuest4Id": -1,
+        "AvailabilityQuest2Id": -1,
+        "AvailabilityDialog3": 0,
+        "AvailabilityDayTime": 0,
+        "AvailabilityScoreboard2Type": 1,
+        "AvailabilityScoreboard2Objective": "",
+        "AvailabilityDialog": 0,
+        "AvailabilityDialog4Id": -1,
+        "AvailabilityQuestId": -1,
+        "AvailabilityDialogId": -1,
+        "AvailabilityScoreboardType": 1,
+        "AvailabilityDialog2": 0,
+        "AvailabilityQuest3": 0,
+        "AvailabilityQuest4": 0,
+        "AvailabilityFactionId": -1,
+        "AvailabilityFactionStance": 0,
+        "AvailabilityFaction2": 0,
+        "AvailabilityScoreboardValue": 1,
+        "AvailabilityFaction2Id": -1,
+        "AvailabilityScoreboard2Value": 1,
+        "ModRev": 18
+    },
+    "npcInteracting": 1b,
+    "RoleQuestId": -1,
+    "FindShelter": 2,
+    "NpcStepSound": "",
+    "ScriptEnabled": 0b,
+    "HurtByTimestamp": 130304,
+    "AttackStrenght": 5,
+    "MovementType": 0,
+    "HealthRegen": 1,
+    "pXlr8": 1b,
+    "FireIndirect": 0,
+    "CitadelData": {
+    },
+    "InfectionLevel": 0.0f,
+    "Size": 5,
+    "Role": 7,
+    "DoorInteract": 1,
+    "DirectLOS": 1b,
+    "TransformIsActive": 0b,
+    "SkinColor": 16777215,
+    "PositionOffsetX": 5.0f,
+    "NoFallDamage": 1b,
+    "BurstCount": 10,
+    "TransformHasAI": 0b,
+    "AttackRange": 2,
+    "pSpeed": 50,
+    "pTrail": 0,
+    "id": "customnpcs:customnpc",
+    "GuardTargets": [
+        {
+            "Line": "entity.minecraft.husk"
+        },
+        {
+            "Line": "entity.minecraft.pillager"
+        },
+        {
+            "Line": "entity.minecraft.zombie"
+        },
+        {
+            "Line": "entity.minecraft.zombie_horse"
+        },
+        {
+            "Line": "entity.minecraft.zombie_villager"
+        },
+        {
+            "Line": "entity.minecraft.zombified_piglin"
+        },
+        {
+            "Line": "entity.mutantmonsters.mutant_zombie"
+        }
+    ],
+    "Title": "Banana",
+    "pGlows": 0b,
+    "HurtTime": 0s,
+    "AttackSpeed": 20,
+    "FallFlying": 0b,
+    "NpcLines": {
+        "Lines": [
+        ]
+    },
+    "GlowTexture": "",
+    "MountControl": 0b,
+    "MaxExp": 0,
+    "forge:spawn_type": "STRUCTURE",
+    "CanUpdate": 1b,
+    "AimWhileShooting": 1b,
+    "pImpact": 0,
+    "DisablePitch": 0b,
+    "ImmuneToFire": 0b,
+    "ShowLayers": 1b,
+    "LeftHanded": 0b,
+    "minDelay": 30,
+    "MoveState": 0,
+    "NpcInteractLines": {
+        "Lines": [
+            {
+                "Song": "",
+                "Slot": 0,
+                "Line": "Hello @p"
+            }
+        ]
+    },
+    "DefendFaction": 1b,
+    "Invulnerable": 0b,
+    "LineColors": [I;],
+    "NpcJob": 3,
+    "ArmorDropChances": [
+        0.085f,
+        0.085f,
+        0.085f,
+        0.085f
+    ],
+    "InjuryLevel": 100.0f,
+    "NpcIdleSound": "",
+    "NpcInv": [
+        {
+            "Slot": 3b,
+            "id": "minecraft:writable_book",
+            "tag": {
+                "display": {
+                    "Name": "{\"bold\":false,\"italic\":false,\"underlined\":false,\"strikethrough\":false,\"obfuscated\":false,\"color\":\"#FFFFFF\",\"text\":\"Прости..\"}"
+                }
+            },
+            "Count": 1b
+        }
+    ],
+    "AttackOtherFactions": 0b,
+    "pSpin": 1b,
+    "TransformEditingModus": 0b,
+    "pDur": 5,
+    "NpcVisible": 0,
+    "NpcsTimers": [
+    ],
+    "stopAndInteract": 1b,
+    "MovingPos": 0,
+    "KnockBack": 0,
+    "RespawnTime": 0,
+    "OrderedLines": 0b,
+    "ShotCount": 1,
+    "PotionAmp": 0,
+    "maxDelay": 40,
+    "ScriptLanguage": "ECMAScript",
+    "MarkovGeneratorId": 3,
+    "Motion": [
+        0.0d,
+        -0.0784000015258789d,
+        0.0d
+    ],
+    "CanPickUpLoot": 0b,
+    "PotionImmune": 0b,
+    "NpcDeathSound": "minecraft:entity.player.hurt",
+    "PersistenceRequired": 0b,
+    "NpcModelData": {
+        "ExtraData": {
+        },
+        "HeadConfig": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "LastEdited": 1747391432683L,
+        "Legs2Config": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "ArmsConfig": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "MoveAnimation": 16,
+        "ModelType": 0,
+        "BodyConfig": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "NewParts": [
+        ],
+        "EntityName": "customnpcs:customnpcalex",
+        "Animation": 0,
+        "WingMode": 0,
+        "LegsConfig": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "SimpleRender": 0b,
+        "Parts": [
+        ],
+        "DisplayName": "",
+        "CustomSkinUrl": "",
+        "Arms2Config": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        }
+    },
+    "NoLivingAnimation": 0b,
+    "BurnInSun": 0b,
+    "TransformHasStats": 0b,
+    "CreatureType": 0,
+    "PotionDuration": 5,
+    "pEffAmp": 0,
+    "TotalTicksAlive": 2262806L,
+    "Brain": {
+        "memories": {
+        }
+    },
+    "TransformHasInv": 0b,
+    "MinExp": 0,
+    "Rotation": [
+        293.9596f,
+        0.0f
+    ],
+    "Texture": "customnpcs:textures/entity/humanmale/girl3.png",
+    "NpcKilledLines": {
+        "Lines": [
+        ]
+    },
+    "RoleOptionTexts": [
+        {
+            "Value": "Неважно",
+            "Slot": 1
+        },
+        {
+            "Value": "Заражённые прут постоянно, как минимум последние из нас так думают..",
+            "Slot": 2
+        }
+    ],
+    "NpcKillLines": {
+        "Lines": [
+        ]
+    },
+    "DistanceToMelee": 0,
+    "PositionOffsetY": 5.0f,
+    "HandItems": [
+        {
+        },
+        {
+        }
+    ],
+    "Air": 300s,
+    "AvoidsSun": 0b,
+    "AvoidsWater": 0b,
+    "MarkovGender": 0,
+    "NpcHurtSound": "minecraft:entity.player.hurt",
+    "FallDistance": 0.0f,
+    "CanSwim": 1b,
+    "MaxHealth": 40,
+    "BandageLevel": 0.0f,
+    "Health": 74.285f,
+    "UsingSkinUrl": 0b,
+    "PortalCooldown": 0
+}

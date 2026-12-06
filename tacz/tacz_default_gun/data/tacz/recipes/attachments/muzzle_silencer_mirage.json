@@ -1,0 +1,21 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:attachmentparts"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacz:muzzle_silencer_mirage"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

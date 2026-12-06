@@ -1,0 +1,65 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "LeaveItems": 0b,
+    "IgnoreNBT": 0b,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 3b,
+                "id": "createdeco:netherite_coin",
+                "Count": 10b
+            },
+            {
+                "Slot": 4b,
+                "id": "createdeco:gold_coin",
+                "Count": 24b
+            }
+        ]
+    },
+    "CompleterNpc": "Стен",
+    "NextQuestId": -1,
+    "CompleteText": "Спасибо что помог. Как я уже и сказал, вот награда.",
+    "Text": "Принести 128 пороха",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 1772385453990L
+    },
+    "RandomReward": 1b,
+    "Title": " Найти пороха Стену",
+    "IgnoreDamage": 0b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:gunpowder",
+                "Count": 64b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:gunpowder",
+                "Count": 64b
+            }
+        ]
+    },
+    "QuestRepeat": 0,
+    "RewardExp": 50,
+    "ModRev": 18
+}

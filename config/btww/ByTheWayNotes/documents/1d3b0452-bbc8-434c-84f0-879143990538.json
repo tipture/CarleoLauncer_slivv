@@ -1,0 +1,67 @@
+{
+  "id": "1d3b0452-bbc8-434c-84f0-879143990538",
+  "type": "NOTE",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1788373095531,
+  "updatedAt": 1788374005273,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Я виню во всём эту вышку. \nА должен винить себя. Это я \nзаперся здесь, как трус, когдавсё рушилось. \n\nЭто я не смог её уберечь. \nТеперь я сторож собственногоада.\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "С высоты видно всё, всю ту \nпустоту, в которой меня \nбольше нет, а лишь одна эта \nбесконечная расплата.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "I blame this tower for \neverything. \nBut I should blame myself. I’m \nthe one who locked myself awayhere like a coward when \neverything was falling apart. \n\nI’m the one who couldn’t \nprotect her. Now I’m the keeperof my own hell.\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "From up high, you can see \neverything, all that emptiness inwhich I no longer exist, and \nonly this endless reckoning \nremains.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "7daa023f-bdc6-4da7-94b1-55abe0fc5ce5",
+  "type": "NOTEBOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1787961634614,
+  "updatedAt": 1787962147603,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Просто кошмар. С утра \nочередь на кассу чуть \nне до улицы. Люди скупали всё подряд, полки \nопустели за пару часов.А наша фура с \nпродуктами застряла \nгде-то в дороге. \nТак что пополнять было нечем.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Утром в магазине было \nтихо и пусто после \nвчерашнего урагана. \nНароду почти не было.\nИ тут заходит бабушка, я её раньше не видела. Аккуратная такая, в платочке. Она даже не \nстала ничего покупать. ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Остановилась посреди\nзала, оглядела пустые \nполки и говорит: «Никто здесь не умирает в \nсамом деле».\nСказала и посмотрела \nпрямо на меня. Потом \nразвернулась и ушла. \nМы с Лили даже растерялись. Странная встреча.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Вечером наконец-то \nприехала наша фура! \nНо радость была не\nдолгой. Водитель, \nкоторый вышел из \nкабины, был в ужасном \nсостоянии. Весь \nбледный, трясётся, \nкашляет так, будто \nлёгкие сейчас выплюнетЕму явно нужна была \nпомощь. Мы с Лили не \nстали раздумывать,",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "увели его в нашу \nподсобку, дали воды. \nСтало ясно, что без \nврачей не обойтись.\n\nЛили побежала вызыватьскорую, а я осталась с ним присмотреть. Он \nгорел, как печка. Вдруг \nон схватил меня за рукуи прохрипел что-то \nпро то, что на складе \nоткуда он ехал",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "какая-то болезнь, почтиэпидемия. Меня от его \nслов бросило в холод. \nА потом… Потом он \nрезко замолчал. Он перестал кашлять. Просто \nзамер.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "It’s just a nightmare. In \nthe morning, the queue atthe checkout was almost reaching the street. \nPeople were buying everything in sight; the \nshelves emptied out in \njust a couple of hours. \nAnd our truck with the \ngroceries got stuck somewhere along the way. \nSo there was nothing to \nrestock with.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "In the morning, the store was quiet and empty \nafter yesterday’s \nhurricane. There were \nalmost no customers.\nAnd then an old lady walked in I’d never seen her before. She was neat andwore a headscarf. \nShe didn’t even buy anything.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "She stopped in the middleof the hall, looked \naround at the empty \nshelves, and said “No oneactually dies here.” \nShe said it and looked straight at me. Then she \nturned around and left. \nLily and I were even \ntaken aback. It was a \nstrange encounter.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Our truck finally arrived in the evening! But the \njoy was not long. \nThe driver who got out \nof the cab was in terrible\ncondition. He's pale and \nshaking, Coughing as if \nhis lungs were going to \nspit out, he clearly \nneeded help. Lily and I \ndidn't hesitate.,",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "They took him to our \nstorage room and gave \nhim some water. It becameclear that it was \nimpossible to do without \ndoctors. Lily ran to call an ambulance, and I stayed with him to keep an \neye on him. He was burning up like a furnace\nAll of a sudden, he grabbed my hand and croaked something about the",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "warehouse from which hehad come. Some kind of \nillness, almost an epidemicHis words made me feel \ncold. And then… Then he suddenly fell silent. \nHe stopped coughing. \nHe just froze.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

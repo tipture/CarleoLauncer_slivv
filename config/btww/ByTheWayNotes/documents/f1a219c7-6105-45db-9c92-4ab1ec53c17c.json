@@ -1,0 +1,67 @@
+{
+  "id": "f1a219c7-6105-45db-9c92-4ab1ec53c17c",
+  "type": "NOTE",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1788050099970,
+  "updatedAt": 1788050213028,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Если вы читаете это меня уженет. Или я стала одной из них.Щелкуном. Тьма течет по \nвенам, холоднее льда. \nГолод, который не утолить. \nРазум еще мой, но он тает, какзакат. Скоро во мне не \nостанется человека, только \nвой и дробь зубов.\nЯ не допущу этого. Здесь, на \nчердаке, под крышей, я делаю выбор. Пистолет в руке.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Один выстрел и я не стану \nчудовищем. Не стану угрозой для выживших.\nПрошу: будьте мудрее. Не \nверьте стенам. Не ждите, что переждете. Бегите. Деритесь. А если тьма настигнет \nнайдите силы сделать то же.\n\nПрощайте.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "If you're reading this I'm \nalready gone. Or worse: I've \nbecome one of them. A Clicker. \nDarkness crawls through my \nveins, colder than ice. A hungerthat can't be fed. My mind is stillmine, but it's fading, like the lastlight of dusk. Soon nothing \nhuman will remain only a beast'showl and the chattering of \nteeth. I won't let that happen. \nHere, in this attic, under this \nroof, I make my final choice.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "The gun is in my hand. One shot and I won't become a monster. \nI won't be a threat to those whomight still be alive.\nPlease be smarter than me. \nDon't trust the walls. Don't \nbelieve you can wait this out. \nRun. Fight. And if the darkness catches you find the strength \nto do the same.\n\nGoodbye.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

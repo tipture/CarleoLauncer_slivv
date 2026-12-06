@@ -1,0 +1,161 @@
+{
+  "_readme": [
+    "Настройка области одноразового показа всех игровых подсказок.",
+    "Файл автоматически копируется в config/ByTheWayMenu/hint_once_globally.json.",
+    "Редактировать нужно файл в config; изменения применяются после перезапуска игры.",
+    "showOnceGlobally: false — показать один раз отдельно в каждом одиночном мире и один раз на весь мультиплеер.",
+    "showOnceGlobally: true  — показать только один раз на всю установку Minecraft.",
+    "comment — краткое описание подсказки, кодом не используется.",
+    "weapon:* — общее правило для подсказок обо всех впервые найденных видах оружия."
+  ],
+  "hints": {
+    "event:lost_city_road_v1": {
+      "showOnceGlobally": false,
+      "comment": "Сообщает, что дорога может привести к заброшенному городу."
+    },
+    "event:locked_chest_v5": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет, как вскрывать запертые сундуки."
+    },
+    "event:roll_v3": {
+      "showOnceGlobally": false,
+      "comment": "Напоминает клавишу переката и влияние тяжёлой брони."
+    },
+    "event:gunfire_v2": {
+      "showOnceGlobally": false,
+      "comment": "Предупреждает о шуме стрельбы и пользе глушителя."
+    },
+    "event:infection_v1": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет заражение и способ лечения."
+    },
+    "event:city_loot_v1": {
+      "showOnceGlobally": false,
+      "comment": "Подсказывает искать припасы внутри городских зданий."
+    },
+    "event:gun_smith_v2": {
+      "showOnceGlobally": false,
+      "comment": "Рассказывает про оружейный верстак и уникальное оружие."
+    },
+    "event:locked_barrel_v2": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет, как вскрывать запертые бочки."
+    },
+    "event:locked_trunk_v2": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет, как вскрывать запертые автомобильные багажники."
+    },
+    "event:radio_tower_v3": {
+      "showOnceGlobally": false,
+      "comment": "Подсказывает забраться на радиовышку ради координат припасов."
+    },
+    "event:compass_v2": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет использование компаса и найденных координат."
+    },
+    "event:lock_broken_v1": {
+      "showOnceGlobally": false,
+      "comment": "Сообщает об успешном взломе замка."
+    },
+    "event:flashlight_shake_v5": {
+      "showOnceGlobally": false,
+      "comment": "Напоминает встряхнуть фонарик при случайном отключении."
+    },
+    "event:flashlight_battery_v4": {
+      "showOnceGlobally": false,
+      "comment": "Предупреждает о разряженной батарее фонарика."
+    },
+    "event:fire_mode_v2": {
+      "showOnceGlobally": false,
+      "comment": "Показывает клавишу переключения режима огня TACZ."
+    },
+    "event:atlas_marker_v1": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет работу меток в атласе."
+    },
+    "event:furniture_loot_v1": {
+      "showOnceGlobally": false,
+      "comment": "Подсказывает искать добычу в мебели."
+    },
+    "event:sleep_v1": {
+      "showOnceGlobally": false,
+      "comment": "Напоминает о сне при накоплении усталости."
+    },
+    "event:training_menu_v1": {
+      "showOnceGlobally": false,
+      "comment": "Сообщает о меню обучения на экране паузы."
+    },
+    "event:digital_watch_signal_v2": {
+      "showOnceGlobally": false,
+      "comment": "Напоминает посмотреть часы на рассвете или закате."
+    },
+    "event:rotten_flesh_v1": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет применение гнилой плоти."
+    },
+    "event:firestarter_stick_v1": {
+      "showOnceGlobally": false,
+      "comment": "Подсказывает, что палочками для розжига можно попытаться разжечь костёр."
+    },
+    "event:backpack_v1": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет, как надеть и открыть рюкзак."
+    },
+    "event:backpack_burden_v3": {
+      "showOnceGlobally": false,
+      "comment": "Предупреждает о перегрузе от двух или более заполненных рюкзаков; взаимоисключающая с другими подсказками перегруза."
+    },
+    "event:bag_burden_v1": {
+      "showOnceGlobally": false,
+      "comment": "Предупреждает о перегрузе от двух или более заполненных сумок; взаимоисключающая с другими подсказками перегруза."
+    },
+    "event:mixed_bag_backpack_burden_v1": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет перегруз от одной заполненной сумки и одного заполненного рюкзака; взаимоисключающая с общей подсказкой перегруза."
+    },
+    "event:furniture_bag_v1": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет, что найденная сумка хранится в инвентаре и служит переносным хранилищем."
+    },
+    "event:atlas_open_v1": {
+      "showOnceGlobally": false,
+      "comment": "Рассказывает, как открыть атлас."
+    },
+    "event:trader_coins_v1": {
+      "showOnceGlobally": false,
+      "comment": "Сообщает, какие монеты принимает торговец."
+    },
+    "event:create_coins_v1": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет переработку найденных монет механизмами Create."
+    },
+    "event:music_tape_found_v2": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет, как воспроизвести найденную кассету."
+    },
+    "event:music_player_menu_v1": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет открытие меню и установку кассетного плеера."
+    },
+    "event:flashlight_use_v3": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет использование ручного фонарика."
+    },
+    "event:chest_flashlight_v4": {
+      "showOnceGlobally": false,
+      "comment": "Объясняет использование нагрудного фонарика."
+    },
+    "event:battery_combining_v2": {
+      "showOnceGlobally": false,
+      "comment": "Рассказывает об объединении заряда двух батареек."
+    },
+    "event:day_fifty_cinematic_v1": {
+      "showOnceGlobally": false,
+      "comment": "Предупреждает об изменении заражённых и орды после катсцены 50-го дня."
+    },
+    "weapon:*": {
+      "showOnceGlobally": false,
+      "comment": "Показывает название каждого впервые найденного вида оружия."
+    }
+  }
+}

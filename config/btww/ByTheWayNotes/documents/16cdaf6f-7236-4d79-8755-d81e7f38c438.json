@@ -1,0 +1,26 @@
+{
+  "id": "16cdaf6f-7236-4d79-8755-d81e7f38c438",
+  "type": "NOTEBOOK",
+  "owner": "0e9f298c-e746-4b23-82ab-d6dc017bd98a",
+  "createdAt": 1790194471030,
+  "updatedAt": 1790194471031,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "БОГДАША ЖОПА",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

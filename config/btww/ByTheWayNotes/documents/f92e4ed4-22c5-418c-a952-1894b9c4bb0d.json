@@ -1,0 +1,331 @@
+{
+  "id": "f92e4ed4-22c5-418c-a952-1894b9c4bb0d",
+  "type": "BOOK",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1787952329270,
+  "updatedAt": 1787953398498,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "15 марта 2038 года.\n\nЖиву в старой        хижине. Построил её сам лет пять назад, брёвна, доски, в      общем, что нашёл в  развалинах. Крыша   течёт, но печь греет.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Охота единственное,что держит меня на плаву. Кабаны ещё   водятся, кроликов   ловлю силками.       Иногда попадаются волки тогда мясо    жесткое, но голод неразбирает. Патроны берегу.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "22 апреля 2038 года.\n\nСегодня шёл мимо    старой двухэтажки  на окраине.            На втором этаже провалился потолок, и  прямо посреди        комнаты вырос дуб.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Странное зрелище   бетон и зелень,       будто природа взяласвоё. ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "И тут я её увидел. \nДевчонка, лет восем\nнадцати, сидела у \nдерева. \nВ руках гитара. \nИграла что-то тихое,но знакомое.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Солнце светило \nсквозь листья, и \nказалось, будто она часть этого пейзажа,как будто здесь и \nдолжна быть. ",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Я замер. Не стал \nподходить. В наше \nвремя чужие это \nлибо добыча, либо \nугроза. А она... Она \nвыглядела слишком \nмирно. Или, может, \nэто ловушка.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Кто её знает.\nПовернул назад. \nУ меня своя дорога.\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "10 мая 2038 года.\n\nСегодня иду за \nмедведем. Следы \nнашёл ещё вчера \nкрупный зверь, \nбродит недалеко от ручья. Если повезёт, мяса хватит на \nмесяц.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Если нет... Ну, значит,придётся искать что-то поменьше.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Проверил тетиву, \nнаточил нож. В \nрюкзаке немного \nсушёного мяса, вода, самодельная \nперевязь на случай, если раненый \nвернусь..",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "March 15, 2038.\n\nI live in an old hut. I \nbuilt it myself about \nfive years ago—usinglogs, boards, and \nwhatever I could find in the ruins.\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "The roof is leaking, \nbut the stove heats \nthe place.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Hunting is the only \nthing that keeps me \ngoing. There are still wild boars, and I \ncatch rabbits with \nsnares. Sometimes I \ncome across wolves then the meat is tough,but hunger doesn’t \ncare.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I save my ammunition.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "April 22, 2038.\n\nToday I walked past \nan old two‑story building on the outskirts. \nThe ceiling on the \nsecond floor had \ncollapsed, and an oak\ntree had grown right",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "in the middle of the room. It’s a strange \nsight concrete and \ngreenery, as if \nnature has taken its course.\n\n\n\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "And then I saw her. A girl, about eighteen, \nwas sitting by the \ntree. She had a guitarin her hands. She wasplaying something \nquiet, but familiar.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "The sun shone \nthrough the leaves, \nand it seemed as if \nshe were part of this\nlandscape, as if she \nwere meant to be \nhere.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I froze. I didn’t \napproach. In our time,strangers are either prey or a threat. \nAnd she... She looked \ntoo peaceful. Or \nmaybe it’s a trap.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "Who knows her.\nI turned back.\nI have my own path.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "May 10, 2038.\n\nToday I’m going after the bear. I found the tracks yesterday a\nlarge beast is \nroaming not far from the stream.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "If I’m lucky, there will be enough meat for amonth.\nIf not... Well, then we’llhave to look for something smaller.\n",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I checked the \nbowstring and \nsharpened the knife. There’s some dried \nmeat, water, and a \nhomemade sling in the backpack, in case I \nget wounded and comeback.",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

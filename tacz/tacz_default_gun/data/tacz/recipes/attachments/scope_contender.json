@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:attachmentparts"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "create:framed_glass_pane"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacz:scope_contender"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

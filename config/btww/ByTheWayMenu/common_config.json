@@ -1,0 +1,109 @@
+{
+  "cursorGlowStrength": 0.14,
+  "splashRotation": -10.0,
+  "firstBootVideo": "video/start1.mp4",
+  "settingsWidgetBorderAlpha": 255,
+  "hoverFadeOut": 0.03,
+  "windowTitle": "World After Us Beta 0.7.7",
+  "singleplayer": {
+    "label": "",
+    "description": "",
+    "marker": false
+  },
+  "splashEnabled": true,
+  "mods": {
+    "label": "",
+    "description": "",
+    "marker": false
+  },
+  "gifMaxFrames": 80,
+  "hudHideBlacklist": [
+    "minecraft:vignette",
+    "hordes:infection_overlay"
+  ],
+  "hudHideBlacklistVersion": 1,
+  "resolutionGuiScaleProfiles": [
+    {
+      "name": "Конфиг для HD / 720p",
+      "width": 1280,
+      "height": 720,
+      "guiScale": 3,
+      "configFile": "hd_720p.json",
+      "windowed": true
+    },
+    {
+      "name": "Конфиг для Full HD / 1080p",
+      "width": 1920,
+      "height": 1080,
+      "guiScale": 3,
+      "configFile": "full_hd_1080p.json",
+      "windowed": true
+    },
+    {
+      "name": "Конфиг для 2K / QHD (текущий default)",
+      "width": 2560,
+      "height": 1440,
+      "guiScale": 3,
+      "configFile": "2k_qhd_2560x1440.json",
+      "windowed": false
+    },
+    {
+      "name": "Конфиг для 4K / UHD",
+      "width": 3840,
+      "height": 2160,
+      "guiScale": 3,
+      "configFile": "4k_uhd_3840x2160.json",
+      "windowed": false
+    }
+  ],
+  "multiplayer": {
+    "label": "",
+    "description": "",
+    "marker": false
+  },
+  "pauseInSoundVolume": 0.2,
+  "loadingVideo": "video/loading.mp4",
+  "selectedUiConfigFile": "2k_qhd_2560x1440.json",
+  "backgroundFile": "video/mainmenu.mp4",
+  "titleImage": "textures/wau_title_ru.png",
+  "complexityExperimentalWarningDisabled": false,
+  "buttonTextShadow": true,
+  "settingsWidgetFillAlphaHover": 182,
+  "gameplayHintSoundVolume": 0.2,
+  "backSoundVolume": 0.12,
+  "gameplayGuiScaleUsesVanilla": false,
+  "showCopyrightText": true,
+  "showForgeText": true,
+  "showVersionText": true,
+  "hoverFadeIn": 0.042,
+  "weaponHintsEnabled": true,
+  "uiConfigSchemaVersion": 8,
+  "settingsSoundVolume": 0.6,
+  "gameplayGuiScale": 3,
+  "splashColor": "#FFFF00",
+  "splashText": "Тгк: @CarleoPlace",
+  "inactiveWidgetClickSound": true,
+  "completeSoundVolume": 0.07,
+  "copyrightText": "",
+  "hoverSoundVolume": 0.07,
+  "loadingMinSeconds": 2.0,
+  "gameplayHintDurationSeconds": 12.0,
+  "quit": {
+    "label": "",
+    "description": "",
+    "marker": false
+  },
+  "versionText": "Beta 0.7.7",
+  "resolutionGuiScaleProfilesEnabled": true,
+  "pauseDimmingAlpha": 0.65,
+  "pressAnyKeyText": "",
+  "proportionalUiScaleEnabled": true,
+  "pauseOutSoundVolume": 0.2,
+  "forgeVersion": "Forge 1.20.1",
+  "settingsWidgetFillAlpha": 150,
+  "options": {
+    "label": "",
+    "description": "",
+    "marker": false
+  }
+}

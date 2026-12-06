@@ -1,0 +1,58 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "LeaveItems": 0b,
+    "IgnoreNBT": 0b,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "createdeco:copper_coin",
+                "Count": 64b
+            }
+        ]
+    },
+    "CompleterNpc": "Элла",
+    "NextQuestId": -1,
+    "CompleteText": "Спасибо тебе огромное! Вот, держи немного денежек - они тебе точно пригодятся!",
+    "Text": "Найти Элле мотыгу получше!",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 1786665951059L
+    },
+    "RandomReward": 0b,
+    "Title": "Найти новую мотыгу",
+    "IgnoreDamage": 0b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:golden_hoe",
+                "tag": {
+                    "Damage": 0
+                },
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestRepeat": 0,
+    "RewardExp": 5,
+    "ModRev": 18
+}

@@ -1,0 +1,39 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:attachmentparts"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "by_the_way_apocalypse_stuff:universalpartskit"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "mcore:titanium_sheet"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "minecraft:gunpowder"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "create:copper_nugget"
+      },
+      "count": 16
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacz:ammo_mod_overpressure_recoil"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

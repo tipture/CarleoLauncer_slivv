@@ -1,0 +1,142 @@
+
+[corpseInspection]
+	#Duration of corpse inspection in server ticks (20 ticks = 1 second).
+	#Range: 1 ~ 72000
+	durationTicks = 100
+
+#ШВЕЙНЫЙ СТОЛ — стоимость утепления брони.
+[sewing]
+	#Базовое ОБЩЕЕ количество материалов для полного утепления одного предмета.
+	#Range: 0 ~ 10
+	base_total = 4
+	#Добавка к общей стоимости за очко защиты брони; прочность брони и зачарования не учитываются.
+	#Итог — округлённая вверх сумма базы с добавкой, не выше max_total и не ниже числа уровней.
+	#Материалы распределяются поровну между уровнями; остаток приходится на последние уровни.
+	#Range: 0.0 ~ 10.0
+	per_armor_point = 1.0
+	#Максимальное ОБЩЕЕ количество материалов для полного утепления: не более 10.
+	#Минимум 6: у нагрудника 6 уровней, каждый требует хотя бы один материал.
+	#Если другой мод добавляет больше уровней, чем позволяет лимит, утепление запрещается.
+	#После изменения перезапустите сервер. Действующие цены передаются клиентам.
+	#Range: 6 ~ 10
+	max_total = 10
+
+#Локальные настройки клиента; с сервера не передаются. Выбор голоса передаётся серверу для общего звучания.
+[client]
+
+	#ФОНАРЬ НА ПОЯСЕ — внешний вид и анимация.
+	[client.beltLantern]
+		#Покачивание фонаря в слоте пояса Curios.
+		swing = true
+
+	#РАЗМЫТИЕ ПРИ СТРЕЛЬБЕ — сила и затухание эффекта.
+	[client.fireBlur]
+		#Включить радиальное размытие по краям экрана при стрельбе.
+		enabled = true
+		#Непрозрачность размытия: от 0 до 1.
+		#Range: 0.0 ~ 1.0
+		opacity = 0.2
+		#Максимальная сила размытия: от 0,1 до 1.
+		#Range: 0.1 ~ 1.0
+		maxIntensity = 0.18
+		#Скорость исчезновения размытия после выстрела: 1 — очень медленно, 10 — очень быстро.
+		#Range: 1 ~ 10
+		fadeSpeed = 4
+
+	#ПАНЕЛЬ ОРУЖИЯ — положение и масштаб интерфейса TaCZ.
+	[client.gunHud]
+		#Компактная панель TaCZ: силуэт оружия, боеприпасы и режим огня.
+		enabled = true
+		#Масштаб панели оружия: от 0,5 до 2.
+		#Range: 0.5 ~ 2.0
+		scale = 0.9
+		#Отступ от правого края в пикселях интерфейса.
+		#Range: 0 ~ 500
+		rightMargin = 15
+		#Отступ основной строки боеприпасов от нижнего края в пикселях интерфейса.
+		#Range: 35 ~ 500
+		bottomMargin = 35
+
+	#ГОЛОС ИГРОКА — выбор действует во всех мирах и передаётся серверу при входе.
+	[client.playerVoice]
+		#Пол голоса: MALE — мужской, FEMALE — женский. Меняется также в окне здоровья тела LSO.
+		#Allowed Values: MALE, FEMALE
+		gender = "MALE"
+		#Подсказка о выборе пола уже показана. Сохраняется для всех миров; false покажет её снова при следующем открытии окна здоровья тела.
+		helpSeen = false
+
+	#НИЗКОЕ ЗДОРОВЬЕ — внешний вид, пульсация и локальный звук сердцебиения.
+	#Настраивается также через кнопку «Настройки» нашего мода в списке модов.
+	[client.lowHealth]
+		#Включить эффект низкого здоровья и сердцебиение.
+		enabled = true
+		#Здоровье, с которого начинается эффект: 2 единицы = 1 сердце.
+		#Range: 1.0 ~ 1024.0
+		startHealth = 6.0
+		#Версия настроек для однократного обновления старого порога. Не требует ручного изменения.
+		#Range: > 1
+		settingsVersion = 1
+		#Здоровье для полной силы эффекта: 2 единицы = 1 сердце.
+		#Если значение не ниже порога начала, используется ближайшее меньшее значение.
+		#Range: 0.0 ~ 1024.0
+		fullHealth = 2.0
+		#Общая сила эффекта: от 0 до 1.
+		#Range: 0.0 ~ 1.0
+		strength = 0.9
+		#Сила красного оттенка и виньетки: от 0 до 1.
+		#Range: 0.0 ~ 1.0
+		red = 1.0
+		#Обесцвечивание при полной силе: от 0 до 1.
+		#Range: 0.0 ~ 1.0
+		desaturation = 0.92
+		#Радиальное размытие по краям: от 0 до 1; 0 отключает размытие.
+		#Range: 0.0 ~ 1.0
+		blur = 1.0
+		#Затемнение при полной силе: от 0 до 1.
+		#Range: 0.0 ~ 1.0
+		darken = 0.25
+		#Локальный звук сердцебиения; другие игроки и заражённые его не слышат.
+		heartbeatSound = true
+		#Громкость сердцебиения: от 0 до 1.
+		#Range: 0.0 ~ 1.0
+		heartbeatVolume = 0.3
+		#Сила пульсации изображения: от 0 до 1; 0 отключает пульсацию.
+		#Range: 0.0 ~ 1.0
+		heartbeatPulse = 1.0
+
+#ЗАРАЖЕНИЕ ОТ ЕДЫ — голод и замедление.
+#После изменения перезапустите сервер; действующие настройки передаются клиентам.
+[food_infection]
+	#Идентификаторы еды, которая может вызвать голод и замедление. Пустой список отключает эти эффекты.
+	#Вся еда из этого списка входит в группу «Вредная еда»: без риска вируса 1 единица сытости = 0,2% шкалы.
+	#Если продукт имеет риск заражения вирусом, прирост шкалы равен целому проценту риска из подсказки.
+	infected_foods = ["minecraft:beef", "minecraft:porkchop", "minecraft:chicken", "minecraft:mutton", "minecraft:rabbit", "minecraft:rotten_flesh", "minecraft:pufferfish", "minecraft:cod", "minecraft:salmon", "minecraft:tropical_fish", "alexsmobs:lobster_tail", "alexsmobs:moose_ribs", "alexsmobs:kangaroo_meat", "alexsmobs:raw_catfish", "quark:crab_leg", "naturalist:bushmeat", "naturalist:duck", "naturalist:venison", "naturalist:catfish", "naturalist:bass", "farmersdelight:minced_beef", "farmersdelight:bacon", "farmersdelight:cod_slice", "farmersdelight:salmon_slice", "farmersdelight:mutton_chops", "by_the_way_apocalypse_food:rawelephant", "by_the_way_apocalypse_food:slicerawelephant", "by_the_way_apocalypse_food:rawbear", "by_the_way_apocalypse_food:slicerawbear", "by_the_way_apocalypse_food:rawgorilla", "by_the_way_apocalypse_food:slicerawgorilla", "by_the_way_apocalypse_food:rawemu", "by_the_way_apocalypse_food:slicerawemu", "by_the_way_apocalypse_food:rawrhino", "by_the_way_apocalypse_food:slicerawrhino", "by_the_way_apocalypse_food:rawtiger", "by_the_way_apocalypse_food:slicerawtiger"]
+	#Коэффициент шанса голода и замедления. Шанс = сытость / 4 × коэффициент, не более 100%.
+	#Range: 0.0 ~ 2.0
+	infection_max_chance = 1.35
+
+	#ВИРУС ЗОМБИ ОТ ЕДЫ — The Hordes.
+	[food_infection.zombie_infection]
+		#Идентификаторы еды с риском заражения вирусом The Hordes. Пустой список отключает заражение.
+		#Эта еда входит в группу «Вредная еда»: риск 13% означает +13% к шкале при каждом поедании.
+		#Совпадения с infected_foods учитываются один раз. Прирост шкалы не зависит от результата броска заражения.
+		zombie_infection_items = ["minecraft:rotten_flesh", "by_the_way_apocalypse_food:slicerottenflesh", "naturalist:venison", "naturalist:bushmeat", "by_the_way_apocalypse_food:rawelephant", "by_the_way_apocalypse_food:slicerawelephant", "by_the_way_apocalypse_food:rawbear", "by_the_way_apocalypse_food:slicerawbear", "by_the_way_apocalypse_food:rawgorilla", "by_the_way_apocalypse_food:slicerawgorilla", "by_the_way_apocalypse_food:rawemu", "by_the_way_apocalypse_food:slicerawemu", "by_the_way_apocalypse_food:rawrhino", "by_the_way_apocalypse_food:slicerawrhino", "by_the_way_apocalypse_food:rawtiger", "by_the_way_apocalypse_food:slicerawtiger"]
+		#Коэффициент вероятности заражения. Шанс = сытость / делитель × коэффициент, не более 100%.
+		#Округляется вниз до целого процента: этот процент показывается в подсказке и добавляется к шкале вредной еды.
+		#Range: 0.0 ~ 1.0
+		zombie_infection_max_chance = 0.2
+		#Делитель сытости в формуле вероятности заражения вирусом.
+		#Range: 1.0 ~ 20.0
+		zombie_infection_hunger_divisor = 6.0
+		#Базовая длительность заражения в тиках. 20 тиков = 1 секунда; 3000 тиков = 2 минуты 30 секунд.
+		#Range: 20 ~ 72000
+		zombie_infection_min_duration = 3000
+		#Дополнительная длительность заражения в тиках за единицу сытости еды.
+		#Range: 0 ~ 6000
+		zombie_infection_duration_per_hunger = 200
+		#Вероятность немедленного заражения ПОСЛЕ успешного броска риска еды: 0,6 = 60%.
+		#Остальная доля даёт заражение со звуком и уроном в половину сердца через 20 секунд. Смерть или выход отменяют ожидание.
+		#Сам риск заражения от еды не повышается.
+		#Range: 0.0 ~ 1.0
+		immediate_infection_chance = 0.5
+

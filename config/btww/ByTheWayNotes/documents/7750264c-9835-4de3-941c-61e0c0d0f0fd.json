@@ -1,0 +1,67 @@
+{
+  "id": "7750264c-9835-4de3-941c-61e0c0d0f0fd",
+  "type": "NOTE",
+  "owner": "e37844ed-79dd-42d4-9e55-fa68199de2c1",
+  "createdAt": 1787958389928,
+  "updatedAt": 1787958488224,
+  "languages": {
+    "ru_ru": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Борис! \n«Псы» вломились в штаб-квартиру ФЕДРА и раздобыли \nсписки военнослужащих.\nГоворят, теперь они ходят по домам и ищут солдат. Я не \nхочу, чтобы меня казнили в \nмоём же городе.\n\nКак всё уляжется,",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "попробую вернуться под \nдругим именем.\n\nЯ не смогла найти. Альфи. \nМешок с кормом положила на \nзаднее крыльцо. Если не \nвернусь, ты уж пригляди за \nним. \nПочаще чеши его за ушком. Он всегда любил вас с Софией.\n\nИоланда",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    },
+    "en_us": {
+      "title": "",
+      "pages": [
+        {
+          "runs": [
+            {
+              "text": "Boris!\nThe “Dogs” broke into the \nFEDRA headquarters and got \ntheir hands on the lists of \nmilitary personnel.\nThey say they’re now going \nfrom house to house looking \nfor soldiers. I don’t want to be executed in my own city.\n\nOnce everything settles down,",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "I’ll try to come back under a \ndifferent name.\n\nI couldn’t find it. Alfie. I put thebag of food on the back porch.If I don’t come back, you’ll haveto take care of him. Scratch hisear more often. He’s always \nloved you and Sophia.\n\nYolanda",
+              "color": 2826520,
+              "bold": false,
+              "italic": false,
+              "underlined": false,
+              "strikethrough": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

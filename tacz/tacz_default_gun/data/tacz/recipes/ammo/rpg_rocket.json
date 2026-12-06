@@ -1,0 +1,35 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "mcore:steel_ingot"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "createbigcannons:nitropowder"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "minecraft:gunpowder"
+      },
+      "count": 12
+    },
+    {
+      "item": {
+        "item": "mcore:steel_sheet"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "ammo",
+    "group": "explosives",
+    "id": "tacz:rpg_rocket",
+    "count": 1
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

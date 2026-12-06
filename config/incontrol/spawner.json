@@ -1,0 +1,72 @@
+[
+  {
+    "mob": [
+      "minecraft:pillager"
+    ],
+    "persecond": 0.0005,
+    "attempts": 7,
+    "amount": {
+      "minimum": 5,
+      "maximum": 6
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 72,
+      "maxdist": 96,
+      "minheight": 64,
+      "maxheight": 92,
+      "maxthis": 6,
+      "and": {
+        "incity": true
+      }
+    }
+  },
+  {
+    "mob": [
+      "alexsmobs:crow"
+    ],
+    "persecond": 0.002,
+    "attempts": 5,
+    "amount": {
+      "minimum": 1,
+      "maximum": 2
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 64,
+      "maxdist": 102,
+      "minheight": 64,
+      "maxheight": 102,
+      "maxthis": 4,
+      "norestrictions": true,
+      "and": {
+        "incity": true
+      }
+    }
+  },
+  {
+    "mob": [
+      "alexsmobs:grizzly_bear",
+      "naturalist:bear"
+    ],
+    "persecond": 0.003,
+    "attempts": 1,
+    "amount": {
+      "minimum": 1,
+      "maximum": 1
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 78,
+      "maxdist": 102,
+      "minheight": 60,
+      "maxheight": 78,
+      "maxthis": 4,
+      "norestrictions": true,
+      "and": {
+        "incity": true,
+        "maxlight": 3
+      }
+    }
+  }
+]
